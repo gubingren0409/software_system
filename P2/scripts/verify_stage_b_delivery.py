@@ -5,6 +5,7 @@ import hashlib
 import io
 import json
 from pathlib import Path, PurePosixPath
+import posixpath
 import re
 import subprocess
 import zipfile
@@ -37,7 +38,8 @@ def files_under(prefix):
 
 BASE = "results/stage-b/"
 summary = read(BASE + "summary/summary.json")
-report, review = text("README.md"), text("REVIEW.md")
+report = (archive.read("readme.md") if archive else (ROOT.parent / "readme.md").read_bytes()).decode("utf-8").replace("\r\n", "\n")
+review = text("REVIEW.md")
 for item in ("Checkoff Item 1", "Checkoff Item 2", *(f"Write-up {i}" for i in range(1, 8))):
     assert f"## {item}\n" in report, item
 native_tables = text(BASE + "summary/native-tables.md").strip()
@@ -95,17 +97,17 @@ for variant in "if":
     assert summary["perf"][variant]["lost_samples"] == 0
 
 links = 0
-for document in (report, review):
+for base, document in (("", report), ("P2", text("README.md")), ("P2", review)):
     for target in re.findall(r"\[[^\]]+\]\(([^)]+)\)", document):
         if "://" in target:
             continue
-        path = PurePosixPath(target.split("#")[0])
+        path = PurePosixPath(posixpath.normpath(posixpath.join(base, target.split("#")[0])))
         assert not path.is_absolute() and ".." not in path.parts, target
         if archive:
-            key = "P2/" + str(path)
+            key = str(path)
             assert key in names or any(p.startswith(key.rstrip("/") + "/") for p in names), target
         else:
-            assert (ROOT / str(path)).exists(), target
+            assert (ROOT.parent / str(path)).exists(), target
         links += 1
 
 commit_files = None

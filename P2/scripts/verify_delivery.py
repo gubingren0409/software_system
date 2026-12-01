@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import posixpath
 import re
 import zipfile
 
@@ -18,7 +19,7 @@ def read(name):
 
 
 summary = json.loads(read("results/stage-a/summary/summary.json"))
-report = read("README.md").decode("utf-8")
+report = (archive.read("readme.md") if archive else (ROOT.parent / "readme.md").read_bytes()).decode("utf-8")
 for value in summary["checkoff1"]["hardware_user_events"].values():
     assert f"{value:,}" in report
 for row in summary["checkoff2"]["configs"]:
@@ -61,16 +62,18 @@ for line in read("original/SHA256SUMS").decode().splitlines():
     expected, name = line.split()
     assert hashlib.sha256(read("original/" + name)).hexdigest() == expected, name
 links = 0
-for name in ("README.md", "REVIEW.md"):
-    for target in re.findall(r"\[[^\]]+\]\(([^)]+)\)", read(name).decode("utf-8")):
+for base, document in (("", report), ("P2", read("README.md").decode("utf-8")),
+                       ("P2", read("REVIEW.md").decode("utf-8"))):
+    for target in re.findall(r"\[[^\]]+\]\(([^)]+)\)", document):
         if "://" in target:
             continue
-        target = target.split("#")[0]
+        target = posixpath.normpath(posixpath.join(base, target.split("#")[0]))
+        assert not target.startswith(("/", "../")) and target != "..", target
         if archive:
-            key = "P2/" + target
+            key = target
             assert key in archive.namelist() or any(p.startswith(key.rstrip("/")+"/") for p in archive.namelist()), key
         else:
-            assert (ROOT / target).exists(), target
+            assert (ROOT.parent / target).exists(), target
         links += 1
 result = {"report_tables_match_derived_data": True, "valid_report_and_review_links": links,
           "source_and_binary_hashes_checked": len(manifest), "perf_copies_match": True,
