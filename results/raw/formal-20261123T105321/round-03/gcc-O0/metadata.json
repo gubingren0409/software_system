@@ -1,0 +1,114 @@
+{
+  "round": 3,
+  "family": "gcc",
+  "optimization": "-O0",
+  "mode": "formal",
+  "status": "PASS",
+  "sequence_in_round": 6,
+  "job_started": "2026-11-23T11:03:03.087834+08:00",
+  "source_sha256": "ce7a373aa5fc9cd2fae3289b149ab7402051d8427619066dcba0640d38276254",
+  "makefile_sha256": "f4719a83a4e69f563da11c9c2daaa28e2364ee553203f5e403219d43978c75fc",
+  "binary_reuse": false,
+  "clean_command": [
+    "make",
+    "clean",
+    "CC=/usr/bin/gcc",
+    "CXX=/usr/bin/g++",
+    "OPTLEVEL=-O0",
+    "ITERATIONS=10000",
+    "INIT_VALUE=3"
+  ],
+  "build_command": [
+    "make",
+    "all",
+    "CC=/usr/bin/gcc",
+    "CXX=/usr/bin/g++",
+    "OPTLEVEL=-O0",
+    "ITERATIONS=10000",
+    "INIT_VALUE=3"
+  ],
+  "clean_exit": 0,
+  "build_exit": 0,
+  "binary_bytes": 792104,
+  "binary_sha256": "929d4416a30a5dfaea963b2c45e4282a13620caf20833c231dfb0490f221b89a",
+  "text": 632028,
+  "data": 1024,
+  "bss": 400,
+  "load_observations": [],
+  "report_command": [
+    "make",
+    "report",
+    "CC=/usr/bin/gcc",
+    "CXX=/usr/bin/g++",
+    "OPTLEVEL=-O0",
+    "ITERATIONS=10000",
+    "INIT_VALUE=3",
+    "REPORT_FILE=/home/gubingren/a4-stage3-20261123-local/A4/results/raw/formal-20261123T105321/round-03/gcc-O0/report.txt",
+    "METRICS_FILE=/home/gubingren/a4-stage3-20261123-local/A4/results/raw/formal-20261123T105321/round-03/gcc-O0/metrics.json"
+  ],
+  "report_exit": 0,
+  "cc": "/usr/bin/gcc",
+  "cxx": "/usr/bin/g++",
+  "compiler_version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "cc_version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "iterations": 10000,
+  "init_value": 3,
+  "size": 8000,
+  "flags": "-std=c++14 -Icode -O0",
+  "started": "2026-11-23T11:03:07.271342+08:00",
+  "command": [
+    "./sum_sequence",
+    "10000",
+    "3"
+  ],
+  "run_exit": 0,
+  "wall_seconds": 37.144426513,
+  "finished": "2026-11-23T11:03:44.416235+08:00",
+  "internal_group_times": [
+    {
+      "group": "int8_t sum_sequence",
+      "clock_seconds_printed": 8.66
+    },
+    {
+      "group": "uint8_t sum_sequence",
+      "clock_seconds_printed": 7.69
+    },
+    {
+      "group": "int16_t sum_sequence",
+      "clock_seconds_printed": 5.72
+    },
+    {
+      "group": "uint16_t sum_sequence",
+      "clock_seconds_printed": 5.33
+    },
+    {
+      "group": "int32_t sum_sequence",
+      "clock_seconds_printed": 2.86
+    },
+    {
+      "group": "uint32_t sum_sequence",
+      "clock_seconds_printed": 2.92
+    },
+    {
+      "group": "int64_t sum_sequence",
+      "clock_seconds_printed": 0.35
+    },
+    {
+      "group": "uint64_t sum_sequence",
+      "clock_seconds_printed": 0.36
+    },
+    {
+      "group": "float sum_sequence",
+      "clock_seconds_printed": 2.11
+    },
+    {
+      "group": "double sum_sequence",
+      "clock_seconds_printed": 1.06
+    }
+  ],
+  "internal_clock_sum_seconds": 37.06,
+  "report_command_cpu_user_seconds": 37.11,
+  "report_command_cpu_system_seconds": 0.03,
+  "cpu_time_scope": "GNU time wraps make report: includes make, Python header/report overhead and benchmark; distinct from benchmark-only wall and internal clock groups",
+  "job_finished": "2026-11-23T11:03:44.443566+08:00"
+}

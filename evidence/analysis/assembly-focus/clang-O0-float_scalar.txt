@@ -1,0 +1,42 @@
+0000000000074de0 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>:
+   74de0:	push   rbp
+   74de1:	mov    rbp,rsp
+   74de4:	sub    rsp,0x40
+   74de8:	mov    QWORD PTR [rbp-0x30],rdx
+   74dec:	mov    QWORD PTR [rbp-0x10],rdi
+   74df0:	mov    QWORD PTR [rbp-0x18],rsi
+   74df4:	mov    QWORD PTR [rbp-0x20],rdx
+   74df8:	call   2ab0 <start_timer()>
+   74dfd:	mov    DWORD PTR [rbp-0x24],0x0
+   74e04:	mov    eax,DWORD PTR [rbp-0x24]
+   74e07:	cmp    eax,DWORD PTR [rip+0x1e373]        # 93180 <iterations>
+   74e0d:	jge    74e45 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x65>
+   74e13:	mov    rsi,QWORD PTR [rbp-0x10]
+   74e17:	mov    rdx,QWORD PTR [rbp-0x18]
+   74e1b:	lea    rdi,[rbp-0x1]
+   74e1f:	call   74f40 <accumulate1<float const*, float>::operator()(float const*, unsigned long)>
+   74e24:	mov    rdi,QWORD PTR [rbp-0x30]
+   74e28:	movss  DWORD PTR [rbp-0x28],xmm0
+   74e2d:	movss  xmm0,DWORD PTR [rbp-0x28]
+   74e32:	call   74c40 <void check_sum<float>(float, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   74e37:	mov    eax,DWORD PTR [rbp-0x24]
+   74e3a:	add    eax,0x1
+   74e3d:	mov    DWORD PTR [rbp-0x24],eax
+   74e40:	jmp    74e04 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x24>
+   74e45:	mov    rsi,QWORD PTR [rbp-0x30]
+   74e49:	lea    rdi,[rip+0x1e368]        # 931b8 <gLabels[abi:cxx11]>
+   74e50:	call   ee50 <std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::push_back(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   74e55:	call   2ad0 <timer()>
+   74e5a:	movsd  QWORD PTR [rbp-0x38],xmm0
+   74e5f:	lea    rdi,[rip+0x1e352]        # 931b8 <gLabels[abi:cxx11]>
+   74e66:	call   eef0 <std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::back()>
+   74e6b:	mov    rdi,rax
+   74e6e:	call   20a0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::c_str() const@plt>
+   74e73:	movsd  xmm0,QWORD PTR [rbp-0x38]
+   74e78:	mov    rdi,rax
+   74e7b:	call   2440 <record_result(double, char const*)>
+   74e80:	add    rsp,0x40
+   74e84:	pop    rbp
+   74e85:	ret
+   74e86:	cs nop WORD PTR [rax+rax*1+0x0]
+

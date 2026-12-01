@@ -1,0 +1,486 @@
+## A4 sum_sequence report
+{
+  "cc": "/usr/bin/gcc",
+  "cxx": "/usr/bin/g++",
+  "compiler_version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "cc_version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "optimization": "-O3",
+  "iterations": 10000,
+  "init_value": 3,
+  "size": 8000,
+  "flags": "-std=c++14 -Icode -O3",
+  "started": "2026-11-23T11:01:54.887218+08:00",
+  "command": [
+    "./sum_sequence",
+    "10000",
+    "3"
+  ]
+}
+## OS
+PRETTY_NAME="Ubuntu 24.04 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+## Architecture: x86_64
+## PROGRAM OUTPUT
+./sum_sequence100003
+
+test                       description   absolute   operations   ratio with
+number                                   time       per second   test0
+
+ 0  "int8_t std::accumulate to int8_t"   0.00 sec   36101.08 M     1.00
+ 1 "int8_t std::accumulate to int16_t"   0.00 sec   18428.93 M     1.96
+ 2 "int8_t std::accumulate to int32_t"   0.01 sec   9172.21 M     3.94
+ 3 "int8_t std::accumulate to int64_t"   0.02 sec   4325.96 M     8.35
+ 4      "int8_t accumulate1 to int8_t"   0.00 sec   32245.06 M     1.12
+ 5     "int8_t accumulate1 to int16_t"   0.01 sec   15704.75 M     2.30
+ 6     "int8_t accumulate1 to int32_t"   0.01 sec   8114.41 M     4.45
+ 7     "int8_t accumulate1 to int64_t"   0.02 sec   3930.62 M     9.18
+ 8      "int8_t accumulate2 to int8_t"   0.01 sec   13207.86 M     2.73
+ 9     "int8_t accumulate2 to int16_t"   0.00 sec   17115.96 M     2.11
+10     "int8_t accumulate2 to int32_t"   0.01 sec   8900.76 M     4.06
+11     "int8_t accumulate2 to int64_t"   0.02 sec   4197.93 M     8.60
+12      "int8_t accumulate3 to int8_t"   0.01 sec   12466.88 M     2.90
+13     "int8_t accumulate3 to int16_t"   0.01 sec   15235.19 M     2.37
+14     "int8_t accumulate3 to int32_t"   0.01 sec   8048.29 M     4.49
+15     "int8_t accumulate3 to int64_t"   0.02 sec   4273.73 M     8.45
+16      "int8_t accumulate4 to int8_t"   0.00 sec   28756.29 M     1.26
+17     "int8_t accumulate4 to int16_t"   0.01 sec   14445.65 M     2.50
+18     "int8_t accumulate4 to int32_t"   0.01 sec   7616.15 M     4.74
+19     "int8_t accumulate4 to int64_t"   0.02 sec   3760.81 M     9.60
+20      "int8_t accumulate5 to int8_t"   0.00 sec   36248.30 M     1.00
+21     "int8_t accumulate5 to int16_t"   0.01 sec   10823.98 M     3.34
+22     "int8_t accumulate5 to int32_t"   0.01 sec   9802.72 M     3.68
+23     "int8_t accumulate5 to int64_t"   0.02 sec   4540.55 M     7.95
+24      "int8_t accumulate6 to int8_t"   0.00 sec   18214.94 M     1.98
+25     "int8_t accumulate6 to int16_t"   0.01 sec   11694.20 M     3.09
+26     "int8_t accumulate6 to int32_t"   0.01 sec   6060.15 M     5.96
+27     "int8_t accumulate6 to int64_t"   0.02 sec   3410.06 M     10.59
+28      "int8_t accumulate7 to int8_t"   0.00 sec   33585.22 M     1.07
+29     "int8_t accumulate7 to int16_t"   0.01 sec   7659.90 M     4.71
+30     "int8_t accumulate7 to int32_t"   0.01 sec   8976.66 M     4.02
+31     "int8_t accumulate7 to int64_t"   0.02 sec   4319.19 M     8.36
+32      "int8_t accumulate8 to int8_t"   0.01 sec   12993.34 M     2.78
+33     "int8_t accumulate8 to int16_t"   0.01 sec   8577.25 M     4.21
+34     "int8_t accumulate8 to int32_t"   0.02 sec   3594.54 M     10.04
+35     "int8_t accumulate8 to int64_t"   0.02 sec   3566.02 M     10.12
+36      "int8_t accumulate9 to int8_t"   0.00 sec   23937.76 M     1.51
+37     "int8_t accumulate9 to int16_t"   0.01 sec   6670.00 M     5.41
+38     "int8_t accumulate9 to int32_t"   0.01 sec   9770.40 M     3.69
+39     "int8_t accumulate9 to int64_t"   0.02 sec   4339.81 M     8.32
+40     "int8_t accumulate10 to int8_t"   0.01 sec   9814.75 M     3.68
+41    "int8_t accumulate10 to int16_t"   0.01 sec   6792.32 M     5.31
+42    "int8_t accumulate10 to int32_t"   0.02 sec   4375.41 M     8.25
+43    "int8_t accumulate10 to int64_t"   0.02 sec   4461.55 M     8.09
+44     "int8_t accumulate11 to int8_t"   0.00 sec   37278.66 M     0.97
+45    "int8_t accumulate11 to int16_t"   0.02 sec   4668.81 M     7.73
+46    "int8_t accumulate11 to int32_t"   0.01 sec   8950.55 M     4.03
+47    "int8_t accumulate11 to int64_t"   0.02 sec   4076.43 M     8.86
+48     "int8_t accumulate12 to int8_t"   0.01 sec   6072.11 M     5.95
+49    "int8_t accumulate12 to int16_t"   0.02 sec   4570.65 M     7.90
+50    "int8_t accumulate12 to int32_t"   0.02 sec   4061.12 M     8.89
+51    "int8_t accumulate12 to int64_t"   0.02 sec   4521.82 M     7.98
+52     "int8_t accumulate13 to int8_t"   0.00 sec   18198.36 M     1.98
+53    "int8_t accumulate13 to int16_t"   0.01 sec   11497.56 M     3.14
+54    "int8_t accumulate13 to int32_t"   0.01 sec   6105.01 M     5.91
+55    "int8_t accumulate13 to int64_t"   0.02 sec   3366.72 M     10.72
+56     "int8_t accumulate14 to int8_t"   0.01 sec   12564.79 M     2.87
+57    "int8_t accumulate14 to int16_t"   0.01 sec   8358.58 M     4.32
+58    "int8_t accumulate14 to int32_t"   0.01 sec   5424.46 M     6.66
+59    "int8_t accumulate14 to int64_t"   0.02 sec   3265.71 M     11.05
+60     "int8_t accumulate15 to int8_t"   0.01 sec   9815.95 M     3.68
+61    "int8_t accumulate15 to int16_t"   0.01 sec   6401.02 M     5.64
+62    "int8_t accumulate15 to int32_t"   0.02 sec   4034.49 M     8.95
+63    "int8_t accumulate15 to int64_t"   0.02 sec   3927.34 M     9.19
+64     "int8_t accumulate16 to int8_t"   0.01 sec   6546.64 M     5.51
+65    "int8_t accumulate16 to int16_t"   0.02 sec   5065.54 M     7.13
+66    "int8_t accumulate16 to int32_t"   0.02 sec   4019.29 M     8.98
+67    "int8_t accumulate16 to int64_t"   0.02 sec   4030.63 M     8.96
+
+Total absolute time for int8_t sum_sequence: 0.82 sec
+
+test                         description   absolute   operations   ratio with
+number                                     time       per second   test0
+
+ 0  "uint8_t std::accumulate to uint8_t"   0.00 sec   33044.20 M     1.00
+ 1 "uint8_t std::accumulate to uint16_t"   0.00 sec   16952.74 M     1.95
+ 2 "uint8_t std::accumulate to uint32_t"   0.01 sec   12241.78 M     2.70
+ 3 "uint8_t std::accumulate to uint64_t"   0.01 sec   5416.75 M     6.10
+ 4      "uint8_t accumulate1 to uint8_t"   0.00 sec   35257.82 M     0.94
+ 5     "uint8_t accumulate1 to uint16_t"   0.00 sec   26845.64 M     1.23
+ 6     "uint8_t accumulate1 to uint32_t"   0.01 sec   11075.73 M     2.98
+ 7     "uint8_t accumulate1 to uint64_t"   0.01 sec   5383.94 M     6.14
+ 8      "uint8_t accumulate2 to uint8_t"   0.00 sec   34261.24 M     0.96
+ 9     "uint8_t accumulate2 to uint16_t"   0.00 sec   18912.53 M     1.75
+10     "uint8_t accumulate2 to uint32_t"   0.01 sec   12048.19 M     2.74
+11     "uint8_t accumulate2 to uint64_t"   0.02 sec   5265.93 M     6.28
+12      "uint8_t accumulate3 to uint8_t"   0.00 sec   45584.05 M     0.72
+13     "uint8_t accumulate3 to uint16_t"   0.00 sec   27331.74 M     1.21
+14     "uint8_t accumulate3 to uint32_t"   0.01 sec   11259.68 M     2.93
+15     "uint8_t accumulate3 to uint64_t"   0.02 sec   4612.81 M     7.16
+16      "uint8_t accumulate4 to uint8_t"   0.00 sec   21069.27 M     1.57
+17     "uint8_t accumulate4 to uint16_t"   0.00 sec   17308.52 M     1.91
+18     "uint8_t accumulate4 to uint32_t"   0.01 sec   8871.15 M     3.72
+19     "uint8_t accumulate4 to uint64_t"   0.02 sec   4439.27 M     7.44
+20      "uint8_t accumulate5 to uint8_t"   0.00 sec   58694.06 M     0.56
+21     "uint8_t accumulate5 to uint16_t"   0.00 sec   32362.46 M     1.02
+22     "uint8_t accumulate5 to uint32_t"   0.01 sec   9926.79 M     3.33
+23     "uint8_t accumulate5 to uint64_t"   0.02 sec   3758.16 M     8.79
+24      "uint8_t accumulate6 to uint8_t"   0.00 sec   18075.01 M     1.83
+25     "uint8_t accumulate6 to uint16_t"   0.01 sec   11550.68 M     2.86
+26     "uint8_t accumulate6 to uint32_t"   0.01 sec   7381.44 M     4.48
+27     "uint8_t accumulate6 to uint64_t"   0.02 sec   3251.64 M     10.16
+28      "uint8_t accumulate7 to uint8_t"   0.00 sec   45454.55 M     0.73
+29     "uint8_t accumulate7 to uint16_t"   0.00 sec   19719.00 M     1.68
+30     "uint8_t accumulate7 to uint32_t"   0.02 sec   5082.92 M     6.50
+31     "uint8_t accumulate7 to uint64_t"   0.03 sec   3128.79 M     10.56
+32      "uint8_t accumulate8 to uint8_t"   0.01 sec   5481.33 M     6.03
+33     "uint8_t accumulate8 to uint16_t"   0.01 sec   5477.95 M     6.03
+34     "uint8_t accumulate8 to uint32_t"   0.02 sec   5105.30 M     6.47
+35     "uint8_t accumulate8 to uint64_t"   0.02 sec   5093.92 M     6.49
+36      "uint8_t accumulate9 to uint8_t"   0.00 sec   53226.88 M     0.62
+37     "uint8_t accumulate9 to uint16_t"   0.00 sec   18565.79 M     1.78
+38     "uint8_t accumulate9 to uint32_t"   0.01 sec   6861.06 M     4.82
+39     "uint8_t accumulate9 to uint64_t"   0.03 sec   2600.86 M     12.71
+40     "uint8_t accumulate10 to uint8_t"   0.01 sec   5847.95 M     5.65
+41    "uint8_t accumulate10 to uint16_t"   0.01 sec   5896.23 M     5.60
+42    "uint8_t accumulate10 to uint32_t"   0.01 sec   5957.70 M     5.55
+43    "uint8_t accumulate10 to uint64_t"   0.01 sec   6073.03 M     5.44
+44     "uint8_t accumulate11 to uint8_t"   0.00 sec   35180.30 M     0.94
+45    "uint8_t accumulate11 to uint16_t"   0.00 sec   17271.16 M     1.91
+46    "uint8_t accumulate11 to uint32_t"   0.01 sec   6239.76 M     5.30
+47    "uint8_t accumulate11 to uint64_t"   0.03 sec   2623.98 M     12.59
+48     "uint8_t accumulate12 to uint8_t"   0.01 sec   5407.96 M     6.11
+49    "uint8_t accumulate12 to uint16_t"   0.01 sec   5905.37 M     5.60
+50    "uint8_t accumulate12 to uint32_t"   0.01 sec   5853.52 M     5.65
+51    "uint8_t accumulate12 to uint64_t"   0.01 sec   5623.51 M     5.88
+52     "uint8_t accumulate13 to uint8_t"   0.00 sec   16884.76 M     1.96
+53    "uint8_t accumulate13 to uint16_t"   0.01 sec   12320.96 M     2.68
+54    "uint8_t accumulate13 to uint32_t"   0.01 sec   7388.25 M     4.47
+55    "uint8_t accumulate13 to uint64_t"   0.02 sec   4125.63 M     8.01
+56     "uint8_t accumulate14 to uint8_t"   0.01 sec   12482.45 M     2.65
+57    "uint8_t accumulate14 to uint16_t"   0.01 sec   9473.06 M     3.49
+58    "uint8_t accumulate14 to uint32_t"   0.01 sec   6409.23 M     5.16
+59    "uint8_t accumulate14 to uint64_t"   0.02 sec   3789.67 M     8.72
+60     "uint8_t accumulate15 to uint8_t"   0.01 sec   6040.02 M     5.47
+61    "uint8_t accumulate15 to uint16_t"   0.01 sec   5753.74 M     5.74
+62    "uint8_t accumulate15 to uint32_t"   0.01 sec   6067.50 M     5.45
+63    "uint8_t accumulate15 to uint64_t"   0.01 sec   6031.36 M     5.48
+64     "uint8_t accumulate16 to uint8_t"   0.01 sec   6433.97 M     5.14
+65    "uint8_t accumulate16 to uint16_t"   0.01 sec   5614.43 M     5.89
+66    "uint8_t accumulate16 to uint32_t"   0.01 sec   5796.68 M     5.70
+67    "uint8_t accumulate16 to uint64_t"   0.01 sec   5941.33 M     5.56
+
+Total absolute time for uint8_t sum_sequence: 0.74 sec
+
+test                        description   absolute   operations   ratio with
+number                                    time       per second   test0
+
+ 0 "int16_t std::accumulate to int16_t"   0.00 sec   18514.23 M     1.00
+ 1 "int16_t std::accumulate to int32_t"   0.01 sec   9587.73 M     1.93
+ 2 "int16_t std::accumulate to int64_t"   0.02 sec   4697.87 M     3.94
+ 3     "int16_t accumulate1 to int16_t"   0.00 sec   17559.26 M     1.05
+ 4     "int16_t accumulate1 to int32_t"   0.01 sec   9568.23 M     1.93
+ 5     "int16_t accumulate1 to int64_t"   0.02 sec   4696.21 M     3.94
+ 6     "int16_t accumulate2 to int16_t"   0.00 sec   18484.29 M     1.00
+ 7     "int16_t accumulate2 to int32_t"   0.01 sec   9569.38 M     1.93
+ 8     "int16_t accumulate2 to int64_t"   0.02 sec   3844.12 M     4.82
+ 9     "int16_t accumulate3 to int16_t"   0.01 sec   9680.54 M     1.91
+10     "int16_t accumulate3 to int32_t"   0.01 sec   9466.34 M     1.96
+11     "int16_t accumulate3 to int64_t"   0.02 sec   4472.52 M     4.14
+12     "int16_t accumulate4 to int16_t"   0.00 sec   16460.91 M     1.12
+13     "int16_t accumulate4 to int32_t"   0.01 sec   9517.01 M     1.95
+14     "int16_t accumulate4 to int64_t"   0.02 sec   4643.87 M     3.99
+15     "int16_t accumulate5 to int16_t"   0.00 sec   18190.09 M     1.02
+16     "int16_t accumulate5 to int32_t"   0.01 sec   7728.72 M     2.40
+17     "int16_t accumulate5 to int64_t"   0.02 sec   4787.55 M     3.87
+18     "int16_t accumulate6 to int16_t"   0.01 sec   8750.82 M     2.12
+19     "int16_t accumulate6 to int32_t"   0.01 sec   9004.95 M     2.06
+20     "int16_t accumulate6 to int64_t"   0.02 sec   4803.65 M     3.85
+21     "int16_t accumulate7 to int16_t"   0.01 sec   9174.31 M     2.02
+22     "int16_t accumulate7 to int32_t"   0.01 sec   8447.73 M     2.19
+23     "int16_t accumulate7 to int64_t"   0.02 sec   4229.67 M     4.38
+24     "int16_t accumulate8 to int16_t"   0.02 sec   3241.36 M     5.71
+25     "int16_t accumulate8 to int32_t"   0.02 sec   3760.11 M     4.92
+26     "int16_t accumulate8 to int64_t"   0.02 sec   3697.71 M     5.01
+27     "int16_t accumulate9 to int16_t"   0.00 sec   30086.50 M     0.62
+28     "int16_t accumulate9 to int32_t"   0.01 sec   11426.94 M     1.62
+29     "int16_t accumulate9 to int64_t"   0.02 sec   4074.15 M     4.54
+30    "int16_t accumulate10 to int16_t"   0.03 sec   2913.43 M     6.35
+31    "int16_t accumulate10 to int32_t"   0.02 sec   3809.34 M     4.86
+32    "int16_t accumulate10 to int64_t"   0.02 sec   3938.36 M     4.70
+33    "int16_t accumulate11 to int16_t"   0.00 sec   30372.06 M     0.61
+34    "int16_t accumulate11 to int32_t"   0.01 sec   11519.08 M     1.61
+35    "int16_t accumulate11 to int64_t"   0.02 sec   3910.26 M     4.73
+36    "int16_t accumulate12 to int16_t"   0.04 sec   2088.34 M     8.87
+37    "int16_t accumulate12 to int32_t"   0.03 sec   2635.31 M     7.03
+38    "int16_t accumulate12 to int64_t"   0.02 sec   4264.39 M     4.34
+39    "int16_t accumulate13 to int16_t"   0.00 sec   17765.93 M     1.04
+40    "int16_t accumulate13 to int32_t"   0.01 sec   8431.70 M     2.20
+41    "int16_t accumulate13 to int64_t"   0.02 sec   4811.74 M     3.85
+42    "int16_t accumulate14 to int16_t"   0.02 sec   3434.66 M     5.39
+43    "int16_t accumulate14 to int32_t"   0.03 sec   3076.69 M     6.02
+44    "int16_t accumulate14 to int64_t"   0.04 sec   2106.93 M     8.79
+45    "int16_t accumulate15 to int16_t"   0.03 sec   2951.16 M     6.27
+46    "int16_t accumulate15 to int32_t"   0.02 sec   3712.81 M     4.99
+47    "int16_t accumulate15 to int64_t"   0.02 sec   3646.47 M     5.08
+48    "int16_t accumulate16 to int16_t"   0.04 sec   2216.37 M     8.35
+49    "int16_t accumulate16 to int32_t"   0.02 sec   3927.73 M     4.71
+50    "int16_t accumulate16 to int64_t"   0.02 sec   3855.05 M     4.80
+
+Total absolute time for int16_t sum_sequence: 0.81 sec
+
+test                          description   absolute   operations   ratio with
+number                                      time       per second   test0
+
+ 0 "uint16_t std::accumulate to uint16_t"   0.00 sec   18748.54 M     1.00
+ 1 "uint16_t std::accumulate to uint32_t"   0.01 sec   8990.78 M     2.09
+ 2 "uint16_t std::accumulate to uint64_t"   0.01 sec   5963.03 M     3.14
+ 3     "uint16_t accumulate1 to uint16_t"   0.00 sec   16649.32 M     1.13
+ 4     "uint16_t accumulate1 to uint32_t"   0.01 sec   9241.08 M     2.03
+ 5     "uint16_t accumulate1 to uint64_t"   0.02 sec   4836.47 M     3.88
+ 6     "uint16_t accumulate2 to uint16_t"   0.00 sec   18779.34 M     1.00
+ 7     "uint16_t accumulate2 to uint32_t"   0.01 sec   9377.56 M     2.00
+ 8     "uint16_t accumulate2 to uint64_t"   0.01 sec   6106.40 M     3.07
+ 9     "uint16_t accumulate3 to uint16_t"   0.00 sec   18005.85 M     1.04
+10     "uint16_t accumulate3 to uint32_t"   0.01 sec   14191.95 M     1.32
+11     "uint16_t accumulate3 to uint64_t"   0.01 sec   6022.28 M     3.11
+12     "uint16_t accumulate4 to uint16_t"   0.01 sec   8983.72 M     2.09
+13     "uint16_t accumulate4 to uint32_t"   0.01 sec   13353.36 M     1.40
+14     "uint16_t accumulate4 to uint64_t"   0.01 sec   6083.65 M     3.08
+15     "uint16_t accumulate5 to uint16_t"   0.00 sec   18382.35 M     1.02
+16     "uint16_t accumulate5 to uint32_t"   0.01 sec   13708.02 M     1.37
+17     "uint16_t accumulate5 to uint64_t"   0.01 sec   5929.44 M     3.16
+18     "uint16_t accumulate6 to uint16_t"   0.00 sec   18678.50 M     1.00
+19     "uint16_t accumulate6 to uint32_t"   0.01 sec   13575.43 M     1.38
+20     "uint16_t accumulate6 to uint64_t"   0.01 sec   6442.26 M     2.91
+21     "uint16_t accumulate7 to uint16_t"   0.00 sec   16638.94 M     1.13
+22     "uint16_t accumulate7 to uint32_t"   0.01 sec   9289.36 M     2.02
+23     "uint16_t accumulate7 to uint64_t"   0.01 sec   6188.60 M     3.03
+24     "uint16_t accumulate8 to uint16_t"   0.01 sec   6686.73 M     2.80
+25     "uint16_t accumulate8 to uint32_t"   0.01 sec   6110.14 M     3.07
+26     "uint16_t accumulate8 to uint64_t"   0.01 sec   6331.62 M     2.96
+27     "uint16_t accumulate9 to uint16_t"   0.00 sec   29239.77 M     0.64
+28     "uint16_t accumulate9 to uint32_t"   0.01 sec   14537.52 M     1.29
+29     "uint16_t accumulate9 to uint64_t"   0.01 sec   6377.04 M     2.94
+30    "uint16_t accumulate10 to uint16_t"   0.01 sec   5833.88 M     3.21
+31    "uint16_t accumulate10 to uint32_t"   0.01 sec   5416.02 M     3.46
+32    "uint16_t accumulate10 to uint64_t"   0.01 sec   5599.10 M     3.35
+33    "uint16_t accumulate11 to uint16_t"   0.00 sec   36596.52 M     0.51
+34    "uint16_t accumulate11 to uint32_t"   0.01 sec   15054.57 M     1.25
+35    "uint16_t accumulate11 to uint64_t"   0.02 sec   5250.72 M     3.57
+36    "uint16_t accumulate12 to uint16_t"   0.02 sec   4996.88 M     3.75
+37    "uint16_t accumulate12 to uint32_t"   0.01 sec   6114.34 M     3.07
+38    "uint16_t accumulate12 to uint64_t"   0.01 sec   6192.43 M     3.03
+39    "uint16_t accumulate13 to uint16_t"   0.01 sec   15273.00 M     1.23
+40    "uint16_t accumulate13 to uint32_t"   0.01 sec   12134.08 M     1.55
+41    "uint16_t accumulate13 to uint64_t"   0.01 sec   5902.32 M     3.18
+42    "uint16_t accumulate14 to uint16_t"   0.02 sec   3567.61 M     5.26
+43    "uint16_t accumulate14 to uint32_t"   0.03 sec   3155.57 M     5.94
+44    "uint16_t accumulate14 to uint64_t"   0.04 sec   2277.39 M     8.23
+45    "uint16_t accumulate15 to uint16_t"   0.02 sec   4535.15 M     4.13
+46    "uint16_t accumulate15 to uint32_t"   0.01 sec   5607.74 M     3.34
+47    "uint16_t accumulate15 to uint64_t"   0.01 sec   5996.10 M     3.13
+48    "uint16_t accumulate16 to uint16_t"   0.01 sec   5335.11 M     3.51
+49    "uint16_t accumulate16 to uint32_t"   0.01 sec   5817.76 M     3.22
+50    "uint16_t accumulate16 to uint64_t"   0.01 sec   5565.60 M     3.37
+
+Total absolute time for uint16_t sum_sequence: 0.57 sec
+
+test                        description   absolute   operations   ratio with
+number                                    time       per second   test0
+
+ 0 "int32_t std::accumulate to int32_t"   0.02 sec   4543.13 M     1.00
+ 1 "int32_t std::accumulate to int64_t"   0.02 sec   3552.56 M     1.28
+ 2     "int32_t accumulate1 to int32_t"   0.01 sec   6768.76 M     0.67
+ 3     "int32_t accumulate1 to int64_t"   0.02 sec   4279.91 M     1.06
+ 4     "int32_t accumulate2 to int32_t"   0.01 sec   8527.88 M     0.53
+ 5     "int32_t accumulate2 to int64_t"   0.02 sec   4179.95 M     1.09
+ 6     "int32_t accumulate3 to int32_t"   0.03 sec   2920.35 M     1.56
+ 7     "int32_t accumulate3 to int64_t"   0.02 sec   3915.24 M     1.16
+ 8     "int32_t accumulate4 to int32_t"   0.02 sec   4115.86 M     1.10
+ 9     "int32_t accumulate4 to int64_t"   0.02 sec   4424.29 M     1.03
+10     "int32_t accumulate5 to int32_t"   0.01 sec   8888.89 M     0.51
+11     "int32_t accumulate5 to int64_t"   0.02 sec   4459.81 M     1.02
+12     "int32_t accumulate6 to int32_t"   0.02 sec   4454.84 M     1.02
+13     "int32_t accumulate6 to int64_t"   0.02 sec   4370.63 M     1.04
+14     "int32_t accumulate7 to int32_t"   0.01 sec   15775.98 M     0.29
+15     "int32_t accumulate7 to int64_t"   0.01 sec   5702.07 M     0.80
+16     "int32_t accumulate8 to int32_t"   0.01 sec   5842.83 M     0.78
+17     "int32_t accumulate8 to int64_t"   0.02 sec   3699.59 M     1.23
+18     "int32_t accumulate9 to int32_t"   0.00 sec   18501.39 M     0.25
+19     "int32_t accumulate9 to int64_t"   0.01 sec   6190.03 M     0.73
+20    "int32_t accumulate10 to int32_t"   0.01 sec   7056.54 M     0.64
+21    "int32_t accumulate10 to int64_t"   0.02 sec   3971.21 M     1.14
+22    "int32_t accumulate11 to int32_t"   0.00 sec   17474.88 M     0.26
+23    "int32_t accumulate11 to int64_t"   0.01 sec   5709.80 M     0.80
+24    "int32_t accumulate12 to int32_t"   0.01 sec   7038.54 M     0.65
+25    "int32_t accumulate12 to int64_t"   0.02 sec   3955.11 M     1.15
+26    "int32_t accumulate13 to int32_t"   0.02 sec   4699.52 M     0.97
+27    "int32_t accumulate13 to int64_t"   0.02 sec   4600.35 M     0.99
+28    "int32_t accumulate14 to int32_t"   0.00 sec   16230.47 M     0.28
+29    "int32_t accumulate14 to int64_t"   0.01 sec   5644.93 M     0.80
+30    "int32_t accumulate15 to int32_t"   0.01 sec   6728.91 M     0.68
+31    "int32_t accumulate15 to int64_t"   0.02 sec   3712.47 M     1.22
+32    "int32_t accumulate16 to int32_t"   0.01 sec   6778.51 M     0.67
+33    "int32_t accumulate16 to int64_t"   0.02 sec   4030.02 M     1.13
+
+Total absolute time for int32_t sum_sequence: 0.52 sec
+
+test                          description   absolute   operations   ratio with
+number                                      time       per second   test0
+
+ 0 "uint32_t std::accumulate to uint32_t"   0.01 sec   9493.30 M     1.00
+ 1 "uint32_t std::accumulate to uint64_t"   0.02 sec   4406.01 M     2.15
+ 2     "uint32_t accumulate1 to uint32_t"   0.02 sec   4701.18 M     2.02
+ 3     "uint32_t accumulate1 to uint64_t"   0.01 sec   7184.55 M     1.32
+ 4     "uint32_t accumulate2 to uint32_t"   0.01 sec   8401.60 M     1.13
+ 5     "uint32_t accumulate2 to uint64_t"   0.02 sec   4705.33 M     2.02
+ 6     "uint32_t accumulate3 to uint32_t"   0.01 sec   9059.00 M     1.05
+ 7     "uint32_t accumulate3 to uint64_t"   0.02 sec   4708.93 M     2.02
+ 8     "uint32_t accumulate4 to uint32_t"   0.01 sec   9277.51 M     1.02
+ 9     "uint32_t accumulate4 to uint64_t"   0.02 sec   4662.82 M     2.04
+10     "uint32_t accumulate5 to uint32_t"   0.01 sec   9125.13 M     1.04
+11     "uint32_t accumulate5 to uint64_t"   0.02 sec   4659.56 M     2.04
+12     "uint32_t accumulate6 to uint32_t"   0.01 sec   9564.80 M     0.99
+13     "uint32_t accumulate6 to uint64_t"   0.02 sec   4667.44 M     2.03
+14     "uint32_t accumulate7 to uint32_t"   0.01 sec   14571.95 M     0.65
+15     "uint32_t accumulate7 to uint64_t"   0.01 sec   7262.82 M     1.31
+16     "uint32_t accumulate8 to uint32_t"   0.01 sec   7252.95 M     1.31
+17     "uint32_t accumulate8 to uint64_t"   0.01 sec   6153.85 M     1.54
+18     "uint32_t accumulate9 to uint32_t"   0.00 sec   16217.31 M     0.59
+19     "uint32_t accumulate9 to uint64_t"   0.01 sec   7984.83 M     1.19
+20    "uint32_t accumulate10 to uint32_t"   0.01 sec   6599.57 M     1.44
+21    "uint32_t accumulate10 to uint64_t"   0.02 sec   5273.91 M     1.80
+22    "uint32_t accumulate11 to uint32_t"   0.00 sec   18744.14 M     0.51
+23    "uint32_t accumulate11 to uint64_t"   0.01 sec   7209.16 M     1.32
+24    "uint32_t accumulate12 to uint32_t"   0.01 sec   5369.85 M     1.77
+25    "uint32_t accumulate12 to uint64_t"   0.01 sec   5747.95 M     1.65
+26    "uint32_t accumulate13 to uint32_t"   0.01 sec   9219.78 M     1.03
+27    "uint32_t accumulate13 to uint64_t"   0.02 sec   4379.00 M     2.17
+28    "uint32_t accumulate14 to uint32_t"   0.01 sec   15561.17 M     0.61
+29    "uint32_t accumulate14 to uint64_t"   0.01 sec   6960.76 M     1.36
+30    "uint32_t accumulate15 to uint32_t"   0.01 sec   6968.64 M     1.36
+31    "uint32_t accumulate15 to uint64_t"   0.01 sec   6062.90 M     1.57
+32    "uint32_t accumulate16 to uint32_t"   0.01 sec   5604.60 M     1.69
+33    "uint32_t accumulate16 to uint64_t"   0.02 sec   4849.95 M     1.96
+
+Total absolute time for uint32_t sum_sequence: 0.41 sec
+
+test                        description   absolute   operations   ratio with
+number                                    time       per second   test0
+
+ 0 "int64_t std::accumulate to int64_t"   0.01 sec   3298.15 M     1.00
+ 1     "int64_t accumulate1 to int64_t"   0.00 sec   4835.59 M     0.68
+ 2     "int64_t accumulate2 to int64_t"   0.01 sec   2065.26 M     1.60
+ 3     "int64_t accumulate3 to int64_t"   0.01 sec   2158.66 M     1.53
+ 4     "int64_t accumulate4 to int64_t"   0.01 sec   2268.60 M     1.45
+ 5     "int64_t accumulate5 to int64_t"   0.01 sec   3818.98 M     0.86
+ 6     "int64_t accumulate6 to int64_t"   0.00 sec   7393.72 M     0.45
+ 7     "int64_t accumulate7 to int64_t"   0.00 sec   8113.59 M     0.41
+ 8     "int64_t accumulate8 to int64_t"   0.00 sec   5080.01 M     0.65
+ 9     "int64_t accumulate9 to int64_t"   0.00 sec   8326.39 M     0.40
+10    "int64_t accumulate10 to int64_t"   0.00 sec   4396.57 M     0.75
+11    "int64_t accumulate11 to int64_t"   0.00 sec   7429.42 M     0.44
+12    "int64_t accumulate12 to int64_t"   0.00 sec   4695.94 M     0.70
+13    "int64_t accumulate13 to int64_t"   0.00 sec   8203.45 M     0.40
+14    "int64_t accumulate14 to int64_t"   0.00 sec   8291.87 M     0.40
+15    "int64_t accumulate15 to int64_t"   0.00 sec   4955.40 M     0.67
+16    "int64_t accumulate16 to int64_t"   0.00 sec   4866.18 M     0.68
+
+Total absolute time for int64_t sum_sequence: 0.08 sec
+
+test                          description   absolute   operations   ratio with
+number                                      time       per second   test0
+
+ 0 "uint64_t std::accumulate to uint64_t"   0.00 sec   4673.99 M     1.00
+ 1     "uint64_t accumulate1 to uint64_t"   0.00 sec   4516.71 M     1.03
+ 2     "uint64_t accumulate2 to uint64_t"   0.00 sec   4656.58 M     1.00
+ 3     "uint64_t accumulate3 to uint64_t"   0.01 sec   3998.40 M     1.17
+ 4     "uint64_t accumulate4 to uint64_t"   0.00 sec   4520.80 M     1.03
+ 5     "uint64_t accumulate5 to uint64_t"   0.00 sec   5326.23 M     0.88
+ 6     "uint64_t accumulate6 to uint64_t"   0.00 sec   6389.78 M     0.73
+ 7     "uint64_t accumulate7 to uint64_t"   0.00 sec   7501.88 M     0.62
+ 8     "uint64_t accumulate8 to uint64_t"   0.00 sec   5460.01 M     0.86
+ 9     "uint64_t accumulate9 to uint64_t"   0.00 sec   8267.88 M     0.57
+10    "uint64_t accumulate10 to uint64_t"   0.00 sec   6412.31 M     0.73
+11    "uint64_t accumulate11 to uint64_t"   0.00 sec   7448.79 M     0.63
+12    "uint64_t accumulate12 to uint64_t"   0.00 sec   5613.25 M     0.83
+13    "uint64_t accumulate13 to uint64_t"   0.00 sec   6635.70 M     0.70
+14    "uint64_t accumulate14 to uint64_t"   0.00 sec   8250.83 M     0.57
+15    "uint64_t accumulate15 to uint64_t"   0.00 sec   6651.15 M     0.70
+16    "uint64_t accumulate16 to uint64_t"   0.00 sec   5524.86 M     0.85
+
+Total absolute time for uint64_t sum_sequence: 0.06 sec
+
+test                     description   absolute   operations   ratio with
+number                                 time       per second   test0
+
+ 0  "float std::accumulate to float"   0.03 sec   737.30 M     1.00
+ 1 "float std::accumulate to double"   0.03 sec   777.70 M     0.95
+ 2      "float accumulate1 to float"   0.03 sec   799.30 M     0.92
+ 3     "float accumulate1 to double"   0.03 sec   701.16 M     1.05
+ 4      "float accumulate2 to float"   0.02 sec   800.42 M     0.92
+ 5     "float accumulate2 to double"   0.03 sec   798.47 M     0.92
+ 6      "float accumulate3 to float"   0.03 sec   796.46 M     0.93
+ 7     "float accumulate3 to double"   0.03 sec   796.21 M     0.93
+ 8      "float accumulate4 to float"   0.01 sec   1612.25 M     0.46
+ 9     "float accumulate4 to double"   0.01 sec   1590.20 M     0.46
+10      "float accumulate5 to float"   0.02 sec   805.61 M     0.92
+11     "float accumulate5 to double"   0.03 sec   752.50 M     0.98
+12      "float accumulate6 to float"   0.01 sec   3252.03 M     0.23
+13     "float accumulate6 to double"   0.01 sec   3207.18 M     0.23
+14      "float accumulate7 to float"   0.02 sec   806.39 M     0.91
+15     "float accumulate7 to double"   0.03 sec   796.53 M     0.93
+16      "float accumulate8 to float"   0.01 sec   3211.82 M     0.23
+17     "float accumulate8 to double"   0.01 sec   2346.32 M     0.31
+18      "float accumulate9 to float"   0.02 sec   807.43 M     0.91
+19     "float accumulate9 to double"   0.02 sec   803.99 M     0.92
+20     "float accumulate10 to float"   0.01 sec   3190.81 M     0.23
+21    "float accumulate10 to double"   0.01 sec   2374.73 M     0.31
+22     "float accumulate11 to float"   0.02 sec   807.88 M     0.91
+23    "float accumulate11 to double"   0.04 sec   547.57 M     1.35
+24     "float accumulate12 to float"   0.01 sec   3084.52 M     0.24
+25    "float accumulate12 to double"   0.01 sec   2372.20 M     0.31
+26     "float accumulate13 to float"   0.01 sec   3243.07 M     0.23
+27    "float accumulate13 to double"   0.01 sec   3210.27 M     0.23
+28     "float accumulate14 to float"   0.00 sec   6359.30 M     0.12
+29    "float accumulate14 to double"   0.00 sec   4813.48 M     0.15
+30     "float accumulate15 to float"   0.00 sec   6165.23 M     0.12
+31    "float accumulate15 to double"   0.01 sec   2315.62 M     0.32
+32     "float accumulate16 to float"   0.00 sec   5406.87 M     0.14
+33    "float accumulate16 to double"   0.01 sec   2347.69 M     0.31
+
+Total absolute time for float sum_sequence: 0.54 sec
+
+test                      description   absolute   operations   ratio with
+number                                  time       per second   test0
+
+ 0 "double std::accumulate to double"   0.02 sec   806.58 M     1.00
+ 1     "double accumulate1 to double"   0.02 sec   806.84 M     1.00
+ 2     "double accumulate2 to double"   0.02 sec   808.44 M     1.00
+ 3     "double accumulate3 to double"   0.03 sec   787.31 M     1.02
+ 4     "double accumulate4 to double"   0.01 sec   1598.85 M     0.50
+ 5     "double accumulate5 to double"   0.03 sec   780.49 M     1.03
+ 6     "double accumulate6 to double"   0.01 sec   2886.42 M     0.28
+ 7     "double accumulate7 to double"   0.03 sec   783.09 M     1.03
+ 8     "double accumulate8 to double"   0.01 sec   3203.59 M     0.25
+ 9     "double accumulate9 to double"   0.02 sec   807.69 M     1.00
+10    "double accumulate10 to double"   0.01 sec   3085.94 M     0.26
+11    "double accumulate11 to double"   0.03 sec   796.50 M     1.01
+12    "double accumulate12 to double"   0.01 sec   2597.07 M     0.31
+13    "double accumulate13 to double"   0.01 sec   3220.09 M     0.25
+14    "double accumulate14 to double"   0.00 sec   6426.74 M     0.13
+15    "double accumulate15 to double"   0.00 sec   4795.01 M     0.17
+16    "double accumulate16 to double"   0.00 sec   4223.86 M     0.19
+
+Total absolute time for double sum_sequence: 0.26 sec

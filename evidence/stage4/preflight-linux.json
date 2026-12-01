@@ -1,0 +1,1034 @@
+{
+  "started": "2026-11-23T10:51:57.398733+08:00",
+  "project": "/home/gubingren/a4-stage3-20261123-local/A4",
+  "checks": [
+    {
+      "command": [
+        "uname",
+        "-a"
+      ],
+      "exit": 0,
+      "stdout": "Linux localhost 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "lscpu"
+      ],
+      "exit": 0,
+      "stdout": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  32\nOn-line CPU(s) list:                     0-31\nVendor ID:                               AuthenticAMD\nModel name:                              AMD Ryzen 9 7940HX with Radeon Graphics\nCPU family:                              25\nModel:                                   97\nThread(s) per core:                      2\nCore(s) per socket:                      16\nSocket(s):                               1\nStepping:                                2\nBogoMIPS:                                4790.90\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nHypervisor vendor:                       Microsoft\nVirtualization type:                     full\nL1d cache:                               512 KiB (16 instances)\nL1i cache:                               512 KiB (16 instances)\nL2 cache:                                16 MiB (16 instances)\nL3 cache:                                32 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-31\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Vulnerable: No microcode\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "free",
+        "-h"
+      ],
+      "exit": 0,
+      "stdout": "               total        used        free      shared  buff/cache   available\nMem:           7.4Gi       1.6Gi       4.0Gi       4.9Mi       1.9Gi       5.8Gi\nSwap:          2.0Gi          0B       2.0Gi\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "df",
+        "-h",
+        "/home/gubingren/a4-stage3-20261123-local/A4",
+        "/mnt/e"
+      ],
+      "exit": 0,
+      "stdout": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/sdd        251G   42G  197G  18% /\nE:\\             101G   89G   13G  88% /mnt/e\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "findmnt",
+        "-T",
+        "/home/gubingren/a4-stage3-20261123-local/A4"
+      ],
+      "exit": 0,
+      "stdout": "TARGET SOURCE   FSTYPE OPTIONS\n/      /dev/sdd ext4   rw,relatime,discard,errors=remount-ro,data=ordered\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "lscpu"
+      ],
+      "exit": 0,
+      "stdout": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           48 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  32\nOn-line CPU(s) list:                     0-31\nVendor ID:                               AuthenticAMD\nModel name:                              AMD Ryzen 9 7940HX with Radeon Graphics\nCPU family:                              25\nModel:                                   97\nThread(s) per core:                      2\nCore(s) per socket:                      16\nSocket(s):                               1\nStepping:                                2\nBogoMIPS:                                4790.90\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nHypervisor vendor:                       Microsoft\nVirtualization type:                     full\nL1d cache:                               512 KiB (16 instances)\nL1i cache:                               512 KiB (16 instances)\nL2 cache:                                16 MiB (16 instances)\nL3 cache:                                32 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-31\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Vulnerable: No microcode\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "findmnt",
+        "-T",
+        "/home/gubingren/a4-stage3-20261123-local/A4",
+        "-n",
+        "-o",
+        "FSTYPE"
+      ],
+      "exit": 0,
+      "stdout": "ext4\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/gcc",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "which",
+        "-a",
+        "gcc"
+      ],
+      "exit": 0,
+      "stdout": "/usr/bin/gcc\n/bin/gcc\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "readlink",
+        "-f",
+        "/usr/bin/gcc"
+      ],
+      "exit": 0,
+      "stdout": "/usr/bin/x86_64-linux-gnu-gcc-13\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "file",
+        "/usr/bin/x86_64-linux-gnu-gcc-13"
+      ],
+      "exit": 0,
+      "stdout": "/usr/bin/x86_64-linux-gnu-gcc-13: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=9ac130c81c026cf6204ff71a70b526667a09122f, for GNU/Linux 3.2.0, stripped\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sha256sum",
+        "/usr/bin/x86_64-linux-gnu-gcc-13"
+      ],
+      "exit": 0,
+      "stdout": "1b99826121ae6682a634e5efe09bd3e3df58ce58e0b28f849114ab5b89139c26  /usr/bin/x86_64-linux-gnu-gcc-13\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/g++",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "which",
+        "-a",
+        "g++"
+      ],
+      "exit": 0,
+      "stdout": "/usr/bin/g++\n/bin/g++\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "readlink",
+        "-f",
+        "/usr/bin/g++"
+      ],
+      "exit": 0,
+      "stdout": "/usr/bin/x86_64-linux-gnu-g++-13\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "file",
+        "/usr/bin/x86_64-linux-gnu-g++-13"
+      ],
+      "exit": 0,
+      "stdout": "/usr/bin/x86_64-linux-gnu-g++-13: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=ae3d1a9c53eadc97c19b8228ccb8a2d37ff2e000, for GNU/Linux 3.2.0, stripped\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sha256sum",
+        "/usr/bin/x86_64-linux-gnu-g++-13"
+      ],
+      "exit": 0,
+      "stdout": "1353e9bdd29a7295c7226bf6c63abccce056d8cac31f112e5cdbecc3f28c2769  /usr/bin/x86_64-linux-gnu-g++-13\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/clang",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "Ubuntu clang version 18.1.3 (1ubuntu1)\nTarget: x86_64-pc-linux-gnu\nThread model: posix\nInstalledDir: /usr/bin\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "which",
+        "-a",
+        "clang"
+      ],
+      "exit": 0,
+      "stdout": "/usr/bin/clang\n/bin/clang\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "readlink",
+        "-f",
+        "/usr/bin/clang"
+      ],
+      "exit": 0,
+      "stdout": "/usr/lib/llvm-18/bin/clang\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "file",
+        "/usr/lib/llvm-18/bin/clang"
+      ],
+      "exit": 0,
+      "stdout": "/usr/lib/llvm-18/bin/clang: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=ee95d17c66c8efd6f7e8518518fbc76b988ce47c, stripped\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sha256sum",
+        "/usr/lib/llvm-18/bin/clang"
+      ],
+      "exit": 0,
+      "stdout": "8ef402d453d1ba4902e4ee0f0f847f6cfa01400c95aa43c24e97818b9c0e3f45  /usr/lib/llvm-18/bin/clang\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/clang++",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "Ubuntu clang version 18.1.3 (1ubuntu1)\nTarget: x86_64-pc-linux-gnu\nThread model: posix\nInstalledDir: /usr/bin\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "which",
+        "-a",
+        "clang++"
+      ],
+      "exit": 0,
+      "stdout": "/usr/bin/clang++\n/bin/clang++\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "readlink",
+        "-f",
+        "/usr/bin/clang++"
+      ],
+      "exit": 0,
+      "stdout": "/usr/lib/llvm-18/bin/clang\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "file",
+        "/usr/lib/llvm-18/bin/clang"
+      ],
+      "exit": 0,
+      "stdout": "/usr/lib/llvm-18/bin/clang: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=ee95d17c66c8efd6f7e8518518fbc76b988ce47c, stripped\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sha256sum",
+        "/usr/lib/llvm-18/bin/clang"
+      ],
+      "exit": 0,
+      "stdout": "8ef402d453d1ba4902e4ee0f0f847f6cfa01400c95aa43c24e97818b9c0e3f45  /usr/lib/llvm-18/bin/clang\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage2-20261118/upstream",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "f146846aebbd087ec58b23a3cdb3c5fbd26b5e34\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage2-20261118/upstream",
+        "status",
+        "--porcelain"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "exit": 0,
+      "stdout": "/home/gubingren/a4-stage3-20261123-local\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local",
+        "branch",
+        "--show-current"
+      ],
+      "exit": 0,
+      "stdout": "homework04\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "057d4e5a0d70e88ab3ab24db13900440dbd69ebb\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "exit": 0,
+      "stdout": "## homework04\n?? A4/\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local",
+        "remote",
+        "-v"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local/A4",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "exit": 0,
+      "stdout": "/home/gubingren/a4-stage3-20261123-local\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local/A4",
+        "branch",
+        "--show-current"
+      ],
+      "exit": 0,
+      "stdout": "homework04\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local/A4",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "057d4e5a0d70e88ab3ab24db13900440dbd69ebb\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local/A4",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "exit": 0,
+      "stdout": "## homework04\n?? ./\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local/A4",
+        "remote",
+        "-v"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local",
+        "branch",
+        "--show-current"
+      ],
+      "exit": 0,
+      "stdout": "homework04\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "stdout": "057d4e5a0d70e88ab3ab24db13900440dbd69ebb\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/gubingren/a4-stage3-20261123-local",
+        "remote",
+        "-v"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "status": "PASS",
+  "os_release": "PRETTY_NAME=\"Ubuntu 24.04 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n",
+  "historical_archives": [
+    {
+      "name": "A4_Stage1_Review.zip",
+      "sha256": "bcf1c35b2d1b1c7217ff1b185318601ce6957251ca45fb0db323b8ede3ff1a4e"
+    },
+    {
+      "name": "A4_Stage2_Review.zip",
+      "sha256": "f610dccb0e64d7f18770a4ae554a5ce9b39701d6e1ddd1cdda5c362ca4ce25dd"
+    },
+    {
+      "name": "A4_Stage3_Review.zip",
+      "sha256": "a5baeb0c472c1b9d68fbc6f8303abb89d96a955069ee579032b0422234d3a14b"
+    },
+    {
+      "name": "A4_Stage3_Consistency_Fix_Review.zip",
+      "sha256": "62f96dd0937abae797e5f6292373f6da9c69c367fb6009aa0e7c34fa6b5ee643"
+    }
+  ],
+  "frozen_files": [
+    {
+      "path": "code/benchmark_algorithms.h",
+      "sha256": "34c8acfabfe00ea4dd477932e968c53939172b380fc4fcc172d906983aecc355"
+    },
+    {
+      "path": "code/benchmark_results.h",
+      "sha256": "0c08e0fda574557ffa1529966ce73f77025dc323c1403e1df221b3052e4e0d96"
+    },
+    {
+      "path": "code/benchmark_stdint.hpp",
+      "sha256": "e4e442ebc6802659a21c5b59c44900e2ae36f94b05acefe8558f3d3bca471f5a"
+    },
+    {
+      "path": "code/benchmark_timer.h",
+      "sha256": "e461e3fc874fa7b21ec7d7387f3166cfce2aa1819684430c11953f217926e66d"
+    },
+    {
+      "path": "code/benchmark_typenames.h",
+      "sha256": "3f1e34bab5ac3b1b2569d6f52b73cc6648754aae451bea43512d6fe49face27a"
+    },
+    {
+      "path": "code/LICENSE.md",
+      "sha256": "c79902ea2bba21c6c54cc27facc2813d5ccda81c40a88d1a5f24273ac63c8105"
+    },
+    {
+      "path": "code/LICENSE_1_0_0.txt",
+      "sha256": "7d70e437c4d1c97bc49b38d823f066500269121b942c352ae83fca98d9b6bba1"
+    },
+    {
+      "path": "code/sum_sequence.cpp",
+      "sha256": "ce7a373aa5fc9cd2fae3289b149ab7402051d8427619066dcba0640d38276254"
+    },
+    {
+      "path": "evidence/formal-order.json",
+      "sha256": "a5c486ad4b72828730ae5ccd028dbb174d34e1190975c992145e1ae10e6679a9"
+    },
+    {
+      "path": "evidence/source-hashes.json",
+      "sha256": "987fd2c66d05811da52829ca4c87102ef330a492cfa841badd71c4748133ba3b"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "f4719a83a4e69f563da11c9c2daaa28e2364ee553203f5e403219d43978c75fc"
+    },
+    {
+      "path": "README.md",
+      "sha256": "bf8771b90f7bdfdf9618bec5982b6b3841c0bb964b5d513ad801cbca1886263e"
+    },
+    {
+      "path": "results/smoke/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/smoke/20261123T101311/plan.json",
+      "sha256": "783bf0fbd9c7e7c94c41bde978094d992d6dd4cd7c6944bd8e8f3433054421ec"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/binary",
+      "sha256": "ae66ee6edccd4b7b8c9ec56a6b5e41a57dfbc2d8bda9f17460aa286617ffcc65"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/build.log",
+      "sha256": "3f6e6e18bd466744f18fae634d6f604eb32f9aa26003291ca69945c9f4665c5b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/clean.log",
+      "sha256": "c3a570bb7dc805228c889c9ff7ea0820cba08b2f6ed4e0866900f4ca2bf93547"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/compiler-paths.txt",
+      "sha256": "451688822125fd916e790ba01f3da897c3d5db14e683bc4d6bfc69c4cdb38a8b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/metadata.json",
+      "sha256": "cae99329faf692b03e6e01de5c5459810741418e68902585e58e44e5e098f01a"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/metrics.json",
+      "sha256": "7262426b502c1d2c400dbe4b8352e64a497b710c1893e2f038bec91f2be0caff"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/report.txt",
+      "sha256": "0a9258bb36de3bd31b1046d897e42fd02451b5bd05c4d934ad06ded554009cdc"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/run.log",
+      "sha256": "c68ced30ccfb6a0822a53342e0ed74c86422191cebded064a3fd0e6789d0bde3"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/size.txt",
+      "sha256": "8d6df682c88584bb71b08aa308ae0f989129b5e9893b3c08a199ebf3fb0acbe7"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/stat-bytes.txt",
+      "sha256": "e1f87a1a8b9b5e8263b2d0fe469c59b809de992e1783cae8553194e88c78a700"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O0/stat.txt",
+      "sha256": "12f5e8d5ccc0d3ca690de3c1ac17190f30c582fa614868a2b1e5ba109aaba2b4"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/binary",
+      "sha256": "232be7bb73c4d529f2c000f26b81e4f5ac2df2b0a2bc8090ce882c0a03741476"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/build.log",
+      "sha256": "0e6527202247a4be9d4f144129a000aaeaf5c8b2cd773f89a41f95ceaf43dc64"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/clean.log",
+      "sha256": "a944f6b7ef68a28164c63e95cf2f38e10d45e0b4f07fe36a8afe9ffd680506c6"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/compiler-paths.txt",
+      "sha256": "451688822125fd916e790ba01f3da897c3d5db14e683bc4d6bfc69c4cdb38a8b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/metadata.json",
+      "sha256": "8f6d5fa682aab57ccfe3a18e40cefb573bf625d9fb8720b7a0ccb4c53360e16b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/metrics.json",
+      "sha256": "3bc8ddd817ff22e631f6f4fdfdf6cb0a16560a2baab2ca50b574e4dfdea32274"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/report.txt",
+      "sha256": "6de2782e7e60c4cf364e480f24b2889e27466e1480c5646edaecab7321deb2c3"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/run.log",
+      "sha256": "d3d1a1f5c51bed679edc30d47dbc96cdccde67eca70c112b0d2a7b5a29772521"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/size.txt",
+      "sha256": "9e67e0b0fa6719a15f72f619f892c722f6262b27e6b2d30e15d0662bd2e40243"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/stat-bytes.txt",
+      "sha256": "5ed439fdc631545a268ffa3a38faa1ebc7e3e1932a0afeff4511b3e2526d7519"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O1/stat.txt",
+      "sha256": "7f91fb21e1f6ad4f2cfb14cc3e0e71f8939e39b5e16457764a2ec0dfc948052e"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/binary",
+      "sha256": "ba8aafdee4f28f0e17d3937cdfd4c4e8046f4e735bba227405aa82fc5e6541db"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/build.log",
+      "sha256": "a53e1bd85fba170bf96eea303cd67ac48e7e68398c99af6101811a30b8da327b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/clean.log",
+      "sha256": "69d31ea37efd88344f25a6a1e1e89c615e3eb19a7191e1a19f33fd176fa17150"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/compiler-paths.txt",
+      "sha256": "451688822125fd916e790ba01f3da897c3d5db14e683bc4d6bfc69c4cdb38a8b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/metadata.json",
+      "sha256": "5a3ceefd9efad604ee405059acf11c6608acaecd435aea583932aef36005d82a"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/metrics.json",
+      "sha256": "aef47b804c0989406e4c162a0100f72e6933af96d1f6ffa8d443198ecd0bd665"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/report.txt",
+      "sha256": "6388edf1b75fe8773b0aa2091e2284f8786005f0c8c29ce9b1b1087a4fd9406c"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/run.log",
+      "sha256": "b4493d50b7b16835d45d1235d7a3521bddaa4a313a3f4be408edbeb3c6e29466"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/size.txt",
+      "sha256": "2a1fc18aa730609d98d3e8584242973fa59fe4f14d2d66f068f2f69558628d34"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/stat-bytes.txt",
+      "sha256": "9c0145fa28ac4a455fe28a3b7081ee5a734673b148e155d1ee0c98d6d862e44a"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O2/stat.txt",
+      "sha256": "9c8994ffff8c1c707bf97f6cae8f025ccda49b4f233f42eff706ac528a36ce5d"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/binary",
+      "sha256": "ae3d521022c74b80bb5e30b1d7c578261ae72383e0d68c38ffaa72a1ddec690d"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/build.log",
+      "sha256": "450b229590026d54104cc8872bf29a220a3a4a0eb5778855d07ac30a933009c9"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/clean.log",
+      "sha256": "509cf32386c6bb6046805234508f1977359781805e37ced862f56911d22d9df4"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/compiler-paths.txt",
+      "sha256": "451688822125fd916e790ba01f3da897c3d5db14e683bc4d6bfc69c4cdb38a8b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/metadata.json",
+      "sha256": "dad841bf2af6ed9c1978edcbd3cc1169d669097106af53bc52baa51921639930"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/metrics.json",
+      "sha256": "323a59153da6909ba64b27223bff883eb5698ca02a4d2ed32cd0bf40c1b19d82"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/report.txt",
+      "sha256": "51b48ec4b23630d21f05130b2b9409a6d2409ab181c9a8548aadafe1466aa839"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/run.log",
+      "sha256": "2a5ae1567c457d424b6e1c22082cbc3ef16fb7598a7e42d6732d1fc80ffbb538"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/size.txt",
+      "sha256": "e7833aaa3a1be90ab5a62360e6c15622df366dddd153cafcfb80d16a4e393ff4"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/stat-bytes.txt",
+      "sha256": "062f705572fb0e835571526246a2f488f4d2952b1b8125261cc134ea3ceca68a"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/clang-O3/stat.txt",
+      "sha256": "942b7a69e8467f793731ae61542a3cc2478e22a8ec76b0232cc240b8c456dba9"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/binary",
+      "sha256": "929d4416a30a5dfaea963b2c45e4282a13620caf20833c231dfb0490f221b89a"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/build.log",
+      "sha256": "43e1f5a829c6b07b14149ec3d7a1aa44649459cb9541757a0048be041741f310"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/clean.log",
+      "sha256": "5beee2f6ef3cca97d170561b2592ccfafd936322298823fec9e1d67724c0841b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/compiler-paths.txt",
+      "sha256": "a452c81938be0b0962f904860e8e22bd6a762b37ac11b304f7e0fa1c7a72a41b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/metadata.json",
+      "sha256": "148e7e7258526747f8e8b0b76eb406606f09dd1ed9cfb078ed9e165b9c4fa1d0"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/metrics.json",
+      "sha256": "1ddef2471785c140cad742d7739d84cba2078816d40323f32ab3e6c249d35cc3"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/report.txt",
+      "sha256": "7bf1660d80b98c3dbdee7fd5d4768e6dcbb8ce634a6db5e6d5a19c340e09942e"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/run.log",
+      "sha256": "850b430dd25b8a9a7ed8b0b2f1cf4bb9f4888fc8d15a569ab1bdd8b9059ab4eb"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/size.txt",
+      "sha256": "64b3e9ce77f0a956af840eb3567dec391a9b9fa7d8e70adb3444ab0f81e97ee0"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/stat-bytes.txt",
+      "sha256": "b61310fe627e82de15bd0ebc430af70f92595b625d206039d33fd91513306aae"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O0/stat.txt",
+      "sha256": "cb3014db560f6d7e5758309f88843e74c20b23abd8f895b01486b0237017870b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/binary",
+      "sha256": "859af7520ce313dcec3dd731dce000b77cba9e5f9b3ff030d4fe2c85defb007d"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/build.log",
+      "sha256": "47a739d027746f64197ff1b36743d83f06b0c449750ad00cd299df5a9821c4c3"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/clean.log",
+      "sha256": "3bc376b079b711834c2c815d78590e6d5d1f92e79f15a0132bc615e61287cd5e"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/compiler-paths.txt",
+      "sha256": "a452c81938be0b0962f904860e8e22bd6a762b37ac11b304f7e0fa1c7a72a41b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/metadata.json",
+      "sha256": "eab149116255f88d03ad19db2ebd099da6ed8a9207a27dd8c8d51d7f19a37d78"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/metrics.json",
+      "sha256": "654a22dfd107cc7380bd275d18ad7700d5d0f773e30958e8b7bb4cded94d0ae2"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/report.txt",
+      "sha256": "f1b3de33c2957eddf980b5eba26e5d9ddeb4e1bf17e9bf1b3d24c0cb4fc5ca1d"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/run.log",
+      "sha256": "4cd5a8cca00edd1f6cfce958fd5e02156c96d3d3f8d04dd87e9bcb5eb0faa37e"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/size.txt",
+      "sha256": "b6733047be2f9352ccaf56121a775199a286caa1a3a1e9daf01411b9805a6c6d"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/stat-bytes.txt",
+      "sha256": "b493d654e5e670e30cf8327adf404cdd045797a35fde62776eba01cf48aa3af9"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O1/stat.txt",
+      "sha256": "9dcc944c72c6a836d49f52affe9f44732b4331aaf6ff0eafe64b8b4b83562075"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/binary",
+      "sha256": "af13e3a0a87573c6db60ce98116f762c9866e9ec410104b7922868d8c702269a"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/build.log",
+      "sha256": "e69adfbd49cdf5ad66e5dcba83590dd4da6e7aaa862249ffac8b8a46576f1f72"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/clean.log",
+      "sha256": "515568055c3087c61063363e65c83c7310b3ecc9f84076f6221788806ebd4823"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/compiler-paths.txt",
+      "sha256": "a452c81938be0b0962f904860e8e22bd6a762b37ac11b304f7e0fa1c7a72a41b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/metadata.json",
+      "sha256": "77fc6f9a810620c232aa93a1782dbad6146ae930097b87cb2a1c6c19404c2d5d"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/metrics.json",
+      "sha256": "48aaa1ba527782e6971cac27fdb830203471cbbb5d124347bce8b53708e6bac9"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/report.txt",
+      "sha256": "7d9db35395d711785d7eb56c9b06d7037d8e8aa31881082c415827e003488c46"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/run.log",
+      "sha256": "af8fe2ee9651bb68c93597ca231f7dcaf7b708b00cc4ca3747541cd0097c0e4a"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/size.txt",
+      "sha256": "4c49ea981884ea14d91fb915654b8436263e6f1edbfac1c02494a0ff0fdbe783"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/stat-bytes.txt",
+      "sha256": "a15911b1b07a4d480eea40b110434ef1c1dadfc8e330c26c87c3277e3466abe6"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O2/stat.txt",
+      "sha256": "880b32056d19f45a34d5969670404e0f20295a3ef190726aec3eacb538c32b33"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/binary",
+      "sha256": "ab48c33c6c6fe40694644f9397fed3eb4b7ba31998c31500325e061c23974251"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/build.log",
+      "sha256": "608010e7af133880660163cccca4244d890ced041485a4be35b4b340ceefad1c"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/clean.log",
+      "sha256": "0d4226c3a9f175bb3b0232735989fafd047a11e036324ae1baa3524846e79b9e"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/compiler-paths.txt",
+      "sha256": "a452c81938be0b0962f904860e8e22bd6a762b37ac11b304f7e0fa1c7a72a41b"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/metadata.json",
+      "sha256": "321d40d8bcf8319625893af6beeba341cb2029eefdf6fec060e312a709e4cea5"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/metrics.json",
+      "sha256": "3ef4d0bb31961e8a6670763f1537c036ea571f3f0dd0412cefe140e78ec59bb2"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/report.txt",
+      "sha256": "531986eda73336bc7970def857922d735f7a981a734b20b4acf45b2e49224507"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/run.log",
+      "sha256": "82cb73877dd7eb802dff70a78d9b015296c5a8efb6c0a0a799ec3b0c0566db33"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/size.txt",
+      "sha256": "52a66e67898a90afeab8fdedb372efbec5f30cf27e55a3902a3b68992b709bb6"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/stat-bytes.txt",
+      "sha256": "ca850ff685012d969a35b6a16df8042686ccafa09145e26fceafd54537faa3cf"
+    },
+    {
+      "path": "results/smoke/20261123T101311/round-01/gcc-O3/stat.txt",
+      "sha256": "cc9ff7decb3a5ed810256a5d75ebc9ca3c1e10dfc9af41a7c41da41df3bbfe70"
+    },
+    {
+      "path": "scripts/analyze.py",
+      "sha256": "8fdec9ee2fe0eb98c066e824a151b9eba0c4b114846fb70a13181b7a10f6d4ef"
+    },
+    {
+      "path": "scripts/expected-output.json",
+      "sha256": "fc555c1bb0b6939013bef744f4f697a16ad9ea01b87e2569669ed55382bf1b12"
+    },
+    {
+      "path": "scripts/plan.py",
+      "sha256": "c5f02383917ee161b8209e280f0e9c0705175f94a93331e0ec9b0e302ca39d01"
+    },
+    {
+      "path": "scripts/qa.py",
+      "sha256": "5a54fa435d46f60888fe4814c6153656e5a9c0802d2d5b907fd64eaffbd7a7f7"
+    },
+    {
+      "path": "scripts/report.py",
+      "sha256": "0ab9b8b3570523610e465829313ad2501f974833b82d048eb68e55aa922775ab"
+    },
+    {
+      "path": "scripts/run.py",
+      "sha256": "473b9937613ce2186677c5e4c41d419cba30aa212f6a43294570d801bfee85c3"
+    },
+    {
+      "path": "scripts/run_experiments.sh",
+      "sha256": "2377d212ecb8e229831ad146b412b48b3aca2b53e4af17fc9491eeeb12fd37db"
+    },
+    {
+      "path": "scripts/validate.py",
+      "sha256": "d4f2e38bb68c93a3609ace2903f70e9d3776347397d29b3db4cc7bf1c99980af"
+    }
+  ],
+  "origin_note": "B has no origin; no commit or push is requested.",
+  "approved_plan": {
+    "seed": 20261123,
+    "entries": [
+      {
+        "round": 1,
+        "family": "gcc",
+        "optimization": "-O3"
+      },
+      {
+        "round": 1,
+        "family": "clang",
+        "optimization": "-O1"
+      },
+      {
+        "round": 1,
+        "family": "gcc",
+        "optimization": "-O2"
+      },
+      {
+        "round": 1,
+        "family": "gcc",
+        "optimization": "-O0"
+      },
+      {
+        "round": 1,
+        "family": "clang",
+        "optimization": "-O0"
+      },
+      {
+        "round": 1,
+        "family": "clang",
+        "optimization": "-O2"
+      },
+      {
+        "round": 1,
+        "family": "gcc",
+        "optimization": "-O1"
+      },
+      {
+        "round": 1,
+        "family": "clang",
+        "optimization": "-O3"
+      },
+      {
+        "round": 2,
+        "family": "gcc",
+        "optimization": "-O2"
+      },
+      {
+        "round": 2,
+        "family": "clang",
+        "optimization": "-O3"
+      },
+      {
+        "round": 2,
+        "family": "gcc",
+        "optimization": "-O3"
+      },
+      {
+        "round": 2,
+        "family": "clang",
+        "optimization": "-O0"
+      },
+      {
+        "round": 2,
+        "family": "gcc",
+        "optimization": "-O0"
+      },
+      {
+        "round": 2,
+        "family": "gcc",
+        "optimization": "-O1"
+      },
+      {
+        "round": 2,
+        "family": "clang",
+        "optimization": "-O1"
+      },
+      {
+        "round": 2,
+        "family": "clang",
+        "optimization": "-O2"
+      },
+      {
+        "round": 3,
+        "family": "clang",
+        "optimization": "-O3"
+      },
+      {
+        "round": 3,
+        "family": "gcc",
+        "optimization": "-O3"
+      },
+      {
+        "round": 3,
+        "family": "gcc",
+        "optimization": "-O1"
+      },
+      {
+        "round": 3,
+        "family": "gcc",
+        "optimization": "-O2"
+      },
+      {
+        "round": 3,
+        "family": "clang",
+        "optimization": "-O2"
+      },
+      {
+        "round": 3,
+        "family": "gcc",
+        "optimization": "-O0"
+      },
+      {
+        "round": 3,
+        "family": "clang",
+        "optimization": "-O1"
+      },
+      {
+        "round": 3,
+        "family": "clang",
+        "optimization": "-O0"
+      }
+    ]
+  },
+  "smoke_records": 8,
+  "finished": "2026-11-23T10:52:00.140125+08:00"
+}

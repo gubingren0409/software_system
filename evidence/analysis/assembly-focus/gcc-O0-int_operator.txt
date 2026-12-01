@@ -1,0 +1,25 @@
+000000000006b7f2 <accumulate1<int const*, int>::operator()(int const*, unsigned long)>:
+   6b7f2:	endbr64
+   6b7f6:	push   rbp
+   6b7f7:	mov    rbp,rsp
+   6b7fa:	mov    QWORD PTR [rbp-0x18],rdi
+   6b7fe:	mov    QWORD PTR [rbp-0x20],rsi
+   6b802:	mov    QWORD PTR [rbp-0x28],rdx
+   6b806:	mov    DWORD PTR [rbp-0xc],0x0
+   6b80d:	mov    QWORD PTR [rbp-0x8],0x0
+   6b815:	jmp    6b834 <accumulate1<int const*, int>::operator()(int const*, unsigned long)+0x42>
+   6b817:	mov    rax,QWORD PTR [rbp-0x8]
+   6b81b:	lea    rdx,[rax*4+0x0]
+   6b823:	mov    rax,QWORD PTR [rbp-0x20]
+   6b827:	add    rax,rdx
+   6b82a:	mov    eax,DWORD PTR [rax]
+   6b82c:	add    DWORD PTR [rbp-0xc],eax
+   6b82f:	add    QWORD PTR [rbp-0x8],0x1
+   6b834:	mov    rax,QWORD PTR [rbp-0x8]
+   6b838:	cmp    rax,QWORD PTR [rbp-0x28]
+   6b83c:	jb     6b817 <accumulate1<int const*, int>::operator()(int const*, unsigned long)+0x25>
+   6b83e:	mov    eax,DWORD PTR [rbp-0xc]
+   6b841:	pop    rbp
+   6b842:	ret
+   6b843:	nop
+

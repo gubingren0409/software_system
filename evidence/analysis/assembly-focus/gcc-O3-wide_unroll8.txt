@@ -1,0 +1,880 @@
+000000000001ada0 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>:
+   1ada0:	endbr64
+   1ada4:	push   r15
+   1ada6:	push   r14
+   1ada8:	push   r13
+   1adaa:	mov    r13,rdi
+   1adad:	push   r12
+   1adaf:	mov    r12,rsi
+   1adb2:	push   rbp
+   1adb3:	push   rbx
+   1adb4:	sub    rsp,0x5b8
+   1adbb:	mov    QWORD PTR [rsp+0x580],rdx
+   1adc3:	mov    rax,QWORD PTR fs:0x28
+   1adcc:	mov    QWORD PTR [rsp+0x5a8],rax
+   1add4:	xor    eax,eax
+   1add6:	call   2320 <clock@plt>
+   1addb:	mov    esi,DWORD PTR [rip+0xbb233]        # d6014 <iterations>
+   1ade1:	mov    QWORD PTR [rip+0xbb3d0],rax        # d61b8 <start_time>
+   1ade8:	test   esi,esi
+   1adea:	jle    1b065 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x2c5>
+   1adf0:	lea    rdi,[r12-0x8]
+   1adf5:	lea    rbx,[r12-0x7]
+   1adfa:	xor    r15d,r15d
+   1adfd:	mov    r10,rdi
+   1ae00:	mov    QWORD PTR [rsp+0x578],rdi
+   1ae08:	shr    r10,0x3
+   1ae0c:	add    r10,0x1
+   1ae10:	mov    rax,r10
+   1ae13:	mov    rbp,r10
+   1ae16:	mov    QWORD PTR [rsp+0x588],r10
+   1ae1e:	and    rax,0xfffffffffffffff0
+   1ae22:	shr    rbp,0x4
+   1ae26:	shl    rax,0x3
+   1ae2a:	shl    rbp,0x7
+   1ae2e:	mov    QWORD PTR [rsp+0x598],rax
+   1ae36:	add    rax,r13
+   1ae39:	add    rbp,r13
+   1ae3c:	mov    QWORD PTR [rsp+0x590],rax
+   1ae44:	mov    rax,r12
+   1ae47:	mov    r12,r13
+   1ae4a:	mov    r13,rbx
+   1ae4d:	mov    rbx,rax
+   1ae50:	cmp    rbx,0x7
+   1ae54:	je     1c1b0 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1410>
+   1ae5a:	cmp    QWORD PTR [rsp+0x578],0x77
+   1ae63:	jbe    1ae6f <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xcf>
+   1ae65:	cmp    r13,0xfffffffffffffff8
+   1ae69:	jbe    1b0f0 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x350>
+   1ae6f:	mov    rdx,r12
+   1ae72:	xor    ecx,ecx
+   1ae74:	xor    edi,edi
+   1ae76:	cs nop WORD PTR [rax+rax*1+0x0]
+   1ae80:	movzx  r8d,BYTE PTR [rdx]
+   1ae84:	movzx  eax,BYTE PTR [rdx+0x1]
+   1ae88:	add    rdi,0x8
+   1ae8c:	add    rdx,0x8
+   1ae90:	add    rax,r8
+   1ae93:	movzx  r8d,BYTE PTR [rdx-0x6]
+   1ae98:	add    rax,r8
+   1ae9b:	movzx  r8d,BYTE PTR [rdx-0x5]
+   1aea0:	add    rax,r8
+   1aea3:	movzx  r8d,BYTE PTR [rdx-0x4]
+   1aea8:	add    rax,r8
+   1aeab:	movzx  r8d,BYTE PTR [rdx-0x3]
+   1aeb0:	add    rax,r8
+   1aeb3:	movzx  r8d,BYTE PTR [rdx-0x2]
+   1aeb8:	add    rax,r8
+   1aebb:	movzx  r8d,BYTE PTR [rdx-0x1]
+   1aec0:	add    rax,r8
+   1aec3:	add    rcx,rax
+   1aec6:	cmp    rdi,r13
+   1aec9:	jb     1ae80 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xe0>
+   1aecb:	cmp    rdi,rbx
+   1aece:	jae    1af59 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1b9>
+   1aed4:	movzx  eax,BYTE PTR [r12+rdi*1]
+   1aed9:	add    rcx,rax
+   1aedc:	lea    rax,[rdi+0x1]
+   1aee0:	cmp    rax,rbx
+   1aee3:	jae    1af59 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1b9>
+   1aee5:	movzx  eax,BYTE PTR [r12+rdi*1+0x1]
+   1aeeb:	add    rcx,rax
+   1aeee:	lea    rax,[rdi+0x2]
+   1aef2:	cmp    rax,rbx
+   1aef5:	jae    1af59 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1b9>
+   1aef7:	movzx  eax,BYTE PTR [r12+rdi*1+0x2]
+   1aefd:	add    rcx,rax
+   1af00:	lea    rax,[rdi+0x3]
+   1af04:	cmp    rax,rbx
+   1af07:	jae    1af59 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1b9>
+   1af09:	movzx  eax,BYTE PTR [r12+rax*1]
+   1af0e:	add    rcx,rax
+   1af11:	lea    rax,[rdi+0x4]
+   1af15:	cmp    rax,rbx
+   1af18:	jae    1af59 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1b9>
+   1af1a:	movzx  eax,BYTE PTR [r12+rdi*1+0x4]
+   1af20:	add    rcx,rax
+   1af23:	lea    rax,[rdi+0x5]
+   1af27:	cmp    rax,rbx
+   1af2a:	jae    1af59 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1b9>
+   1af2c:	movzx  eax,BYTE PTR [r12+rdi*1+0x5]
+   1af32:	add    rcx,rax
+   1af35:	lea    rax,[rdi+0x6]
+   1af39:	cmp    rax,rbx
+   1af3c:	jae    1af59 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1b9>
+   1af3e:	movzx  eax,BYTE PTR [r12+rdi*1+0x6]
+   1af44:	add    rcx,rax
+   1af47:	lea    rax,[rdi+0x7]
+   1af4b:	cmp    rax,rbx
+   1af4e:	jae    1af59 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1b9>
+   1af50:	movzx  eax,BYTE PTR [r12+rdi*1+0x7]
+   1af56:	add    rcx,rax
+   1af59:	movzx  eax,BYTE PTR [rip+0xbb0b0]        # d6010 <init_value>
+   1af60:	mov    QWORD PTR [rsp+0x10],rcx
+   1af65:	shl    eax,0x6
+   1af68:	cmp    al,cl
+   1af6a:	mov    BYTE PTR [rsp],al
+   1af6d:	je     1b058 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x2b8>
+   1af73:	mov    edx,0x5
+   1af78:	lea    rsi,[rip+0xac254]        # c71d3 <_IO_stdin_used+0x1d3>
+   1af7f:	lea    rdi,[rip+0xbb0ba]        # d6040 <std::cout@GLIBCXX_3.4>
+   1af86:	call   23e0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   1af8b:	mov    rax,QWORD PTR [rsp+0x580]
+   1af93:	lea    rdi,[rip+0xbb0a6]        # d6040 <std::cout@GLIBCXX_3.4>
+   1af9a:	mov    rdx,QWORD PTR [rax+0x8]
+   1af9e:	mov    rsi,QWORD PTR [rax]
+   1afa1:	call   23e0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   1afa6:	mov    edx,0xd
+   1afab:	lea    rsi,[rip+0xac227]        # c71d9 <_IO_stdin_used+0x1d9>
+   1afb2:	mov    rdi,rax
+   1afb5:	mov    r14,rax
+   1afb8:	call   23e0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   1afbd:	mov    rcx,QWORD PTR [rsp+0x10]
+   1afc2:	mov    BYTE PTR [rsp+0x5a7],cl
+   1afc9:	mov    rax,QWORD PTR [r14]
+   1afcc:	mov    rax,QWORD PTR [rax-0x18]
+   1afd0:	cmp    QWORD PTR [r14+rax*1+0x10],0x0
+   1afd6:	je     1c198 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x13f8>
+   1afdc:	mov    rdi,r14
+   1afdf:	lea    rsi,[rsp+0x5a7]
+   1afe7:	mov    edx,0x1
+   1afec:	call   23e0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   1aff1:	mov    r14,rax
+   1aff4:	mov    edx,0xc
+   1aff9:	lea    rsi,[rip+0xac1e7]        # c71e7 <_IO_stdin_used+0x1e7>
+   1b000:	mov    rdi,r14
+   1b003:	call   23e0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   1b008:	movzx  eax,BYTE PTR [rsp]
+   1b00c:	mov    BYTE PTR [rsp+0x5a7],al
+   1b013:	mov    rax,QWORD PTR [r14]
+   1b016:	mov    rax,QWORD PTR [rax-0x18]
+   1b01a:	cmp    QWORD PTR [r14+rax*1+0x10],0x0
+   1b020:	je     1c180 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x13e0>
+   1b026:	mov    rdi,r14
+   1b029:	lea    rsi,[rsp+0x5a7]
+   1b031:	mov    edx,0x1
+   1b036:	call   23e0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   1b03b:	mov    r14,rax
+   1b03e:	lea    rsi,[rip+0xac174]        # c71b9 <_IO_stdin_used+0x1b9>
+   1b045:	mov    edx,0x1
+   1b04a:	mov    rdi,r14
+   1b04d:	call   23e0 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   1b052:	mov    esi,DWORD PTR [rip+0xbafbc]        # d6014 <iterations>
+   1b058:	add    r15d,0x1
+   1b05c:	cmp    r15d,esi
+   1b05f:	jl     1ae50 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xb0>
+   1b065:	mov    rsi,QWORD PTR [rsp+0x580]
+   1b06d:	lea    rdi,[rip+0xbb0ec]        # d6160 <gLabels[abi:cxx11]>
+   1b074:	call   4020 <std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::push_back(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   1b079:	mov    rax,QWORD PTR [rip+0xbb110]        # d6190 <gLabels[abi:cxx11]+0x30>
+   1b080:	cmp    rax,QWORD PTR [rip+0xbb111]        # d6198 <gLabels[abi:cxx11]+0x38>
+   1b087:	mov    rdx,QWORD PTR [rip+0xbb11a]        # d61a8 <gLabels[abi:cxx11]+0x48>
+   1b08e:	je     1c1d3 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1433>
+   1b094:	mov    rbx,QWORD PTR [rax-0x20]
+   1b098:	call   2320 <clock@plt>
+   1b09d:	mov    QWORD PTR [rip+0xbb10c],rax        # d61b0 <end_time>
+   1b0a4:	mov    rdx,QWORD PTR [rsp+0x5a8]
+   1b0ac:	sub    rdx,QWORD PTR fs:0x28
+   1b0b5:	jne    1c200 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1460>
+   1b0bb:	sub    rax,QWORD PTR [rip+0xbb0f6]        # d61b8 <start_time>
+   1b0c2:	pxor   xmm0,xmm0
+   1b0c6:	mov    rdi,rbx
+   1b0c9:	cvtsi2sd xmm0,rax
+   1b0ce:	divsd  xmm0,QWORD PTR [rip+0xac292]        # c7368 <_IO_stdin_used+0x368>
+   1b0d6:	add    rsp,0x5b8
+   1b0dd:	pop    rbx
+   1b0de:	pop    rbp
+   1b0df:	pop    r12
+   1b0e1:	pop    r13
+   1b0e3:	pop    r14
+   1b0e5:	pop    r15
+   1b0e7:	jmp    2a10 <record_result(double, char const*)>
+   1b0ec:	nop    DWORD PTR [rax+0x0]
+   1b0f0:	movdqa xmm3,XMMWORD PTR [rip+0xac288]        # c7380 <_IO_stdin_used+0x380>
+   1b0f8:	mov    rax,r12
+   1b0fb:	pxor   xmm10,xmm10
+   1b100:	pxor   xmm9,xmm9
+   1b105:	pxor   xmm8,xmm8
+   1b10a:	movaps XMMWORD PTR [rsp+0x400],xmm3
+   1b112:	pxor   xmm3,xmm3
+   1b116:	movaps XMMWORD PTR [rsp+0x3f0],xmm3
+   1b11e:	movaps XMMWORD PTR [rsp+0x3e0],xmm3
+   1b126:	movaps XMMWORD PTR [rsp+0x3d0],xmm3
+   1b12e:	movaps XMMWORD PTR [rsp+0x3c0],xmm3
+   1b136:	movaps XMMWORD PTR [rsp+0x3b0],xmm3
+   1b13e:	movaps XMMWORD PTR [rsp+0x3a0],xmm3
+   1b146:	movaps XMMWORD PTR [rsp+0x390],xmm3
+   1b14e:	movaps XMMWORD PTR [rsp+0x380],xmm3
+   1b156:	movaps XMMWORD PTR [rsp+0x370],xmm3
+   1b15e:	movaps XMMWORD PTR [rsp+0x360],xmm3
+   1b166:	movaps XMMWORD PTR [rsp+0x350],xmm3
+   1b16e:	movaps XMMWORD PTR [rsp+0x340],xmm3
+   1b176:	movaps XMMWORD PTR [rsp+0x330],xmm3
+   1b17e:	movaps XMMWORD PTR [rsp+0x320],xmm3
+   1b186:	movaps XMMWORD PTR [rsp+0x310],xmm3
+   1b18e:	movaps XMMWORD PTR [rsp+0x300],xmm3
+   1b196:	movaps XMMWORD PTR [rsp+0x2f0],xmm3
+   1b19e:	movaps XMMWORD PTR [rsp+0x2e0],xmm3
+   1b1a6:	movaps XMMWORD PTR [rsp+0x2d0],xmm3
+   1b1ae:	movaps XMMWORD PTR [rsp+0x2c0],xmm3
+   1b1b6:	movaps XMMWORD PTR [rsp+0x2b0],xmm3
+   1b1be:	movaps XMMWORD PTR [rsp+0x2a0],xmm3
+   1b1c6:	movaps XMMWORD PTR [rsp+0x290],xmm3
+   1b1ce:	movaps XMMWORD PTR [rsp+0x280],xmm3
+   1b1d6:	movaps XMMWORD PTR [rsp+0x270],xmm3
+   1b1de:	movaps XMMWORD PTR [rsp+0x260],xmm3
+   1b1e6:	movaps XMMWORD PTR [rsp+0x250],xmm3
+   1b1ee:	movaps XMMWORD PTR [rsp+0x240],xmm3
+   1b1f6:	movaps XMMWORD PTR [rsp+0x230],xmm3
+   1b1fe:	movaps XMMWORD PTR [rsp+0x220],xmm3
+   1b206:	movaps XMMWORD PTR [rsp+0x210],xmm3
+   1b20e:	movaps XMMWORD PTR [rsp+0x200],xmm3
+   1b216:	movaps XMMWORD PTR [rsp+0x1f0],xmm3
+   1b21e:	movaps XMMWORD PTR [rsp+0x1e0],xmm3
+   1b226:	movaps XMMWORD PTR [rsp+0x1d0],xmm3
+   1b22e:	movaps XMMWORD PTR [rsp+0x1c0],xmm3
+   1b236:	movaps XMMWORD PTR [rsp+0x1b0],xmm3
+   1b23e:	movaps XMMWORD PTR [rsp+0x1a0],xmm3
+   1b246:	movaps XMMWORD PTR [rsp+0x190],xmm3
+   1b24e:	movaps XMMWORD PTR [rsp+0x180],xmm3
+   1b256:	movaps XMMWORD PTR [rsp+0x170],xmm3
+   1b25e:	movaps XMMWORD PTR [rsp+0x160],xmm3
+   1b266:	movaps XMMWORD PTR [rsp+0x150],xmm3
+   1b26e:	movaps XMMWORD PTR [rsp+0x140],xmm3
+   1b276:	movaps XMMWORD PTR [rsp+0x130],xmm3
+   1b27e:	movaps XMMWORD PTR [rsp+0x120],xmm3
+   1b286:	movaps XMMWORD PTR [rsp+0x110],xmm3
+   1b28e:	movaps XMMWORD PTR [rsp+0x100],xmm3
+   1b296:	movaps XMMWORD PTR [rsp+0xf0],xmm3
+   1b29e:	movaps XMMWORD PTR [rsp+0xe0],xmm3
+   1b2a6:	movaps XMMWORD PTR [rsp+0xd0],xmm3
+   1b2ae:	movaps XMMWORD PTR [rsp+0xc0],xmm3
+   1b2b6:	movaps XMMWORD PTR [rsp+0xb0],xmm3
+   1b2be:	movaps XMMWORD PTR [rsp+0xa0],xmm3
+   1b2c6:	movaps XMMWORD PTR [rsp+0x90],xmm3
+   1b2ce:	movaps XMMWORD PTR [rsp+0x80],xmm3
+   1b2d6:	movaps XMMWORD PTR [rsp+0x70],xmm3
+   1b2db:	movaps XMMWORD PTR [rsp+0x60],xmm3
+   1b2e0:	movaps XMMWORD PTR [rsp+0x50],xmm3
+   1b2e5:	movaps XMMWORD PTR [rsp+0x40],xmm3
+   1b2ea:	movaps XMMWORD PTR [rsp+0x30],xmm3
+   1b2ef:	movaps XMMWORD PTR [rsp+0x20],xmm3
+   1b2f4:	movaps XMMWORD PTR [rsp+0x10],xmm3
+   1b2f9:	movaps XMMWORD PTR [rsp],xmm3
+   1b2fd:	nop    DWORD PTR [rax]
+   1b300:	movdqu xmm5,XMMWORD PTR [rax]
+   1b304:	movdqu xmm4,XMMWORD PTR [rax+0x10]
+   1b309:	sub    rax,0xffffffffffffff80
+   1b30d:	movdqa xmm6,XMMWORD PTR [rsp+0x400]
+   1b316:	movdqu xmm3,XMMWORD PTR [rax-0x60]
+   1b31b:	movdqa xmm15,xmm5
+   1b320:	punpckhbw xmm5,xmm10
+   1b325:	movdqa xmm14,xmm4
+   1b32a:	movdqu xmm2,XMMWORD PTR [rax-0x50]
+   1b32f:	punpcklbw xmm15,xmm10
+   1b334:	punpcklbw xmm14,xmm10
+   1b339:	punpckhbw xmm4,xmm10
+   1b33e:	movaps XMMWORD PTR [rsp+0x560],xmm6
+   1b346:	movdqa xmm13,xmm3
+   1b34b:	punpckhbw xmm3,xmm10
+   1b350:	movdqa xmm12,xmm2
+   1b355:	movdqu xmm1,XMMWORD PTR [rax-0x40]
+   1b35a:	punpcklbw xmm13,xmm10
+   1b35f:	punpcklbw xmm12,xmm10
+   1b364:	punpckhbw xmm2,xmm10
+   1b369:	movdqu xmm0,XMMWORD PTR [rax-0x30]
+   1b36e:	paddq  xmm6,XMMWORD PTR [rip+0xac01a]        # c7390 <_IO_stdin_used+0x390>
+   1b376:	movdqa xmm11,xmm1
+   1b37b:	punpckhbw xmm1,xmm10
+   1b380:	punpcklbw xmm11,xmm10
+   1b385:	movdqa xmm7,xmm0
+   1b389:	punpckhbw xmm0,xmm10
+   1b38e:	movaps XMMWORD PTR [rsp+0x400],xmm6
+   1b396:	movdqu xmm6,XMMWORD PTR [rax-0x20]
+   1b39b:	punpcklbw xmm7,xmm10
+   1b3a0:	punpcklbw xmm6,xmm10
+   1b3a5:	movaps XMMWORD PTR [rsp+0x410],xmm6
+   1b3ad:	movdqu xmm6,XMMWORD PTR [rax-0x20]
+   1b3b2:	punpckhbw xmm6,xmm10
+   1b3b7:	movaps XMMWORD PTR [rsp+0x420],xmm6
+   1b3bf:	movdqu xmm6,XMMWORD PTR [rax-0x10]
+   1b3c4:	punpcklbw xmm6,xmm10
+   1b3c9:	movaps XMMWORD PTR [rsp+0x430],xmm6
+   1b3d1:	movdqu xmm6,XMMWORD PTR [rax-0x10]
+   1b3d6:	punpckhbw xmm6,xmm10
+   1b3db:	movaps XMMWORD PTR [rsp+0x440],xmm6
+   1b3e3:	movdqa xmm6,xmm15
+   1b3e8:	punpckhwd xmm15,xmm9
+   1b3ed:	punpcklwd xmm6,xmm9
+   1b3f2:	movaps XMMWORD PTR [rsp+0x450],xmm6
+   1b3fa:	movdqa xmm6,xmm5
+   1b3fe:	punpckhwd xmm5,xmm9
+   1b403:	punpcklwd xmm6,xmm9
+   1b408:	movaps XMMWORD PTR [rsp+0x460],xmm6
+   1b410:	movdqa xmm6,xmm14
+   1b415:	punpckhwd xmm14,xmm9
+   1b41a:	punpcklwd xmm6,xmm9
+   1b41f:	movaps XMMWORD PTR [rsp+0x470],xmm6
+   1b427:	movdqa xmm6,xmm4
+   1b42b:	punpckhwd xmm4,xmm9
+   1b430:	punpcklwd xmm6,xmm9
+   1b435:	movaps XMMWORD PTR [rsp+0x480],xmm6
+   1b43d:	movdqa xmm6,xmm13
+   1b442:	punpckhwd xmm13,xmm9
+   1b447:	punpcklwd xmm6,xmm9
+   1b44c:	movaps XMMWORD PTR [rsp+0x490],xmm6
+   1b454:	movdqa xmm6,xmm3
+   1b458:	punpckhwd xmm3,xmm9
+   1b45d:	punpcklwd xmm6,xmm9
+   1b462:	movaps XMMWORD PTR [rsp+0x4a0],xmm6
+   1b46a:	movdqa xmm6,xmm12
+   1b46f:	punpckhwd xmm12,xmm9
+   1b474:	punpcklwd xmm6,xmm9
+   1b479:	movaps XMMWORD PTR [rsp+0x4b0],xmm6
+   1b481:	movdqa xmm6,xmm2
+   1b485:	punpckhwd xmm2,xmm9
+   1b48a:	punpcklwd xmm6,xmm9
+   1b48f:	movaps XMMWORD PTR [rsp+0x4c0],xmm6
+   1b497:	movdqa xmm6,xmm11
+   1b49c:	punpckhwd xmm11,xmm9
+   1b4a1:	punpcklwd xmm6,xmm9
+   1b4a6:	movaps XMMWORD PTR [rsp+0x4d0],xmm6
+   1b4ae:	movdqa xmm6,xmm1
+   1b4b2:	punpckhwd xmm1,xmm9
+   1b4b7:	punpcklwd xmm6,xmm9
+   1b4bc:	movaps XMMWORD PTR [rsp+0x4f0],xmm1
+   1b4c4:	movaps XMMWORD PTR [rsp+0x4e0],xmm6
+   1b4cc:	movdqa xmm6,xmm7
+   1b4d0:	punpckhwd xmm7,xmm9
+   1b4d5:	punpcklwd xmm6,xmm9
+   1b4da:	movaps XMMWORD PTR [rsp+0x500],xmm6
+   1b4e2:	movdqa xmm6,xmm0
+   1b4e6:	punpckhwd xmm0,xmm9
+   1b4eb:	punpcklwd xmm6,xmm9
+   1b4f0:	movaps XMMWORD PTR [rsp+0x520],xmm0
+   1b4f8:	movaps XMMWORD PTR [rsp+0x510],xmm6
+   1b500:	movdqa xmm6,XMMWORD PTR [rsp+0x410]
+   1b509:	movdqa xmm0,xmm6
+   1b50d:	punpckhwd xmm6,xmm9
+   1b512:	punpcklwd xmm0,xmm9
+   1b517:	movaps XMMWORD PTR [rsp+0x410],xmm0
+   1b51f:	movdqa xmm0,XMMWORD PTR [rsp+0x420]
+   1b528:	movdqa xmm1,xmm0
+   1b52c:	punpcklwd xmm1,xmm9
+   1b531:	movaps XMMWORD PTR [rsp+0x420],xmm1
+   1b539:	movdqa xmm1,xmm0
+   1b53d:	movdqa xmm0,XMMWORD PTR [rsp+0x430]
+   1b546:	punpckhwd xmm1,xmm9
+   1b54b:	movaps XMMWORD PTR [rsp+0x530],xmm1
+   1b553:	movdqa xmm1,xmm0
+   1b557:	punpcklwd xmm1,xmm9
+   1b55c:	movaps XMMWORD PTR [rsp+0x430],xmm1
+   1b564:	movdqa xmm1,xmm0
+   1b568:	movdqa xmm0,XMMWORD PTR [rsp+0x440]
+   1b571:	punpckhwd xmm1,xmm9
+   1b576:	movaps XMMWORD PTR [rsp+0x540],xmm1
+   1b57e:	movdqa xmm1,xmm0
+   1b582:	punpckhwd xmm0,xmm9
+   1b587:	punpcklwd xmm1,xmm9
+   1b58c:	movaps XMMWORD PTR [rsp+0x550],xmm0
+   1b594:	movaps XMMWORD PTR [rsp+0x440],xmm1
+   1b59c:	movdqa xmm1,XMMWORD PTR [rsp+0x450]
+   1b5a5:	movdqa xmm0,xmm1
+   1b5a9:	punpckldq xmm0,xmm8
+   1b5ae:	paddq  xmm0,XMMWORD PTR [rsp]
+   1b5b3:	movaps XMMWORD PTR [rsp],xmm0
+   1b5b7:	movdqa xmm0,xmm1
+   1b5bb:	punpckhdq xmm0,xmm8
+   1b5c0:	paddq  xmm0,XMMWORD PTR [rsp+0x10]
+   1b5c6:	movaps XMMWORD PTR [rsp+0x10],xmm0
+   1b5cb:	movdqa xmm0,xmm15
+   1b5d0:	punpckhdq xmm15,xmm8
+   1b5d5:	paddq  xmm15,XMMWORD PTR [rsp+0x30]
+   1b5dc:	punpckldq xmm0,xmm8
+   1b5e1:	paddq  xmm0,XMMWORD PTR [rsp+0x20]
+   1b5e7:	movaps XMMWORD PTR [rsp+0x30],xmm15
+   1b5ed:	movdqa xmm15,XMMWORD PTR [rsp+0x460]
+   1b5f7:	movaps XMMWORD PTR [rsp+0x20],xmm0
+   1b5fc:	movdqa xmm0,xmm15
+   1b601:	punpckhdq xmm15,xmm8
+   1b606:	punpckldq xmm0,xmm8
+   1b60b:	paddq  xmm0,XMMWORD PTR [rsp+0x40]
+   1b611:	movaps XMMWORD PTR [rsp+0x40],xmm0
+   1b616:	movdqa xmm0,xmm15
+   1b61b:	movdqa xmm15,XMMWORD PTR [rsp+0x50]
+   1b622:	paddq  xmm15,xmm0
+   1b627:	movaps XMMWORD PTR [rsp+0x50],xmm15
+   1b62d:	movdqa xmm15,xmm5
+   1b632:	punpckhdq xmm5,xmm8
+   1b637:	punpckldq xmm15,xmm8
+   1b63c:	movdqa xmm0,xmm15
+   1b641:	movdqa xmm15,XMMWORD PTR [rsp+0x60]
+   1b648:	paddq  xmm15,xmm0
+   1b64d:	movaps XMMWORD PTR [rsp+0x60],xmm15
+   1b653:	movdqa xmm15,XMMWORD PTR [rsp+0x70]
+   1b65a:	paddq  xmm15,xmm5
+   1b65f:	movdqa xmm5,XMMWORD PTR [rsp+0x470]
+   1b668:	movaps XMMWORD PTR [rsp+0x70],xmm15
+   1b66e:	movdqa xmm15,xmm5
+   1b673:	punpckldq xmm15,xmm8
+   1b678:	movdqa xmm0,xmm15
+   1b67d:	movdqa xmm15,XMMWORD PTR [rsp+0x80]
+   1b687:	paddq  xmm15,xmm0
+   1b68c:	movaps XMMWORD PTR [rsp+0x80],xmm15
+   1b695:	movdqa xmm15,xmm5
+   1b69a:	punpckhdq xmm15,xmm8
+   1b69f:	movdqa xmm0,xmm15
+   1b6a4:	movdqa xmm15,XMMWORD PTR [rsp+0x90]
+   1b6ae:	movdqa xmm5,XMMWORD PTR [rsp+0x480]
+   1b6b7:	paddq  xmm15,xmm0
+   1b6bc:	movaps XMMWORD PTR [rsp+0x90],xmm15
+   1b6c5:	movdqa xmm15,xmm14
+   1b6ca:	punpckhdq xmm14,xmm8
+   1b6cf:	paddq  xmm14,XMMWORD PTR [rsp+0xb0]
+   1b6d9:	punpckldq xmm15,xmm8
+   1b6de:	movaps XMMWORD PTR [rsp+0xb0],xmm14
+   1b6e7:	movdqa xmm0,xmm15
+   1b6ec:	movdqa xmm14,xmm5
+   1b6f1:	movdqa xmm15,XMMWORD PTR [rsp+0xa0]
+   1b6fb:	punpckldq xmm14,xmm8
+   1b700:	paddq  xmm15,xmm0
+   1b705:	movdqa xmm0,xmm14
+   1b70a:	movdqa xmm14,XMMWORD PTR [rsp+0xc0]
+   1b714:	movaps XMMWORD PTR [rsp+0xa0],xmm15
+   1b71d:	paddq  xmm14,xmm0
+   1b722:	movaps XMMWORD PTR [rsp+0xc0],xmm14
+   1b72b:	movdqa xmm14,xmm5
+   1b730:	punpckhdq xmm14,xmm8
+   1b735:	movdqa xmm0,xmm14
+   1b73a:	movdqa xmm14,XMMWORD PTR [rsp+0xd0]
+   1b744:	paddq  xmm14,xmm0
+   1b749:	movaps XMMWORD PTR [rsp+0xd0],xmm14
+   1b752:	movdqa xmm14,xmm4
+   1b757:	punpckhdq xmm4,xmm8
+   1b75c:	punpckldq xmm14,xmm8
+   1b761:	movdqa xmm0,xmm14
+   1b766:	movdqa xmm14,XMMWORD PTR [rsp+0xe0]
+   1b770:	paddq  xmm14,xmm0
+   1b775:	movaps XMMWORD PTR [rsp+0xe0],xmm14
+   1b77e:	movdqa xmm14,XMMWORD PTR [rsp+0xf0]
+   1b788:	paddq  xmm14,xmm4
+   1b78d:	movdqa xmm4,XMMWORD PTR [rsp+0x490]
+   1b796:	movaps XMMWORD PTR [rsp+0xf0],xmm14
+   1b79f:	movdqa xmm14,xmm4
+   1b7a4:	punpckldq xmm14,xmm8
+   1b7a9:	movdqa xmm0,xmm14
+   1b7ae:	movdqa xmm14,XMMWORD PTR [rsp+0x100]
+   1b7b8:	paddq  xmm14,xmm0
+   1b7bd:	movaps XMMWORD PTR [rsp+0x100],xmm14
+   1b7c6:	movdqa xmm14,xmm4
+   1b7cb:	movdqa xmm4,XMMWORD PTR [rsp+0x4a0]
+   1b7d4:	punpckhdq xmm14,xmm8
+   1b7d9:	movdqa xmm0,xmm14
+   1b7de:	movdqa xmm14,XMMWORD PTR [rsp+0x110]
+   1b7e8:	paddq  xmm14,xmm0
+   1b7ed:	movaps XMMWORD PTR [rsp+0x110],xmm14
+   1b7f6:	movdqa xmm14,xmm13
+   1b7fb:	punpckhdq xmm13,xmm8
+   1b800:	paddq  xmm13,XMMWORD PTR [rsp+0x130]
+   1b80a:	punpckldq xmm14,xmm8
+   1b80f:	movaps XMMWORD PTR [rsp+0x130],xmm13
+   1b818:	movdqa xmm0,xmm14
+   1b81d:	movdqa xmm13,xmm4
+   1b822:	movdqa xmm14,XMMWORD PTR [rsp+0x120]
+   1b82c:	punpckldq xmm13,xmm8
+   1b831:	paddq  xmm14,xmm0
+   1b836:	movdqa xmm0,xmm13
+   1b83b:	movdqa xmm13,XMMWORD PTR [rsp+0x140]
+   1b845:	movaps XMMWORD PTR [rsp+0x120],xmm14
+   1b84e:	paddq  xmm13,xmm0
+   1b853:	movaps XMMWORD PTR [rsp+0x140],xmm13
+   1b85c:	movdqa xmm13,xmm4
+   1b861:	punpckhdq xmm13,xmm8
+   1b866:	movdqa xmm0,xmm13
+   1b86b:	movdqa xmm13,XMMWORD PTR [rsp+0x150]
+   1b875:	paddq  xmm13,xmm0
+   1b87a:	movaps XMMWORD PTR [rsp+0x150],xmm13
+   1b883:	movdqa xmm13,xmm3
+   1b888:	punpckhdq xmm3,xmm8
+   1b88d:	punpckldq xmm13,xmm8
+   1b892:	movdqa xmm0,xmm13
+   1b897:	movdqa xmm13,XMMWORD PTR [rsp+0x160]
+   1b8a1:	paddq  xmm13,xmm0
+   1b8a6:	movaps XMMWORD PTR [rsp+0x160],xmm13
+   1b8af:	movdqa xmm13,XMMWORD PTR [rsp+0x170]
+   1b8b9:	paddq  xmm13,xmm3
+   1b8be:	movaps XMMWORD PTR [rsp+0x170],xmm13
+   1b8c7:	movdqa xmm3,XMMWORD PTR [rsp+0x4b0]
+   1b8d0:	movdqa xmm13,xmm3
+   1b8d5:	punpckldq xmm13,xmm8
+   1b8da:	movdqa xmm0,xmm13
+   1b8df:	movdqa xmm13,XMMWORD PTR [rsp+0x180]
+   1b8e9:	paddq  xmm13,xmm0
+   1b8ee:	movaps XMMWORD PTR [rsp+0x180],xmm13
+   1b8f7:	movdqa xmm13,xmm3
+   1b8fc:	movdqa xmm3,XMMWORD PTR [rsp+0x4c0]
+   1b905:	punpckhdq xmm13,xmm8
+   1b90a:	movdqa xmm0,xmm13
+   1b90f:	movdqa xmm13,XMMWORD PTR [rsp+0x190]
+   1b919:	paddq  xmm13,xmm0
+   1b91e:	movaps XMMWORD PTR [rsp+0x190],xmm13
+   1b927:	movdqa xmm13,xmm12
+   1b92c:	punpckhdq xmm12,xmm8
+   1b931:	paddq  xmm12,XMMWORD PTR [rsp+0x1b0]
+   1b93b:	punpckldq xmm13,xmm8
+   1b940:	movaps XMMWORD PTR [rsp+0x1b0],xmm12
+   1b949:	movdqa xmm0,xmm13
+   1b94e:	movdqa xmm12,xmm3
+   1b953:	movdqa xmm13,XMMWORD PTR [rsp+0x1a0]
+   1b95d:	punpckldq xmm12,xmm8
+   1b962:	paddq  xmm13,xmm0
+   1b967:	movdqa xmm0,xmm12
+   1b96c:	movdqa xmm12,XMMWORD PTR [rsp+0x1c0]
+   1b976:	movaps XMMWORD PTR [rsp+0x1a0],xmm13
+   1b97f:	paddq  xmm12,xmm0
+   1b984:	movaps XMMWORD PTR [rsp+0x1c0],xmm12
+   1b98d:	movdqa xmm12,xmm3
+   1b992:	punpckhdq xmm12,xmm8
+   1b997:	movdqa xmm0,xmm12
+   1b99c:	movdqa xmm12,XMMWORD PTR [rsp+0x1d0]
+   1b9a6:	paddq  xmm12,xmm0
+   1b9ab:	movaps XMMWORD PTR [rsp+0x1d0],xmm12
+   1b9b4:	movdqa xmm12,xmm2
+   1b9b9:	punpckhdq xmm2,xmm8
+   1b9be:	punpckldq xmm12,xmm8
+   1b9c3:	movdqa xmm0,xmm12
+   1b9c8:	movdqa xmm12,XMMWORD PTR [rsp+0x1e0]
+   1b9d2:	paddq  xmm12,xmm0
+   1b9d7:	movaps XMMWORD PTR [rsp+0x1e0],xmm12
+   1b9e0:	movdqa xmm12,XMMWORD PTR [rsp+0x1f0]
+   1b9ea:	paddq  xmm12,xmm2
+   1b9ef:	movdqa xmm2,XMMWORD PTR [rsp+0x4d0]
+   1b9f8:	movaps XMMWORD PTR [rsp+0x1f0],xmm12
+   1ba01:	movdqa xmm12,xmm2
+   1ba06:	punpckldq xmm12,xmm8
+   1ba0b:	movdqa xmm0,xmm12
+   1ba10:	movdqa xmm12,XMMWORD PTR [rsp+0x200]
+   1ba1a:	paddq  xmm12,xmm0
+   1ba1f:	movaps XMMWORD PTR [rsp+0x200],xmm12
+   1ba28:	movdqa xmm12,xmm2
+   1ba2d:	movdqa xmm2,XMMWORD PTR [rsp+0x4e0]
+   1ba36:	punpckhdq xmm12,xmm8
+   1ba3b:	movdqa xmm0,xmm12
+   1ba40:	movdqa xmm12,XMMWORD PTR [rsp+0x210]
+   1ba4a:	paddq  xmm12,xmm0
+   1ba4f:	movaps XMMWORD PTR [rsp+0x210],xmm12
+   1ba58:	movdqa xmm12,xmm11
+   1ba5d:	punpckhdq xmm11,xmm8
+   1ba62:	paddq  xmm11,XMMWORD PTR [rsp+0x230]
+   1ba6c:	punpckldq xmm12,xmm8
+   1ba71:	movaps XMMWORD PTR [rsp+0x230],xmm11
+   1ba7a:	movdqa xmm0,xmm12
+   1ba7f:	movdqa xmm11,xmm2
+   1ba84:	movdqa xmm12,XMMWORD PTR [rsp+0x220]
+   1ba8e:	punpckldq xmm11,xmm8
+   1ba93:	paddq  xmm12,xmm0
+   1ba98:	movdqa xmm0,xmm11
+   1ba9d:	movdqa xmm11,XMMWORD PTR [rsp+0x240]
+   1baa7:	movaps XMMWORD PTR [rsp+0x220],xmm12
+   1bab0:	paddq  xmm11,xmm0
+   1bab5:	movaps XMMWORD PTR [rsp+0x240],xmm11
+   1babe:	movdqa xmm11,xmm2
+   1bac3:	punpckhdq xmm11,xmm8
+   1bac8:	movdqa xmm0,xmm11
+   1bacd:	movdqa xmm11,XMMWORD PTR [rsp+0x250]
+   1bad7:	paddq  xmm11,xmm0
+   1badc:	movaps XMMWORD PTR [rsp+0x250],xmm11
+   1bae5:	movdqa xmm5,XMMWORD PTR [rsp+0x4f0]
+   1baee:	movdqa xmm2,XMMWORD PTR [rsp+0x500]
+   1baf7:	movdqa xmm15,XMMWORD PTR [rsp+0x2b0]
+   1bb01:	movdqa xmm12,XMMWORD PTR [rsp+0x2c0]
+   1bb0b:	movdqa xmm11,xmm5
+   1bb10:	movdqa xmm1,xmm5
+   1bb14:	movdqa xmm14,XMMWORD PTR [rsp+0x2d0]
+   1bb1e:	punpckldq xmm11,xmm8
+   1bb23:	punpckhdq xmm1,xmm8
+   1bb28:	movdqa xmm0,xmm11
+   1bb2d:	movdqa xmm11,XMMWORD PTR [rsp+0x260]
+   1bb37:	paddq  xmm11,xmm0
+   1bb3c:	movaps XMMWORD PTR [rsp+0x260],xmm11
+   1bb45:	movdqa xmm11,XMMWORD PTR [rsp+0x270]
+   1bb4f:	paddq  xmm11,xmm1
+   1bb54:	movaps XMMWORD PTR [rsp+0x270],xmm11
+   1bb5d:	movdqa xmm11,xmm2
+   1bb62:	punpckldq xmm11,xmm8
+   1bb67:	movdqa xmm0,xmm11
+   1bb6c:	movdqa xmm11,XMMWORD PTR [rsp+0x280]
+   1bb76:	paddq  xmm11,xmm0
+   1bb7b:	movaps XMMWORD PTR [rsp+0x280],xmm11
+   1bb84:	movdqa xmm11,xmm2
+   1bb89:	punpckhdq xmm11,xmm8
+   1bb8e:	movdqa xmm0,xmm11
+   1bb93:	movdqa xmm11,XMMWORD PTR [rsp+0x290]
+   1bb9d:	paddq  xmm11,xmm0
+   1bba2:	movaps XMMWORD PTR [rsp+0x290],xmm11
+   1bbab:	movdqa xmm11,xmm7
+   1bbb0:	punpckhdq xmm7,xmm8
+   1bbb5:	punpckldq xmm11,xmm8
+   1bbba:	paddq  xmm15,xmm7
+   1bbbf:	movdqa xmm7,XMMWORD PTR [rsp+0x510]
+   1bbc8:	movaps XMMWORD PTR [rsp+0x2b0],xmm15
+   1bbd1:	movdqa xmm0,xmm11
+   1bbd6:	movdqa xmm11,XMMWORD PTR [rsp+0x2a0]
+   1bbe0:	movdqa xmm13,xmm7
+   1bbe5:	paddq  xmm11,xmm0
+   1bbea:	punpckhdq xmm13,xmm8
+   1bbef:	movaps XMMWORD PTR [rsp+0x2a0],xmm11
+   1bbf8:	movdqa xmm11,xmm7
+   1bbfd:	movdqa xmm7,XMMWORD PTR [rsp+0x520]
+   1bc06:	paddq  xmm14,xmm13
+   1bc0b:	movaps XMMWORD PTR [rsp+0x2d0],xmm14
+   1bc14:	punpckldq xmm11,xmm8
+   1bc19:	movdqa xmm14,XMMWORD PTR [rsp+0x300]
+   1bc23:	movdqa xmm13,XMMWORD PTR [rsp+0x2f0]
+   1bc2d:	paddq  xmm12,xmm11
+   1bc32:	movdqa xmm15,xmm7
+   1bc37:	movdqa xmm11,XMMWORD PTR [rsp+0x2e0]
+   1bc41:	movaps XMMWORD PTR [rsp+0x2c0],xmm12
+   1bc4a:	movdqa xmm12,xmm7
+   1bc4f:	movdqa xmm7,XMMWORD PTR [rsp+0x410]
+   1bc58:	punpckldq xmm15,xmm8
+   1bc5d:	paddq  xmm11,xmm15
+   1bc62:	punpckhdq xmm12,xmm8
+   1bc67:	movdqa xmm15,XMMWORD PTR [rsp+0x310]
+   1bc71:	movdqa xmm0,xmm7
+   1bc75:	paddq  xmm13,xmm12
+   1bc7a:	movaps XMMWORD PTR [rsp+0x2e0],xmm11
+   1bc83:	movdqa xmm11,XMMWORD PTR [rsp+0x320]
+   1bc8d:	movaps XMMWORD PTR [rsp+0x2f0],xmm13
+   1bc96:	punpckldq xmm0,xmm8
+   1bc9b:	paddq  xmm14,xmm0
+   1bca0:	movdqa xmm0,xmm7
+   1bca4:	movaps XMMWORD PTR [rsp+0x300],xmm14
+   1bcad:	punpckhdq xmm0,xmm8
+   1bcb2:	paddq  xmm15,xmm0
+   1bcb7:	movdqa xmm0,xmm6
+   1bcbb:	punpckhdq xmm6,xmm8
+   1bcc0:	paddq  xmm6,XMMWORD PTR [rsp+0x330]
+   1bcc9:	punpckldq xmm0,xmm8
+   1bcce:	movaps XMMWORD PTR [rsp+0x310],xmm15
+   1bcd7:	paddq  xmm11,xmm0
+   1bcdc:	movaps XMMWORD PTR [rsp+0x320],xmm11
+   1bce5:	movaps XMMWORD PTR [rsp+0x330],xmm6
+   1bced:	movdqa xmm3,XMMWORD PTR [rsp+0x420]
+   1bcf6:	movdqa xmm4,XMMWORD PTR [rsp+0x530]
+   1bcff:	movdqa xmm5,XMMWORD PTR [rsp+0x430]
+   1bd08:	movdqa xmm7,XMMWORD PTR [rsp+0x540]
+   1bd11:	movdqa xmm2,XMMWORD PTR [rsp+0x440]
+   1bd1a:	movdqa xmm6,xmm3
+   1bd1e:	punpckldq xmm6,xmm8
+   1bd23:	movdqa xmm0,xmm6
+   1bd27:	movdqa xmm6,XMMWORD PTR [rsp+0x340]
+   1bd30:	paddq  xmm6,xmm0
+   1bd34:	movaps XMMWORD PTR [rsp+0x340],xmm6
+   1bd3c:	movdqa xmm6,xmm3
+   1bd40:	movdqa xmm3,XMMWORD PTR [rsp+0x550]
+   1bd49:	punpckhdq xmm6,xmm8
+   1bd4e:	movdqa xmm0,xmm6
+   1bd52:	movdqa xmm6,XMMWORD PTR [rsp+0x350]
+   1bd5b:	paddq  xmm6,xmm0
+   1bd5f:	movaps XMMWORD PTR [rsp+0x350],xmm6
+   1bd67:	movdqa xmm6,xmm4
+   1bd6b:	punpckhdq xmm4,xmm8
+   1bd70:	punpckldq xmm6,xmm8
+   1bd75:	movdqa xmm0,xmm6
+   1bd79:	movdqa xmm6,XMMWORD PTR [rsp+0x360]
+   1bd82:	paddq  xmm6,xmm0
+   1bd86:	movdqa xmm0,xmm4
+   1bd8a:	movdqa xmm4,XMMWORD PTR [rsp+0x370]
+   1bd93:	movaps XMMWORD PTR [rsp+0x360],xmm6
+   1bd9b:	paddq  xmm4,xmm0
+   1bd9f:	movaps XMMWORD PTR [rsp+0x370],xmm4
+   1bda7:	movdqa xmm4,xmm5
+   1bdab:	punpckhdq xmm5,xmm8
+   1bdb0:	punpckldq xmm4,xmm8
+   1bdb5:	movdqa xmm0,xmm4
+   1bdb9:	movdqa xmm4,XMMWORD PTR [rsp+0x380]
+   1bdc2:	paddq  xmm4,xmm0
+   1bdc6:	movdqa xmm0,xmm5
+   1bdca:	movdqa xmm5,XMMWORD PTR [rsp+0x390]
+   1bdd3:	movaps XMMWORD PTR [rsp+0x380],xmm4
+   1bddb:	movdqa xmm4,XMMWORD PTR [rsp+0x3c0]
+   1bde4:	paddq  xmm5,xmm0
+   1bde8:	movaps XMMWORD PTR [rsp+0x390],xmm5
+   1bdf0:	movdqa xmm5,xmm7
+   1bdf4:	punpckhdq xmm7,xmm8
+   1bdf9:	punpckldq xmm5,xmm8
+   1bdfe:	movdqa xmm0,xmm5
+   1be02:	movdqa xmm5,XMMWORD PTR [rsp+0x3a0]
+   1be0b:	paddq  xmm5,xmm0
+   1be0f:	movdqa xmm0,xmm7
+   1be13:	movdqa xmm7,XMMWORD PTR [rsp+0x3b0]
+   1be1c:	movaps XMMWORD PTR [rsp+0x3a0],xmm5
+   1be24:	paddq  xmm7,xmm0
+   1be28:	movaps XMMWORD PTR [rsp+0x3b0],xmm7
+   1be30:	movdqa xmm7,xmm2
+   1be34:	punpckhdq xmm2,xmm8
+   1be39:	movdqa xmm0,xmm2
+   1be3d:	punpckldq xmm7,xmm8
+   1be42:	movdqa xmm2,XMMWORD PTR [rsp+0x3d0]
+   1be4b:	paddq  xmm4,xmm7
+   1be4f:	paddq  xmm2,xmm0
+   1be53:	movdqa xmm0,xmm3
+   1be57:	movaps XMMWORD PTR [rsp+0x3c0],xmm4
+   1be5f:	movaps XMMWORD PTR [rsp+0x3d0],xmm2
+   1be67:	punpckldq xmm0,xmm8
+   1be6c:	movdqa xmm2,XMMWORD PTR [rsp+0x3e0]
+   1be75:	paddq  xmm2,xmm0
+   1be79:	movdqa xmm0,xmm3
+   1be7d:	movdqa xmm3,XMMWORD PTR [rsp+0x3f0]
+   1be86:	punpckhdq xmm0,xmm8
+   1be8b:	movaps XMMWORD PTR [rsp+0x3e0],xmm2
+   1be93:	paddq  xmm3,xmm0
+   1be97:	movaps XMMWORD PTR [rsp+0x3f0],xmm3
+   1be9f:	cmp    rax,rbp
+   1bea2:	jne    1b300 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x560>
+   1bea8:	movdqa xmm0,XMMWORD PTR [rsp+0x20]
+   1beae:	movdqa xmm1,XMMWORD PTR [rsp]
+   1beb3:	paddq  xmm0,XMMWORD PTR [rsp+0x30]
+   1beb9:	paddq  xmm1,XMMWORD PTR [rsp+0x10]
+   1bebf:	paddq  xmm0,xmm1
+   1bec3:	movdqa xmm1,XMMWORD PTR [rsp+0x40]
+   1bec9:	paddq  xmm1,XMMWORD PTR [rsp+0x50]
+   1becf:	paddq  xmm1,XMMWORD PTR [rsp+0x60]
+   1bed5:	paddq  xmm0,xmm1
+   1bed9:	movdqa xmm1,XMMWORD PTR [rsp+0x70]
+   1bedf:	paddq  xmm1,XMMWORD PTR [rsp+0x80]
+   1bee8:	paddq  xmm1,XMMWORD PTR [rsp+0x90]
+   1bef1:	paddq  xmm0,xmm1
+   1bef5:	movdqa xmm1,XMMWORD PTR [rsp+0xa0]
+   1befe:	paddq  xmm1,XMMWORD PTR [rsp+0xb0]
+   1bf07:	paddq  xmm1,XMMWORD PTR [rsp+0xc0]
+   1bf10:	paddq  xmm0,xmm1
+   1bf14:	movdqa xmm1,XMMWORD PTR [rsp+0xd0]
+   1bf1d:	paddq  xmm1,XMMWORD PTR [rsp+0xe0]
+   1bf26:	paddq  xmm1,XMMWORD PTR [rsp+0xf0]
+   1bf2f:	paddq  xmm0,xmm1
+   1bf33:	movdqa xmm1,XMMWORD PTR [rsp+0x100]
+   1bf3c:	paddq  xmm1,XMMWORD PTR [rsp+0x110]
+   1bf45:	paddq  xmm1,XMMWORD PTR [rsp+0x120]
+   1bf4e:	paddq  xmm0,xmm1
+   1bf52:	movdqa xmm1,XMMWORD PTR [rsp+0x130]
+   1bf5b:	paddq  xmm1,XMMWORD PTR [rsp+0x140]
+   1bf64:	paddq  xmm1,XMMWORD PTR [rsp+0x150]
+   1bf6d:	paddq  xmm0,xmm1
+   1bf71:	movdqa xmm1,XMMWORD PTR [rsp+0x160]
+   1bf7a:	paddq  xmm1,XMMWORD PTR [rsp+0x170]
+   1bf83:	paddq  xmm1,XMMWORD PTR [rsp+0x180]
+   1bf8c:	paddq  xmm0,xmm1
+   1bf90:	movdqa xmm1,XMMWORD PTR [rsp+0x190]
+   1bf99:	paddq  xmm1,XMMWORD PTR [rsp+0x1a0]
+   1bfa2:	paddq  xmm1,XMMWORD PTR [rsp+0x1b0]
+   1bfab:	paddq  xmm0,xmm1
+   1bfaf:	movdqa xmm1,XMMWORD PTR [rsp+0x1c0]
+   1bfb8:	paddq  xmm1,XMMWORD PTR [rsp+0x1d0]
+   1bfc1:	paddq  xmm1,XMMWORD PTR [rsp+0x1e0]
+   1bfca:	paddq  xmm0,xmm1
+   1bfce:	movdqa xmm1,XMMWORD PTR [rsp+0x1f0]
+   1bfd7:	paddq  xmm1,XMMWORD PTR [rsp+0x200]
+   1bfe0:	paddq  xmm1,XMMWORD PTR [rsp+0x210]
+   1bfe9:	paddq  xmm0,xmm1
+   1bfed:	movdqa xmm1,XMMWORD PTR [rsp+0x220]
+   1bff6:	paddq  xmm1,XMMWORD PTR [rsp+0x230]
+   1bfff:	paddq  xmm1,XMMWORD PTR [rsp+0x240]
+   1c008:	paddq  xmm0,xmm1
+   1c00c:	movdqa xmm1,XMMWORD PTR [rsp+0x250]
+   1c015:	paddq  xmm1,XMMWORD PTR [rsp+0x260]
+   1c01e:	paddq  xmm1,XMMWORD PTR [rsp+0x270]
+   1c027:	paddq  xmm0,xmm1
+   1c02b:	movdqa xmm1,XMMWORD PTR [rsp+0x280]
+   1c034:	paddq  xmm1,XMMWORD PTR [rsp+0x290]
+   1c03d:	paddq  xmm1,XMMWORD PTR [rsp+0x2a0]
+   1c046:	paddq  xmm0,xmm1
+   1c04a:	movdqa xmm1,XMMWORD PTR [rsp+0x2b0]
+   1c053:	paddq  xmm1,XMMWORD PTR [rsp+0x2c0]
+   1c05c:	paddq  xmm1,XMMWORD PTR [rsp+0x2d0]
+   1c065:	paddq  xmm0,xmm1
+   1c069:	movdqa xmm1,XMMWORD PTR [rsp+0x2e0]
+   1c072:	paddq  xmm1,xmm13
+   1c077:	paddq  xmm1,xmm14
+   1c07c:	paddq  xmm0,xmm1
+   1c080:	movdqa xmm1,xmm15
+   1c085:	paddq  xmm1,xmm11
+   1c08a:	paddq  xmm1,XMMWORD PTR [rsp+0x330]
+   1c093:	paddq  xmm0,xmm1
+   1c097:	movdqa xmm1,XMMWORD PTR [rsp+0x340]
+   1c0a0:	paddq  xmm1,XMMWORD PTR [rsp+0x350]
+   1c0a9:	paddq  xmm1,xmm6
+   1c0ad:	paddq  xmm0,xmm1
+   1c0b1:	movdqa xmm1,XMMWORD PTR [rsp+0x370]
+   1c0ba:	paddq  xmm1,XMMWORD PTR [rsp+0x380]
+   1c0c3:	paddq  xmm1,XMMWORD PTR [rsp+0x390]
+   1c0cc:	paddq  xmm0,xmm1
+   1c0d0:	movdqa xmm1,XMMWORD PTR [rsp+0x3b0]
+   1c0d9:	paddq  xmm1,xmm5
+   1c0dd:	paddq  xmm1,xmm4
+   1c0e1:	paddq  xmm0,xmm1
+   1c0e5:	movdqa xmm1,XMMWORD PTR [rsp+0x3d0]
+   1c0ee:	paddq  xmm1,xmm2
+   1c0f2:	paddq  xmm1,xmm3
+   1c0f6:	paddq  xmm0,xmm1
+   1c0fa:	movdqa xmm1,xmm0
+   1c0fe:	psrldq xmm1,0x8
+   1c103:	paddq  xmm0,xmm1
+   1c107:	movq   rcx,xmm0
+   1c10c:	test   BYTE PTR [rsp+0x588],0xf
+   1c114:	je     1c1e2 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1442>
+   1c11a:	mov    rdx,QWORD PTR [rsp+0x590]
+   1c122:	mov    rdi,QWORD PTR [rsp+0x598]
+   1c12a:	nop    WORD PTR [rax+rax*1+0x0]
+   1c130:	movzx  r8d,BYTE PTR [rdx]
+   1c134:	movzx  eax,BYTE PTR [rdx+0x1]
+   1c138:	add    rdi,0x8
+   1c13c:	add    rdx,0x8
+   1c140:	add    rax,r8
+   1c143:	movzx  r8d,BYTE PTR [rdx-0x6]
+   1c148:	add    rax,r8
+   1c14b:	movzx  r8d,BYTE PTR [rdx-0x5]
+   1c150:	add    rax,r8
+   1c153:	movzx  r8d,BYTE PTR [rdx-0x4]
+   1c158:	add    rax,r8
+   1c15b:	movzx  r8d,BYTE PTR [rdx-0x3]
+   1c160:	add    rax,r8
+   1c163:	movzx  r8d,BYTE PTR [rdx-0x2]
+   1c168:	add    rax,r8
+   1c16b:	movzx  r8d,BYTE PTR [rdx-0x1]
+   1c170:	add    rax,r8
+   1c173:	add    rcx,rax
+   1c176:	cmp    rdi,r13
+   1c179:	jb     1c130 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1390>
+   1c17b:	jmp    1aecb <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x12b>
+   1c180:	movsx  esi,BYTE PTR [rsp]
+   1c184:	mov    rdi,r14
+   1c187:	call   22a0 <std::ostream::put(char)@plt>
+   1c18c:	jmp    1b03e <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x29e>
+   1c191:	nop    DWORD PTR [rax+0x0]
+   1c198:	movsx  esi,cl
+   1c19b:	mov    rdi,r14
+   1c19e:	call   22a0 <std::ostream::put(char)@plt>
+   1c1a3:	jmp    1aff4 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x254>
+   1c1a8:	nop    DWORD PTR [rax+rax*1+0x0]
+   1c1b0:	movzx  eax,BYTE PTR [r12+0x1]
+   1c1b6:	movzx  edx,BYTE PTR [r12]
+   1c1bb:	xor    edi,edi
+   1c1bd:	movzx  ecx,BYTE PTR [r12+0x2]
+   1c1c3:	add    rax,rdx
+   1c1c6:	add    rcx,rax
+   1c1c9:	mov    eax,0x3
+   1c1ce:	jmp    1af09 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x169>
+   1c1d3:	mov    rax,QWORD PTR [rdx-0x8]
+   1c1d7:	add    rax,0x200
+   1c1dd:	jmp    1b094 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x2f4>
+   1c1e2:	movdqa xmm0,XMMWORD PTR [rsp+0x560]
+   1c1eb:	paddq  xmm0,XMMWORD PTR [rip+0xab1bd]        # c73b0 <_IO_stdin_used+0x3b0>
+   1c1f3:	movhlps xmm4,xmm0
+   1c1f6:	movq   rdi,xmm4
+   1c1fb:	jmp    1aecb <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x12b>
+   1c200:	call   23d0 <__stack_chk_fail@plt>
+   1c205:	cs nop WORD PTR [rax+rax*1+0x0]
+   1c20f:	nop
+

@@ -1,0 +1,49 @@
+0000000000027d04 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>:
+   27d04:	endbr64
+   27d08:	push   rbp
+   27d09:	mov    rbp,rsp
+   27d0c:	push   rbx
+   27d0d:	sub    rsp,0x38
+   27d11:	mov    QWORD PTR [rbp-0x28],rdi
+   27d15:	mov    QWORD PTR [rbp-0x30],rsi
+   27d19:	mov    QWORD PTR [rbp-0x40],rdx
+   27d1d:	call   2d7c <start_timer()>
+   27d22:	mov    DWORD PTR [rbp-0x14],0x0
+   27d29:	jmp    27d5b <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x57>
+   27d2b:	mov    rdx,QWORD PTR [rbp-0x30]
+   27d2f:	mov    rcx,QWORD PTR [rbp-0x28]
+   27d33:	lea    rax,[rbp-0x31]
+   27d37:	mov    rsi,rcx
+   27d3a:	mov    rdi,rax
+   27d3d:	call   4a68a <accumulate7<unsigned char const*, unsigned long>::operator()(unsigned char const*, unsigned long)>
+   27d42:	mov    BYTE PTR [rbp-0x15],al
+   27d45:	movzx  eax,BYTE PTR [rbp-0x15]
+   27d49:	mov    rdx,QWORD PTR [rbp-0x40]
+   27d4d:	mov    rsi,rdx
+   27d50:	mov    edi,eax
+   27d52:	call   484a3 <void check_sum<unsigned char>(unsigned char, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   27d57:	add    DWORD PTR [rbp-0x14],0x1
+   27d5b:	mov    eax,DWORD PTR [rip+0x752b7]        # 9d018 <iterations>
+   27d61:	cmp    DWORD PTR [rbp-0x14],eax
+   27d64:	jl     27d2b <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x27>
+   27d66:	mov    rax,QWORD PTR [rbp-0x40]
+   27d6a:	mov    rsi,rax
+   27d6d:	lea    rax,[rip+0x7540c]        # 9d180 <gLabels[abi:cxx11]>
+   27d74:	mov    rdi,rax
+   27d77:	call   3a36a <std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::push_back(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   27d7c:	lea    rax,[rip+0x753fd]        # 9d180 <gLabels[abi:cxx11]>
+   27d83:	mov    rdi,rax
+   27d86:	call   3a46a <std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::back()>
+   27d8b:	mov    rdi,rax
+   27d8e:	call   2360 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::c_str() const@plt>
+   27d93:	mov    rbx,rax
+   27d96:	call   2d93 <timer()>
+   27d9b:	movq   rax,xmm0
+   27da0:	mov    rdi,rbx
+   27da3:	movq   xmm0,rax
+   27da8:	call   26a9 <record_result(double, char const*)>
+   27dad:	nop
+   27dae:	mov    rbx,QWORD PTR [rbp-0x8]
+   27db2:	leave
+   27db3:	ret
+

@@ -1,0 +1,90 @@
+[
+  {
+    "configuration": "gcc-O2",
+    "command": [
+      "/usr/bin/g++",
+      "-std=c++14",
+      "-Icode",
+      "-O2",
+      "-fopt-info-all=/home/gubingren/a4-stage5-diagnostics-20261123/gcc-O2/optimization.txt",
+      "code/sum_sequence.cpp",
+      "-o",
+      "diagnostic-binary"
+    ],
+    "started": "2026-11-23T11:24:05.283074+08:00",
+    "finished": "2026-11-23T11:24:25.331077+08:00",
+    "compile_exit": 0,
+    "executed": false,
+    "source_sha256": "ce7a373aa5fc9cd2fae3289b149ab7402051d8427619066dcba0640d38276254",
+    "binary_sha256": "af13e3a0a87573c6db60ce98116f762c9866e9ec410104b7922868d8c702269a",
+    "formal_binary_sha256": "af13e3a0a87573c6db60ce98116f762c9866e9ec410104b7922868d8c702269a",
+    "same_bytes_as_formal": true
+  },
+  {
+    "configuration": "gcc-O3",
+    "command": [
+      "/usr/bin/g++",
+      "-std=c++14",
+      "-Icode",
+      "-O3",
+      "-fopt-info-all=/home/gubingren/a4-stage5-diagnostics-20261123/gcc-O3/optimization.txt",
+      "code/sum_sequence.cpp",
+      "-o",
+      "diagnostic-binary"
+    ],
+    "started": "2026-11-23T11:24:25.722208+08:00",
+    "finished": "2026-11-23T11:24:56.939824+08:00",
+    "compile_exit": 0,
+    "executed": false,
+    "source_sha256": "ce7a373aa5fc9cd2fae3289b149ab7402051d8427619066dcba0640d38276254",
+    "binary_sha256": "ab48c33c6c6fe40694644f9397fed3eb4b7ba31998c31500325e061c23974251",
+    "formal_binary_sha256": "ab48c33c6c6fe40694644f9397fed3eb4b7ba31998c31500325e061c23974251",
+    "same_bytes_as_formal": true
+  },
+  {
+    "configuration": "clang-O2",
+    "command": [
+      "/usr/bin/clang++",
+      "-std=c++14",
+      "-Icode",
+      "-O2",
+      "-fsave-optimization-record",
+      "-foptimization-record-file=/home/gubingren/a4-stage5-diagnostics-20261123/clang-O2/optimization.yaml",
+      "-foptimization-record-passes=loop-vectorize|loop-unroll|inline",
+      "code/sum_sequence.cpp",
+      "-o",
+      "diagnostic-binary"
+    ],
+    "started": "2026-11-23T11:24:57.302670+08:00",
+    "finished": "2026-11-23T12:51:32.472878+08:00",
+    "compile_exit": 0,
+    "executed": false,
+    "source_sha256": "ce7a373aa5fc9cd2fae3289b149ab7402051d8427619066dcba0640d38276254",
+    "binary_sha256": "80e0dbc0bb30c4514de1e6d85f71750944c86f8c2c8fc12b218be289273f9603",
+    "formal_binary_sha256": "ba8aafdee4f28f0e17d3937cdfd4c4e8046f4e735bba227405aa82fc5e6541db",
+    "same_bytes_as_formal": false
+  },
+  {
+    "configuration": "clang-O3",
+    "command": [
+      "/usr/bin/clang++",
+      "-std=c++14",
+      "-Icode",
+      "-O3",
+      "-fsave-optimization-record",
+      "-foptimization-record-file=/home/gubingren/a4-stage5-diagnostics-20261123/clang-O3/optimization.yaml",
+      "-foptimization-record-passes=loop-vectorize|loop-unroll|inline",
+      "code/sum_sequence.cpp",
+      "-o",
+      "diagnostic-binary"
+    ],
+    "started": "2026-11-23T12:51:33.083632+08:00",
+    "finished": "2026-11-23T12:51:58.037214+08:00",
+    "compile_exit": 0,
+    "executed": false,
+    "source_sha256": "ce7a373aa5fc9cd2fae3289b149ab7402051d8427619066dcba0640d38276254",
+    "binary_sha256": "4db6bf642d55eac49c73bf2aa480136d2d79044af4bfbb33c74c431dc91d6d4e",
+    "formal_binary_sha256": "ae3d521022c74b80bb5e30b1d7c578261ae72383e0d68c38ffaa72a1ddec690d",
+    "same_bytes_as_formal": false
+  }
+]

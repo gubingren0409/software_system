@@ -1,0 +1,26 @@
+000000000005a4d0 <accumulate1<int const*, int>::operator()(int const*, unsigned long)>:
+   5a4d0:	push   rbp
+   5a4d1:	mov    rbp,rsp
+   5a4d4:	mov    QWORD PTR [rbp-0x8],rdi
+   5a4d8:	mov    QWORD PTR [rbp-0x10],rsi
+   5a4dc:	mov    QWORD PTR [rbp-0x18],rdx
+   5a4e0:	mov    DWORD PTR [rbp-0x1c],0x0
+   5a4e7:	mov    QWORD PTR [rbp-0x28],0x0
+   5a4ef:	mov    rax,QWORD PTR [rbp-0x28]
+   5a4f3:	cmp    rax,QWORD PTR [rbp-0x18]
+   5a4f7:	jae    5a51f <accumulate1<int const*, int>::operator()(int const*, unsigned long)+0x4f>
+   5a4fd:	mov    eax,DWORD PTR [rbp-0x1c]
+   5a500:	mov    rcx,QWORD PTR [rbp-0x10]
+   5a504:	mov    rdx,QWORD PTR [rbp-0x28]
+   5a508:	add    eax,DWORD PTR [rcx+rdx*4]
+   5a50b:	mov    DWORD PTR [rbp-0x1c],eax
+   5a50e:	mov    rax,QWORD PTR [rbp-0x28]
+   5a512:	add    rax,0x1
+   5a516:	mov    QWORD PTR [rbp-0x28],rax
+   5a51a:	jmp    5a4ef <accumulate1<int const*, int>::operator()(int const*, unsigned long)+0x1f>
+   5a51f:	mov    eax,DWORD PTR [rbp-0x1c]
+   5a522:	pop    rbp
+   5a523:	ret
+   5a524:	cs nop WORD PTR [rax+rax*1+0x0]
+   5a52e:	xchg   ax,ax
+

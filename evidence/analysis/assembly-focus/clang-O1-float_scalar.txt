@@ -1,0 +1,161 @@
+000000000006a330 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>:
+   6a330:	push   rbp
+   6a331:	push   r15
+   6a333:	push   r14
+   6a335:	push   r13
+   6a337:	push   r12
+   6a339:	push   rbx
+   6a33a:	sub    rsp,0x18
+   6a33e:	mov    rbx,rdx
+   6a341:	mov    r14,rsi
+   6a344:	mov    r15,rdi
+   6a347:	call   20c0 <clock@plt>
+   6a34c:	mov    QWORD PTR [rip+0x1fdfd],rax        # 8a150 <start_time>
+   6a353:	cmp    DWORD PTR [rip+0x1fdce],0x0        # 8a128 <iterations>
+   6a35a:	jle    6a452 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x122>
+   6a360:	xor    ebp,ebp
+   6a362:	mov    r12,QWORD PTR [rip+0x1fc5f]        # 89fc8 <std::cout@GLIBCXX_3.4>
+   6a369:	jmp    6a37e <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x4e>
+   6a36b:	nop    DWORD PTR [rax+rax*1+0x0]
+   6a370:	inc    ebp
+   6a372:	cmp    ebp,DWORD PTR [rip+0x1fdb0]        # 8a128 <iterations>
+   6a378:	jge    6a452 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x122>
+   6a37e:	xorps  xmm0,xmm0
+   6a381:	test   r14,r14
+   6a384:	je     6a39e <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x6e>
+   6a386:	xor    eax,eax
+   6a388:	nop    DWORD PTR [rax+rax*1+0x0]
+   6a390:	addss  xmm0,DWORD PTR [r15+rax*4]
+   6a396:	inc    rax
+   6a399:	cmp    r14,rax
+   6a39c:	jne    6a390 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x60>
+   6a39e:	xorps  xmm1,xmm1
+   6a3a1:	cvtsi2ss xmm1,DWORD PTR [rip+0x1fd83]        # 8a12c <init_value>
+   6a3a9:	mulss  xmm1,DWORD PTR [rip+0xcc53]        # 77004 <_IO_stdin_used+0x4>
+   6a3b1:	ucomiss xmm1,xmm0
+   6a3b4:	jne    6a3b8 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x88>
+   6a3b6:	jnp    6a370 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x40>
+   6a3b8:	mov    edx,0x5
+   6a3bd:	mov    rdi,r12
+   6a3c0:	lea    rsi,[rip+0xcf43]        # 7730a <_IO_stdin_used+0x30a>
+   6a3c7:	movss  DWORD PTR [rsp+0x10],xmm0
+   6a3cd:	movss  DWORD PTR [rsp+0x14],xmm1
+   6a3d3:	call   2160 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   6a3d8:	mov    rsi,QWORD PTR [rbx]
+   6a3db:	mov    rdx,QWORD PTR [rbx+0x8]
+   6a3df:	mov    rdi,r12
+   6a3e2:	call   2160 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   6a3e7:	mov    r13,rax
+   6a3ea:	mov    edx,0xd
+   6a3ef:	mov    rdi,rax
+   6a3f2:	lea    rsi,[rip+0xcf17]        # 77310 <_IO_stdin_used+0x310>
+   6a3f9:	call   2160 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   6a3fe:	movss  xmm0,DWORD PTR [rsp+0x10]
+   6a404:	cvtss2sd xmm0,xmm0
+   6a408:	mov    rdi,r13
+   6a40b:	call   21b0 <std::ostream& std::ostream::_M_insert<double>(double)@plt>
+   6a410:	mov    r13,rax
+   6a413:	mov    edx,0xc
+   6a418:	mov    rdi,rax
+   6a41b:	lea    rsi,[rip+0xcefc]        # 7731e <_IO_stdin_used+0x31e>
+   6a422:	call   2160 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   6a427:	movss  xmm0,DWORD PTR [rsp+0x14]
+   6a42d:	cvtss2sd xmm0,xmm0
+   6a431:	mov    rdi,r13
+   6a434:	call   21b0 <std::ostream& std::ostream::_M_insert<double>(double)@plt>
+   6a439:	mov    edx,0x1
+   6a43e:	mov    rdi,rax
+   6a441:	lea    rsi,[rip+0xcc74]        # 770bc <_IO_stdin_used+0xbc>
+   6a448:	call   2160 <std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)@plt>
+   6a44d:	jmp    6a370 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x40>
+   6a452:	mov    r14,QWORD PTR [rip+0x1fd37]        # 8a190 <gLabels[abi:cxx11]+0x30>
+   6a459:	mov    rax,QWORD PTR [rip+0x1fd40]        # 8a1a0 <gLabels[abi:cxx11]+0x40>
+   6a460:	add    rax,0xffffffffffffffe0
+   6a464:	cmp    r14,rax
+   6a467:	je     6a4b3 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x183>
+   6a469:	lea    rax,[r14+0x10]
+   6a46d:	mov    QWORD PTR [r14],rax
+   6a470:	mov    r15,QWORD PTR [rbx]
+   6a473:	mov    rbx,QWORD PTR [rbx+0x8]
+   6a477:	mov    QWORD PTR [rsp+0x8],rbx
+   6a47c:	cmp    rbx,0x10
+   6a480:	jb     6a49d <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x16d>
+   6a482:	lea    rsi,[rsp+0x8]
+   6a487:	mov    rdi,r14
+   6a48a:	xor    edx,edx
+   6a48c:	call   2230 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_create(unsigned long&, unsigned long)@plt>
+   6a491:	mov    QWORD PTR [r14],rax
+   6a494:	mov    rax,QWORD PTR [rsp+0x8]
+   6a499:	mov    QWORD PTR [r14+0x10],rax
+   6a49d:	test   rbx,rbx
+   6a4a0:	je     6a4cf <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x19f>
+   6a4a2:	mov    rdi,QWORD PTR [r14]
+   6a4a5:	cmp    rbx,0x1
+   6a4a9:	jne    6a4c4 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x194>
+   6a4ab:	movzx  eax,BYTE PTR [r15]
+   6a4af:	mov    BYTE PTR [rdi],al
+   6a4b1:	jmp    6a4cf <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x19f>
+   6a4b3:	lea    rdi,[rip+0x1fca6]        # 8a160 <gLabels[abi:cxx11]>
+   6a4ba:	mov    rsi,rbx
+   6a4bd:	call   12500 <void std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_push_back_aux<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   6a4c2:	jmp    6a4e7 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1b7>
+   6a4c4:	mov    rsi,r15
+   6a4c7:	mov    rdx,rbx
+   6a4ca:	call   2100 <memcpy@plt>
+   6a4cf:	mov    rax,QWORD PTR [rsp+0x8]
+   6a4d4:	mov    QWORD PTR [r14+0x8],rax
+   6a4d8:	mov    rcx,QWORD PTR [r14]
+   6a4db:	mov    BYTE PTR [rcx+rax*1],0x0
+   6a4df:	add    QWORD PTR [rip+0x1fca9],0x20        # 8a190 <gLabels[abi:cxx11]+0x30>
+   6a4e7:	call   20c0 <clock@plt>
+   6a4ec:	mov    rbx,rax
+   6a4ef:	mov    QWORD PTR [rip+0x1fc62],rax        # 8a158 <end_time>
+   6a4f6:	mov    rax,QWORD PTR [rip+0x1fc93]        # 8a190 <gLabels[abi:cxx11]+0x30>
+   6a4fd:	cmp    rax,QWORD PTR [rip+0x1fc94]        # 8a198 <gLabels[abi:cxx11]+0x38>
+   6a504:	jne    6a516 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1e6>
+   6a506:	mov    rcx,QWORD PTR [rip+0x1fc9b]        # 8a1a8 <gLabels[abi:cxx11]+0x48>
+   6a50d:	mov    eax,0x200
+   6a512:	add    rax,QWORD PTR [rcx-0x8]
+   6a516:	mov    r15,QWORD PTR [rip+0x1fc33]        # 8a150 <start_time>
+   6a51d:	mov    r14,QWORD PTR [rax-0x20]
+   6a521:	mov    rdi,QWORD PTR [rip+0x1fc18]        # 8a140 <results>
+   6a528:	test   rdi,rdi
+   6a52b:	je     6a53b <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x20b>
+   6a52d:	mov    eax,DWORD PTR [rip+0x1fc15]        # 8a148 <current_test>
+   6a533:	cmp    eax,DWORD PTR [rip+0x1fc13]        # 8a14c <allocated_results>
+   6a539:	jl     6a561 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x231>
+   6a53b:	movsxd rsi,DWORD PTR [rip+0x1fc0a]        # 8a14c <allocated_results>
+   6a542:	add    rsi,0xa
+   6a546:	mov    DWORD PTR [rip+0x1fc00],esi        # 8a14c <allocated_results>
+   6a54c:	shl    rsi,0x4
+   6a550:	call   21e0 <realloc@plt>
+   6a555:	mov    QWORD PTR [rip+0x1fbe4],rax        # 8a140 <results>
+   6a55c:	test   rax,rax
+   6a55f:	je     6a5a8 <void test_accumulate<float, accumulate1<float const*, float> >(float const*, unsigned long, accumulate1<float const*, float>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x278>
+   6a561:	sub    rbx,r15
+   6a564:	xorps  xmm0,xmm0
+   6a567:	cvtsi2sd xmm0,rbx
+   6a56c:	divsd  xmm0,QWORD PTR [rip+0xca94]        # 77008 <_IO_stdin_used+0x8>
+   6a574:	mov    rax,QWORD PTR [rip+0x1fbc5]        # 8a140 <results>
+   6a57b:	movsxd rcx,DWORD PTR [rip+0x1fbc6]        # 8a148 <current_test>
+   6a582:	lea    edx,[rcx+0x1]
+   6a585:	shl    rcx,0x4
+   6a589:	movsd  QWORD PTR [rax+rcx*1],xmm0
+   6a58e:	mov    QWORD PTR [rax+rcx*1+0x8],r14
+   6a593:	mov    DWORD PTR [rip+0x1fbaf],edx        # 8a148 <current_test>
+   6a599:	add    rsp,0x18
+   6a59d:	pop    rbx
+   6a59e:	pop    r12
+   6a5a0:	pop    r13
+   6a5a2:	pop    r14
+   6a5a4:	pop    r15
+   6a5a6:	pop    rbp
+   6a5a7:	ret
+   6a5a8:	mov    esi,DWORD PTR [rip+0x1fb9e]        # 8a14c <allocated_results>
+   6a5ae:	lea    rdi,[rip+0xca83]        # 77038 <_IO_stdin_used+0x38>
+   6a5b5:	xor    eax,eax
+   6a5b7:	call   2040 <printf@plt>
+   6a5bc:	mov    edi,0xffffffff
+   6a5c1:	call   2170 <exit@plt>
+   6a5c6:	cs nop WORD PTR [rax+rax*1+0x0]
+

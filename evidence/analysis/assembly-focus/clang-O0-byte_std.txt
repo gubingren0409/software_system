@@ -1,0 +1,43 @@
+000000000000e840 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>:
+    e840:	push   rbp
+    e841:	mov    rbp,rsp
+    e844:	sub    rsp,0x40
+    e848:	mov    QWORD PTR [rbp-0x30],rdx
+    e84c:	mov    QWORD PTR [rbp-0x10],rdi
+    e850:	mov    QWORD PTR [rbp-0x18],rsi
+    e854:	mov    QWORD PTR [rbp-0x20],rdx
+    e858:	call   2ab0 <start_timer()>
+    e85d:	mov    DWORD PTR [rbp-0x24],0x0
+    e864:	mov    eax,DWORD PTR [rbp-0x24]
+    e867:	cmp    eax,DWORD PTR [rip+0x84913]        # 93180 <iterations>
+    e86d:	jge    e8a2 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x62>
+    e873:	mov    rsi,QWORD PTR [rbp-0x10]
+    e877:	mov    rdx,QWORD PTR [rbp-0x18]
+    e87b:	lea    rdi,[rbp-0x1]
+    e87f:	call   ed70 <accumulate_std<signed char const*, signed char>::operator()(signed char const*, unsigned long)>
+    e884:	mov    rsi,QWORD PTR [rbp-0x30]
+    e888:	mov    BYTE PTR [rbp-0x25],al
+    e88b:	movsx  edi,BYTE PTR [rbp-0x25]
+    e88f:	call   edb0 <void check_sum<signed char>(signed char, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+    e894:	mov    eax,DWORD PTR [rbp-0x24]
+    e897:	add    eax,0x1
+    e89a:	mov    DWORD PTR [rbp-0x24],eax
+    e89d:	jmp    e864 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x24>
+    e8a2:	mov    rsi,QWORD PTR [rbp-0x30]
+    e8a6:	lea    rdi,[rip+0x8490b]        # 931b8 <gLabels[abi:cxx11]>
+    e8ad:	call   ee50 <std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::push_back(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+    e8b2:	call   2ad0 <timer()>
+    e8b7:	movsd  QWORD PTR [rbp-0x38],xmm0
+    e8bc:	lea    rdi,[rip+0x848f5]        # 931b8 <gLabels[abi:cxx11]>
+    e8c3:	call   eef0 <std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::back()>
+    e8c8:	mov    rdi,rax
+    e8cb:	call   20a0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::c_str() const@plt>
+    e8d0:	movsd  xmm0,QWORD PTR [rbp-0x38]
+    e8d5:	mov    rdi,rax
+    e8d8:	call   2440 <record_result(double, char const*)>
+    e8dd:	add    rsp,0x40
+    e8e1:	pop    rbp
+    e8e2:	ret
+    e8e3:	cs nop WORD PTR [rax+rax*1+0x0]
+    e8ed:	nop    DWORD PTR [rax]
+

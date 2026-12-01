@@ -1,0 +1,315 @@
+00000000000392c0 <void TestOneType<signed char>()>:
+   392c0:	endbr64
+   392c4:	push   r12
+   392c6:	push   rbp
+   392c7:	push   rbx
+   392c8:	sub    rsp,0x1000
+   392cf:	or     QWORD PTR [rsp],0x0
+   392d4:	sub    rsp,0xff0
+   392db:	lea    rsi,[rip+0x10f3c]        # 4a21e <_IO_stdin_used+0x21e>
+   392e2:	mov    rax,QWORD PTR fs:0x28
+   392eb:	mov    QWORD PTR [rsp+0x1fe8],rax
+   392f3:	xor    eax,eax
+   392f5:	lea    r12,[rsp+0x60]
+   392fa:	mov    rdi,r12
+   392fd:	call   28f0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string(char const*, std::allocator<char> const&) [clone .isra.0]>
+   39302:	movdqa xmm1,XMMWORD PTR [rip+0x1ce66]        # 56170 <gLabels[abi:cxx11]+0x10>
+   3930a:	movdqa xmm0,XMMWORD PTR [rip+0x1ce6e]        # 56180 <gLabels[abi:cxx11]+0x20>
+   39312:	lea    rsi,[rsp+0x20]
+   39317:	movdqa xmm2,XMMWORD PTR [rip+0x1ce71]        # 56190 <gLabels[abi:cxx11]+0x30>
+   3931f:	movdqa xmm3,XMMWORD PTR [rip+0x1ce79]        # 561a0 <gLabels[abi:cxx11]+0x40>
+   39327:	lea    rdi,[rsp+0x40]
+   3932c:	movaps XMMWORD PTR [rsp+0x10],xmm1
+   39331:	movaps XMMWORD PTR [rsp+0x20],xmm2
+   39336:	movaps XMMWORD PTR [rsp+0x30],xmm3
+   3933b:	movaps XMMWORD PTR [rsp+0x40],xmm1
+   39340:	movaps XMMWORD PTR [rsp],xmm0
+   39344:	movaps XMMWORD PTR [rsp+0x50],xmm0
+   39349:	call   2bc0 <std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_destroy_data_aux(std::_Deque_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*>, std::_Deque_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*>) [clone .isra.0]>
+   3934e:	mov    rax,QWORD PTR [rip+0x1ce53]        # 561a8 <gLabels[abi:cxx11]+0x48>
+   39355:	mov    rbx,QWORD PTR [rsp+0x8]
+   3935a:	lea    rbp,[rax+0x8]
+   3935e:	add    rbx,0x8
+   39362:	cmp    rbx,rbp
+   39365:	jae    39386 <void TestOneType<signed char>()+0xc6>
+   39367:	nop    WORD PTR [rax+rax*1+0x0]
+   39370:	mov    rdi,QWORD PTR [rbx]
+   39373:	mov    esi,0x200
+   39378:	add    rbx,0x8
+   3937c:	call   23a0 <operator delete(void*, unsigned long)@plt>
+   39381:	cmp    rbx,rbp
+   39384:	jb     39370 <void TestOneType<signed char>()+0xb0>
+   39386:	movdqa xmm4,XMMWORD PTR [rsp+0x10]
+   3938c:	movdqa xmm5,XMMWORD PTR [rsp]
+   39391:	mov    ecx,0x3e8
+   39396:	movabs rdx,0x101010101010101
+   393a0:	movzx  eax,BYTE PTR [rip+0x1cc69]        # 56010 <init_value>
+   393a7:	lea    rbp,[rsp+0xa0]
+   393af:	mov    rsi,QWORD PTR [rsp+0x60]
+   393b4:	lea    rbx,[rsp+0x80]
+   393bc:	mov    rdi,rbp
+   393bf:	movaps XMMWORD PTR [rip+0x1cdca],xmm4        # 56190 <gLabels[abi:cxx11]+0x30>
+   393c6:	imul   rax,rdx
+   393ca:	mov    rdx,QWORD PTR [rsp+0x68]
+   393cf:	movaps XMMWORD PTR [rip+0x1cdca],xmm5        # 561a0 <gLabels[abi:cxx11]+0x40>
+   393d6:	rep stos QWORD PTR es:[rdi],rax
+   393d9:	lea    rcx,[rip+0x10e7d]        # 4a25d <_IO_stdin_used+0x25d>
+   393e0:	mov    rdi,rbx
+   393e3:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   393e8:	mov    rdx,rbx
+   393eb:	mov    esi,0x1f40
+   393f0:	mov    rdi,rbp
+   393f3:	call   2e320 <void TestOneFunc<signed char const*, signed char, accumulate_std>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   393f8:	mov    rdi,rbx
+   393fb:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39400:	mov    rdx,QWORD PTR [rsp+0x68]
+   39405:	mov    rsi,QWORD PTR [rsp+0x60]
+   3940a:	mov    rdi,rbx
+   3940d:	lea    rcx,[rip+0x10e5a]        # 4a26e <_IO_stdin_used+0x26e>
+   39414:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   39419:	mov    rdx,rbx
+   3941c:	mov    esi,0x1f40
+   39421:	mov    rdi,rbp
+   39424:	call   2df50 <void TestOneFunc<signed char const*, signed char, accumulate1>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   39429:	mov    rdi,rbx
+   3942c:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39431:	mov    rdx,QWORD PTR [rsp+0x68]
+   39436:	mov    rsi,QWORD PTR [rsp+0x60]
+   3943b:	mov    rdi,rbx
+   3943e:	lea    rcx,[rip+0x10e36]        # 4a27b <_IO_stdin_used+0x27b>
+   39445:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   3944a:	mov    rdx,rbx
+   3944d:	mov    esi,0x1f40
+   39452:	mov    rdi,rbp
+   39455:	call   2db70 <void TestOneFunc<signed char const*, signed char, accumulate2>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   3945a:	mov    rdi,rbx
+   3945d:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39462:	mov    rdx,QWORD PTR [rsp+0x68]
+   39467:	mov    rsi,QWORD PTR [rsp+0x60]
+   3946c:	mov    rdi,rbx
+   3946f:	lea    rcx,[rip+0x10e12]        # 4a288 <_IO_stdin_used+0x288>
+   39476:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   3947b:	mov    rdx,rbx
+   3947e:	mov    esi,0x1f40
+   39483:	mov    rdi,rbp
+   39486:	call   40e0 <void TestOneFunc<signed char const*, signed char, accumulate3>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   3948b:	mov    rdi,rbx
+   3948e:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39493:	mov    rdx,QWORD PTR [rsp+0x68]
+   39498:	mov    rsi,QWORD PTR [rsp+0x60]
+   3949d:	mov    rdi,rbx
+   394a0:	lea    rcx,[rip+0x10dee]        # 4a295 <_IO_stdin_used+0x295>
+   394a7:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   394ac:	mov    rdx,rbx
+   394af:	mov    esi,0x1f40
+   394b4:	mov    rdi,rbp
+   394b7:	call   2fdf0 <void TestOneFunc<signed char const*, signed char, accumulate4>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   394bc:	mov    rdi,rbx
+   394bf:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   394c4:	mov    rdx,QWORD PTR [rsp+0x68]
+   394c9:	mov    rsi,QWORD PTR [rsp+0x60]
+   394ce:	mov    rdi,rbx
+   394d1:	lea    rcx,[rip+0x10dca]        # 4a2a2 <_IO_stdin_used+0x2a2>
+   394d8:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   394dd:	mov    rdx,rbx
+   394e0:	mov    esi,0x1f40
+   394e5:	mov    rdi,rbp
+   394e8:	call   310a0 <void TestOneFunc<signed char const*, signed char, accumulate5>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   394ed:	mov    rdi,rbx
+   394f0:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   394f5:	mov    rdx,QWORD PTR [rsp+0x68]
+   394fa:	mov    rsi,QWORD PTR [rsp+0x60]
+   394ff:	mov    rdi,rbx
+   39502:	lea    rcx,[rip+0x10da6]        # 4a2af <_IO_stdin_used+0x2af>
+   39509:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   3950e:	mov    rdx,rbx
+   39511:	mov    esi,0x1f40
+   39516:	mov    rdi,rbp
+   39519:	call   33eb0 <void TestOneFunc<signed char const*, signed char, accumulate6>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   3951e:	mov    rdi,rbx
+   39521:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39526:	mov    rdx,QWORD PTR [rsp+0x68]
+   3952b:	mov    rsi,QWORD PTR [rsp+0x60]
+   39530:	mov    rdi,rbx
+   39533:	lea    rcx,[rip+0x10d82]        # 4a2bc <_IO_stdin_used+0x2bc>
+   3953a:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   3953f:	mov    rdx,rbx
+   39542:	mov    esi,0x1f40
+   39547:	mov    rdi,rbp
+   3954a:	call   35da0 <void TestOneFunc<signed char const*, signed char, accumulate7>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   3954f:	mov    rdi,rbx
+   39552:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39557:	mov    rdx,QWORD PTR [rsp+0x68]
+   3955c:	mov    rsi,QWORD PTR [rsp+0x60]
+   39561:	mov    rdi,rbx
+   39564:	lea    rcx,[rip+0x10d5e]        # 4a2c9 <_IO_stdin_used+0x2c9>
+   3956b:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   39570:	mov    rdx,rbx
+   39573:	mov    esi,0x1f40
+   39578:	mov    rdi,rbp
+   3957b:	call   376b0 <void TestOneFunc<signed char const*, signed char, accumulate8>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   39580:	mov    rdi,rbx
+   39583:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39588:	mov    rdx,QWORD PTR [rsp+0x68]
+   3958d:	mov    rsi,QWORD PTR [rsp+0x60]
+   39592:	mov    rdi,rbx
+   39595:	lea    rcx,[rip+0x10d3a]        # 4a2d6 <_IO_stdin_used+0x2d6>
+   3959c:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   395a1:	mov    rdx,rbx
+   395a4:	mov    esi,0x1f40
+   395a9:	mov    rdi,rbp
+   395ac:	call   4550 <void TestOneFunc<signed char const*, signed char, accumulate9>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   395b1:	mov    rdi,rbx
+   395b4:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   395b9:	mov    rdx,QWORD PTR [rsp+0x68]
+   395be:	mov    rsi,QWORD PTR [rsp+0x60]
+   395c3:	mov    rdi,rbx
+   395c6:	lea    rcx,[rip+0x10d16]        # 4a2e3 <_IO_stdin_used+0x2e3>
+   395cd:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   395d2:	mov    rdx,rbx
+   395d5:	mov    esi,0x1f40
+   395da:	mov    rdi,rbp
+   395dd:	call   4c20 <void TestOneFunc<signed char const*, signed char, accumulate10>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   395e2:	mov    rdi,rbx
+   395e5:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   395ea:	mov    rdx,QWORD PTR [rsp+0x68]
+   395ef:	mov    rsi,QWORD PTR [rsp+0x60]
+   395f4:	mov    rdi,rbx
+   395f7:	lea    rcx,[rip+0x10cf3]        # 4a2f1 <_IO_stdin_used+0x2f1>
+   395fe:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   39603:	mov    rdx,rbx
+   39606:	mov    esi,0x1f40
+   3960b:	mov    rdi,rbp
+   3960e:	call   5430 <void TestOneFunc<signed char const*, signed char, accumulate11>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   39613:	mov    rdi,rbx
+   39616:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   3961b:	mov    rdx,QWORD PTR [rsp+0x68]
+   39620:	mov    rsi,QWORD PTR [rsp+0x60]
+   39625:	mov    rdi,rbx
+   39628:	lea    rcx,[rip+0x10cd0]        # 4a2ff <_IO_stdin_used+0x2ff>
+   3962f:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   39634:	mov    rdx,rbx
+   39637:	mov    esi,0x1f40
+   3963c:	mov    rdi,rbp
+   3963f:	call   5c80 <void TestOneFunc<signed char const*, signed char, accumulate12>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   39644:	mov    rdi,rbx
+   39647:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   3964c:	mov    rdx,QWORD PTR [rsp+0x68]
+   39651:	mov    rsi,QWORD PTR [rsp+0x60]
+   39656:	mov    rdi,rbx
+   39659:	lea    rcx,[rip+0x10cad]        # 4a30d <_IO_stdin_used+0x30d>
+   39660:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   39665:	mov    rdx,rbx
+   39668:	mov    esi,0x1f40
+   3966d:	mov    rdi,rbp
+   39670:	call   32da0 <void TestOneFunc<signed char const*, signed char, accumulate13>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   39675:	mov    rdi,rbx
+   39678:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   3967d:	mov    rdx,QWORD PTR [rsp+0x68]
+   39682:	mov    rsi,QWORD PTR [rsp+0x60]
+   39687:	mov    rdi,rbx
+   3968a:	lea    rcx,[rip+0x10c8a]        # 4a31b <_IO_stdin_used+0x31b>
+   39691:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   39696:	mov    rdx,rbx
+   39699:	mov    esi,0x1f40
+   3969e:	mov    rdi,rbp
+   396a1:	call   39090 <void TestOneFunc<signed char const*, signed char, accumulate14>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   396a6:	mov    rdi,rbx
+   396a9:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   396ae:	mov    rdx,QWORD PTR [rsp+0x68]
+   396b3:	mov    rsi,QWORD PTR [rsp+0x60]
+   396b8:	mov    rdi,rbx
+   396bb:	lea    rcx,[rip+0x10c67]        # 4a329 <_IO_stdin_used+0x329>
+   396c2:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   396c7:	mov    rdx,rbx
+   396ca:	mov    esi,0x1f40
+   396cf:	mov    rdi,rbp
+   396d2:	call   6650 <void TestOneFunc<signed char const*, signed char, accumulate15>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   396d7:	mov    rdi,rbx
+   396da:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   396df:	mov    rdx,QWORD PTR [rsp+0x68]
+   396e4:	mov    rsi,QWORD PTR [rsp+0x60]
+   396e9:	mov    rdi,rbx
+   396ec:	lea    rcx,[rip+0x10c44]        # 4a337 <_IO_stdin_used+0x337>
+   396f3:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   396f8:	mov    rdx,rbx
+   396fb:	mov    esi,0x1f40
+   39700:	mov    rdi,rbp
+   39703:	call   6f70 <void TestOneFunc<signed char const*, signed char, accumulate16>(signed char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   39708:	mov    rdi,rbx
+   3970b:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39710:	mov    rdx,QWORD PTR [rsp+0x68]
+   39715:	mov    rsi,QWORD PTR [rsp+0x60]
+   3971a:	mov    rdi,rbx
+   3971d:	lea    rcx,[rip+0x10c21]        # 4a345 <_IO_stdin_used+0x345>
+   39724:	call   2b10 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, char const*) [clone .isra.0]>
+   39729:	mov    edx,DWORD PTR [rip+0x1c8e5]        # 56014 <iterations>
+   3972f:	xor    r8d,r8d
+   39732:	xor    ecx,ecx
+   39734:	mov    esi,0x1f40
+   39739:	mov    rdi,QWORD PTR [rsp+0x80]
+   39741:	call   2d80 <summarize(char const*, int, int, int, int)>
+   39746:	mov    rdi,rbx
+   39749:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   3974e:	mov    rdi,r12
+   39751:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39756:	mov    rax,QWORD PTR [rsp+0x1fe8]
+   3975e:	sub    rax,QWORD PTR fs:0x28
+   39767:	jne    39798 <void TestOneType<signed char>()+0x4d8>
+   39769:	add    rsp,0x1ff0
+   39770:	pop    rbx
+   39771:	pop    rbp
+   39772:	pop    r12
+   39774:	ret
+   39775:	mov    rdi,rbx
+   39778:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   3977d:	mov    rdi,r12
+   39780:	call   23e0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@plt>
+   39785:	mov    rax,QWORD PTR [rsp+0x1fe8]
+   3978d:	sub    rax,QWORD PTR fs:0x28
+   39796:	je     39815 <void TestOneType<signed char>()+0x555>
+   39798:	call   23b0 <__stack_chk_fail@plt>
+   3979d:	endbr64
+   397a1:	mov    rbp,rax
+   397a4:	jmp    39775 <void TestOneType<signed char>()+0x4b5>
+   397a6:	endbr64
+   397aa:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397ac:	endbr64
+   397b0:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397b2:	endbr64
+   397b6:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397b8:	endbr64
+   397bc:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397be:	endbr64
+   397c2:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397c4:	endbr64
+   397c8:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397ca:	endbr64
+   397ce:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397d0:	endbr64
+   397d4:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397d6:	endbr64
+   397da:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397dc:	endbr64
+   397e0:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397e2:	endbr64
+   397e6:	mov    rbp,rax
+   397e9:	jmp    3977d <void TestOneType<signed char>()+0x4bd>
+   397eb:	endbr64
+   397ef:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397f1:	endbr64
+   397f5:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397f7:	endbr64
+   397fb:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   397fd:	endbr64
+   39801:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   39803:	endbr64
+   39807:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   39809:	endbr64
+   3980d:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   3980f:	endbr64
+   39813:	jmp    397a1 <void TestOneType<signed char>()+0x4e1>
+   39815:	mov    rdi,rbp
+   39818:	call   2480 <_Unwind_Resume@plt>
+   3981d:	nop    DWORD PTR [rax]
+

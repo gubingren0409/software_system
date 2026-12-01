@@ -1,0 +1,42 @@
+COMMAND=["readelf", "-SW", "/home/gubingren/a4-stage3-20261123-local/A4/results/raw/formal-20261123T105321/round-01/gcc-O0/binary"]
+There are 32 section headers, starting at offset 0xc0e28:
+
+Section Headers:
+  [Nr] Name              Type            Address          Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            0000000000000000 000000 000000 00      0   0  0
+  [ 1] .interp           PROGBITS        0000000000000318 000318 00001c 00   A  0   0  1
+  [ 2] .note.gnu.property NOTE            0000000000000338 000338 000030 00   A  0   0  8
+  [ 3] .note.gnu.build-id NOTE            0000000000000368 000368 000024 00   A  0   0  4
+  [ 4] .note.ABI-tag     NOTE            000000000000038c 00038c 000020 00   A  0   0  4
+  [ 5] .gnu.hash         GNU_HASH        00000000000003b0 0003b0 000028 00   A  6   0  8
+  [ 6] .dynsym           DYNSYM          00000000000003d8 0003d8 0004f8 18   A  7   1  8
+  [ 7] .dynstr           STRTAB          00000000000008d0 0008d0 000667 00   A  0   0  1
+  [ 8] .gnu.version      VERSYM          0000000000000f38 000f38 00006a 02   A  6   0  2
+  [ 9] .gnu.version_r    VERNEED         0000000000000fa8 000fa8 0000f0 00   A  7   4  8
+  [10] .rela.dyn         RELA            0000000000001098 001098 000108 18   A  6   0  8
+  [11] .rela.plt         RELA            00000000000011a0 0011a0 000420 18  AI  6  25  8
+  [12] .init             PROGBITS        0000000000002000 002000 00001b 00  AX  0   0  4
+  [13] .plt              PROGBITS        0000000000002020 002020 0002d0 10  AX  0   0 16
+  [14] .plt.got          PROGBITS        00000000000022f0 0022f0 000010 10  AX  0   0 16
+  [15] .plt.sec          PROGBITS        0000000000002300 002300 0002c0 10  AX  0   0 16
+  [16] .text             PROGBITS        00000000000025c0 0025c0 085463 00  AX  0   0 16
+  [17] .fini             PROGBITS        0000000000087a24 087a24 00000d 00  AX  0   0  4
+  [18] .rodata           PROGBITS        0000000000088000 088000 000420 00   A  0   0  8
+  [19] .eh_frame_hdr     PROGBITS        0000000000088420 088420 00305c 00   A  0   0  4
+  [20] .eh_frame         PROGBITS        000000000008b480 08b480 00d194 00   A  0   0  8
+  [21] .gcc_except_table PROGBITS        0000000000098614 098614 003208 00   A  0   0  4
+  [22] .init_array       INIT_ARRAY      000000000009cc28 09bc28 000010 08  WA  0   0  8
+  [23] .fini_array       FINI_ARRAY      000000000009cc38 09bc38 000008 08  WA  0   0  8
+  [24] .dynamic          DYNAMIC         000000000009cc40 09bc40 000220 10  WA  7   0  8
+  [25] .got              PROGBITS        000000000009ce60 09be60 0001a0 08  WA  0   0  8
+  [26] .data             PROGBITS        000000000009d000 09c000 000028 00  WA  0   0  8
+  [27] .bss              NOBITS          000000000009d040 09c028 000190 00  WA  0   0 64
+  [28] .comment          PROGBITS        0000000000000000 09c028 00002d 01  MS  0   0  1
+  [29] .symtab           SYMTAB          0000000000000000 09c058 009b10 18     30  30  8
+  [30] .strtab           STRTAB          0000000000000000 0a5b68 01b193 00      0   0  1
+  [31] .shstrtab         STRTAB          0000000000000000 0c0cfb 00012c 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), l (large), p (processor specific)

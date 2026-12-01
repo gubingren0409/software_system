@@ -1,0 +1,247 @@
+0000000000021730 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>:
+   21730:	push   rbp
+   21731:	push   r15
+   21733:	push   r14
+   21735:	push   r13
+   21737:	push   r12
+   21739:	push   rbx
+   2173a:	sub    rsp,0xd8
+   21741:	mov    r15,rdx
+   21744:	mov    QWORD PTR [rsp+0x10],rsi
+   21749:	mov    QWORD PTR [rsp+0x8],rdi
+   2174e:	lea    rax,[rsp+0xa8]
+   21756:	mov    QWORD PTR [rsp+0x98],rax
+   2175e:	mov    DWORD PTR [rsp+0xa8],0x746e6975
+   21769:	mov    DWORD PTR [rsp+0xab],0x745f3874
+   21774:	mov    QWORD PTR [rsp+0xa0],0x7
+   21780:	mov    BYTE PTR [rsp+0xaf],0x0
+   21788:	mov    r12,QWORD PTR [rdx]
+   2178b:	mov    r13,QWORD PTR [rdx+0x8]
+   2178f:	lea    r14,[rsp+0x28]
+   21794:	mov    QWORD PTR [rsp+0x18],r14
+   21799:	mov    QWORD PTR [rsp+0x20],0x0
+   217a2:	mov    BYTE PTR [rsp+0x28],0x0
+   217a7:	lea    rsi,[r13+0x4]
+   217ab:	lea    rdi,[rsp+0x18]
+   217b0:	call   21a0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve(unsigned long)@plt>
+   217b5:	movabs rbp,0x3fffffffffffffff
+   217bf:	mov    rax,rbp
+   217c2:	sub    rax,QWORD PTR [rsp+0x20]
+   217c7:	cmp    rax,r13
+   217ca:	jb     21ae4 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3b4>
+   217d0:	lea    rdi,[rsp+0x18]
+   217d5:	mov    rsi,r12
+   217d8:	mov    rdx,r13
+   217db:	call   2060 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)@plt>
+   217e0:	mov    rax,QWORD PTR [rsp+0x20]
+   217e5:	and    rax,0xfffffffffffffffc
+   217e9:	lea    rcx,[rbp-0x3]
+   217ed:	cmp    rax,rcx
+   217f0:	je     21ae4 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3b4>
+   217f6:	lea    rsi,[rip+0x76b35]        # 98332 <_IO_stdin_used+0x332>
+   217fd:	lea    rdi,[rsp+0x18]
+   21802:	mov    edx,0x4
+   21807:	call   2060 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)@plt>
+   2180c:	mov    rdx,QWORD PTR [rsp+0xa0]
+   21814:	mov    rax,rbp
+   21817:	sub    rax,QWORD PTR [rsp+0x20]
+   2181c:	cmp    rax,rdx
+   2181f:	jb     21b14 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3e4>
+   21825:	mov    rsi,QWORD PTR [rsp+0x98]
+   2182d:	lea    rdi,[rsp+0x18]
+   21832:	call   2060 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)@plt>
+   21837:	lea    r12,[rsp+0xc8]
+   2183f:	mov    QWORD PTR [rsp+0xb8],r12
+   21847:	mov    rsi,QWORD PTR [rax]
+   2184a:	mov    rbx,rax
+   2184d:	add    rbx,0x10
+   21851:	cmp    rsi,rbx
+   21854:	je     21870 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x140>
+   21856:	mov    QWORD PTR [rsp+0xb8],rsi
+   2185e:	mov    rcx,QWORD PTR [rax+0x10]
+   21862:	mov    QWORD PTR [rsp+0xc8],rcx
+   2186a:	mov    r14,QWORD PTR [rax+0x8]
+   2186e:	jmp    21886 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x156>
+   21870:	mov    r14,QWORD PTR [rax+0x8]
+   21874:	lea    rdx,[r14+0x1]
+   21878:	mov    rdi,r12
+   2187b:	mov    r13,rax
+   2187e:	call   2100 <memcpy@plt>
+   21883:	mov    rax,r13
+   21886:	mov    QWORD PTR [rsp+0xc0],r14
+   2188e:	mov    QWORD PTR [rax],rbx
+   21891:	mov    QWORD PTR [rax+0x8],0x0
+   21899:	mov    BYTE PTR [rax+0x10],0x0
+   2189d:	lea    rdx,[rsp+0xb8]
+   218a5:	mov    rdi,QWORD PTR [rsp+0x8]
+   218aa:	mov    rsi,QWORD PTR [rsp+0x10]
+   218af:	call   28140 <void test_accumulate<unsigned char, accumulate4<unsigned char const*, unsigned char> >(unsigned char const*, unsigned long, accumulate4<unsigned char const*, unsigned char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   218b4:	mov    rdi,QWORD PTR [rsp+0xb8]
+   218bc:	cmp    rdi,r12
+   218bf:	lea    rbx,[rsp+0x28]
+   218c4:	je     218cb <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x19b>
+   218c6:	call   2130 <operator delete(void*)@plt>
+   218cb:	mov    rdi,QWORD PTR [rsp+0x18]
+   218d0:	cmp    rdi,rbx
+   218d3:	je     218da <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1aa>
+   218d5:	call   2130 <operator delete(void*)@plt>
+   218da:	mov    r12,QWORD PTR [r15]
+   218dd:	mov    r13,QWORD PTR [r15+0x8]
+   218e1:	lea    r14,[rsp+0x88]
+   218e9:	mov    QWORD PTR [rsp+0x78],r14
+   218ee:	mov    QWORD PTR [rsp+0x80],0x0
+   218fa:	mov    BYTE PTR [rsp+0x88],0x0
+   21902:	lea    rsi,[r13+0xc]
+   21906:	lea    rdi,[rsp+0x78]
+   2190b:	call   21a0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve(unsigned long)@plt>
+   21910:	mov    rax,rbp
+   21913:	sub    rax,QWORD PTR [rsp+0x80]
+   2191b:	cmp    rax,r13
+   2191e:	jb     21af0 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3c0>
+   21924:	lea    rdi,[rsp+0x78]
+   21929:	mov    rsi,r12
+   2192c:	mov    rdx,r13
+   2192f:	call   2060 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)@plt>
+   21934:	movabs rbx,0xc00000000000000c
+   2193e:	mov    rax,QWORD PTR [rsp+0x80]
+   21946:	add    rax,rbx
+   21949:	cmp    rax,0xb
+   2194d:	jbe    21af0 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3c0>
+   21953:	lea    rsi,[rip+0x76a01]        # 9835b <_IO_stdin_used+0x35b>
+   2195a:	lea    rdi,[rsp+0x78]
+   2195f:	mov    edx,0xc
+   21964:	call   2060 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)@plt>
+   21969:	lea    rdx,[rsp+0x78]
+   2196e:	mov    rdi,QWORD PTR [rsp+0x8]
+   21973:	mov    rsi,QWORD PTR [rsp+0x10]
+   21978:	call   28400 <void test_accumulate<unsigned char, accumulate4<unsigned char const*, unsigned short> >(unsigned char const*, unsigned long, accumulate4<unsigned char const*, unsigned short>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   2197d:	mov    rdi,QWORD PTR [rsp+0x78]
+   21982:	cmp    rdi,r14
+   21985:	je     2198c <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x25c>
+   21987:	call   2130 <operator delete(void*)@plt>
+   2198c:	mov    r12,QWORD PTR [r15]
+   2198f:	mov    r13,QWORD PTR [r15+0x8]
+   21993:	lea    r14,[rsp+0x68]
+   21998:	mov    QWORD PTR [rsp+0x58],r14
+   2199d:	mov    QWORD PTR [rsp+0x60],0x0
+   219a6:	mov    BYTE PTR [rsp+0x68],0x0
+   219ab:	lea    rsi,[r13+0xc]
+   219af:	lea    rdi,[rsp+0x58]
+   219b4:	call   21a0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve(unsigned long)@plt>
+   219b9:	mov    rax,rbp
+   219bc:	sub    rax,QWORD PTR [rsp+0x60]
+   219c1:	cmp    rax,r13
+   219c4:	jb     21afc <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3cc>
+   219ca:	lea    rdi,[rsp+0x58]
+   219cf:	mov    rsi,r12
+   219d2:	mov    rdx,r13
+   219d5:	call   2060 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)@plt>
+   219da:	mov    rax,QWORD PTR [rsp+0x60]
+   219df:	add    rax,rbx
+   219e2:	cmp    rax,0xb
+   219e6:	jbe    21afc <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3cc>
+   219ec:	lea    rsi,[rip+0x76975]        # 98368 <_IO_stdin_used+0x368>
+   219f3:	lea    rdi,[rsp+0x58]
+   219f8:	mov    edx,0xc
+   219fd:	call   2060 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)@plt>
+   21a02:	lea    rdx,[rsp+0x58]
+   21a07:	mov    rdi,QWORD PTR [rsp+0x8]
+   21a0c:	mov    rsi,QWORD PTR [rsp+0x10]
+   21a11:	call   286c0 <void test_accumulate<unsigned char, accumulate4<unsigned char const*, unsigned int> >(unsigned char const*, unsigned long, accumulate4<unsigned char const*, unsigned int>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   21a16:	mov    rdi,QWORD PTR [rsp+0x58]
+   21a1b:	cmp    rdi,r14
+   21a1e:	je     21a25 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x2f5>
+   21a20:	call   2130 <operator delete(void*)@plt>
+   21a25:	mov    r12,QWORD PTR [r15]
+   21a28:	mov    r15,QWORD PTR [r15+0x8]
+   21a2c:	lea    r14,[rsp+0x48]
+   21a31:	mov    QWORD PTR [rsp+0x38],r14
+   21a36:	mov    QWORD PTR [rsp+0x40],0x0
+   21a3f:	mov    BYTE PTR [rsp+0x48],0x0
+   21a44:	lea    rsi,[r15+0xc]
+   21a48:	lea    rdi,[rsp+0x38]
+   21a4d:	call   21a0 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::reserve(unsigned long)@plt>
+   21a52:	sub    rbp,QWORD PTR [rsp+0x40]
+   21a57:	cmp    rbp,r15
+   21a5a:	jb     21b08 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3d8>
+   21a60:	lea    rdi,[rsp+0x38]
+   21a65:	mov    rsi,r12
+   21a68:	mov    rdx,r15
+   21a6b:	call   2060 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)@plt>
+   21a70:	add    rbx,QWORD PTR [rsp+0x40]
+   21a75:	cmp    rbx,0xb
+   21a79:	jbe    21b08 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3d8>
+   21a7f:	lea    rsi,[rip+0x768ef]        # 98375 <_IO_stdin_used+0x375>
+   21a86:	lea    rdi,[rsp+0x38]
+   21a8b:	mov    edx,0xc
+   21a90:	call   2060 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned long)@plt>
+   21a95:	lea    rdx,[rsp+0x38]
+   21a9a:	mov    rdi,QWORD PTR [rsp+0x8]
+   21a9f:	mov    rsi,QWORD PTR [rsp+0x10]
+   21aa4:	call   28980 <void test_accumulate<unsigned char, accumulate4<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate4<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>
+   21aa9:	mov    rdi,QWORD PTR [rsp+0x38]
+   21aae:	cmp    rdi,r14
+   21ab1:	je     21ab8 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x388>
+   21ab3:	call   2130 <operator delete(void*)@plt>
+   21ab8:	mov    rdi,QWORD PTR [rsp+0x98]
+   21ac0:	lea    rax,[rsp+0xa8]
+   21ac8:	cmp    rdi,rax
+   21acb:	je     21ad2 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x3a2>
+   21acd:	call   2130 <operator delete(void*)@plt>
+   21ad2:	add    rsp,0xd8
+   21ad9:	pop    rbx
+   21ada:	pop    r12
+   21adc:	pop    r13
+   21ade:	pop    r14
+   21ae0:	pop    r15
+   21ae2:	pop    rbp
+   21ae3:	ret
+   21ae4:	lea    rdi,[rip+0x768e8]        # 983d3 <_IO_stdin_used+0x3d3>
+   21aeb:	call   20a0 <std::__throw_length_error(char const*)@plt>
+   21af0:	lea    rdi,[rip+0x768dc]        # 983d3 <_IO_stdin_used+0x3d3>
+   21af7:	call   20a0 <std::__throw_length_error(char const*)@plt>
+   21afc:	lea    rdi,[rip+0x768d0]        # 983d3 <_IO_stdin_used+0x3d3>
+   21b03:	call   20a0 <std::__throw_length_error(char const*)@plt>
+   21b08:	lea    rdi,[rip+0x768c4]        # 983d3 <_IO_stdin_used+0x3d3>
+   21b0f:	call   20a0 <std::__throw_length_error(char const*)@plt>
+   21b14:	lea    rdi,[rip+0x768b8]        # 983d3 <_IO_stdin_used+0x3d3>
+   21b1b:	call   20a0 <std::__throw_length_error(char const*)@plt>
+   21b20:	jmp    21b51 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x421>
+   21b22:	jmp    21b5b <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x42b>
+   21b24:	jmp    21b65 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x435>
+   21b26:	mov    rbx,rax
+   21b29:	mov    rdi,QWORD PTR [rsp+0xb8]
+   21b31:	cmp    rdi,r12
+   21b34:	je     21b40 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x410>
+   21b36:	call   2130 <operator delete(void*)@plt>
+   21b3b:	jmp    21b40 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x410>
+   21b3d:	mov    rbx,rax
+   21b40:	mov    rdi,QWORD PTR [rsp+0x18]
+   21b45:	lea    rax,[rsp+0x28]
+   21b4a:	cmp    rdi,rax
+   21b4d:	jne    21b7c <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x44c>
+   21b4f:	jmp    21b81 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x451>
+   21b51:	mov    rbx,rax
+   21b54:	mov    rdi,QWORD PTR [rsp+0x38]
+   21b59:	jmp    21b77 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x447>
+   21b5b:	mov    rbx,rax
+   21b5e:	mov    rdi,QWORD PTR [rsp+0x58]
+   21b63:	jmp    21b77 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x447>
+   21b65:	mov    rbx,rax
+   21b68:	mov    rdi,QWORD PTR [rsp+0x78]
+   21b6d:	jmp    21b77 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x447>
+   21b6f:	mov    rbx,rax
+   21b72:	mov    rdi,QWORD PTR [rsp+0x18]
+   21b77:	cmp    rdi,r14
+   21b7a:	je     21b81 <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x451>
+   21b7c:	call   2130 <operator delete(void*)@plt>
+   21b81:	mov    rdi,QWORD PTR [rsp+0x98]
+   21b89:	lea    rax,[rsp+0xa8]
+   21b91:	cmp    rdi,rax
+   21b94:	je     21b9b <void TestOneFunc<unsigned char const*, unsigned char, accumulate4>(unsigned char const*, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x46b>
+   21b96:	call   2130 <operator delete(void*)@plt>
+   21b9b:	mov    rdi,rbx
+   21b9e:	call   2210 <_Unwind_Resume@plt>
+   21ba3:	cs nop WORD PTR [rax+rax*1+0x0]
+   21bad:	nop    DWORD PTR [rax]
+

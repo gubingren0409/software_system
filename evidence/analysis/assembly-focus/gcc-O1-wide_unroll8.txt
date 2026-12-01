@@ -1,0 +1,85 @@
+000000000004f64e <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>:
+   4f64e:	endbr64
+   4f652:	push   r14
+   4f654:	push   r13
+   4f656:	push   r12
+   4f658:	push   rbp
+   4f659:	push   rbx
+   4f65a:	mov    r13,rdi
+   4f65d:	mov    rbp,rsi
+   4f660:	mov    r14,rdx
+   4f663:	call   2a86 <start_timer()>
+   4f668:	mov    r12d,0x0
+   4f66e:	lea    rbx,[rbp-0x7]
+   4f672:	cmp    DWORD PTR [rip+0x2999b],0x0        # 79014 <iterations>
+   4f679:	jg     4f711 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xc3>
+   4f67f:	mov    rdi,QWORD PTR [rip+0x29b0a]        # 79190 <gLabels[abi:cxx11]+0x30>
+   4f686:	mov    rax,QWORD PTR [rip+0x29b13]        # 791a0 <gLabels[abi:cxx11]+0x40>
+   4f68d:	sub    rax,0x20
+   4f691:	cmp    rdi,rax
+   4f694:	je     4f773 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x125>
+   4f69a:	lea    rax,[rdi+0x10]
+   4f69e:	mov    QWORD PTR [rdi],rax
+   4f6a1:	mov    rsi,QWORD PTR [r14]
+   4f6a4:	mov    rdx,rsi
+   4f6a7:	add    rdx,QWORD PTR [r14+0x8]
+   4f6ab:	call   32be <void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char*>(char*, char*, std::forward_iterator_tag)>
+   4f6b0:	add    QWORD PTR [rip+0x29ad8],0x20        # 79190 <gLabels[abi:cxx11]+0x30>
+   4f6b8:	lea    rdi,[rip+0x29aa1]        # 79160 <gLabels[abi:cxx11]>
+   4f6bf:	call   3594 <std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::back()>
+   4f6c4:	mov    rbx,QWORD PTR [rax]
+   4f6c7:	call   2a9f <timer()>
+   4f6cc:	mov    rdi,rbx
+   4f6cf:	call   2589 <record_result(double, char const*)>
+   4f6d4:	pop    rbx
+   4f6d5:	pop    rbp
+   4f6d6:	pop    r12
+   4f6d8:	pop    r13
+   4f6da:	pop    r14
+   4f6dc:	ret
+   4f6dd:	add    rcx,r13
+   4f6e0:	lea    rdx,[r13+rbp*1+0x0]
+   4f6e5:	movzx  eax,BYTE PTR [rcx]
+   4f6e8:	add    rsi,rax
+   4f6eb:	add    rcx,0x1
+   4f6ef:	cmp    rcx,rdx
+   4f6f2:	jne    4f6e5 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x97>
+   4f6f4:	movzx  edi,sil
+   4f6f8:	mov    rsi,r14
+   4f6fb:	call   72bb <void check_sum<unsigned char>(unsigned char, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   4f700:	add    r12d,0x1
+   4f704:	cmp    DWORD PTR [rip+0x29909],r12d        # 79014 <iterations>
+   4f70b:	jle    4f67f <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x31>
+   4f711:	mov    rdx,r13
+   4f714:	mov    esi,0x0
+   4f719:	mov    ecx,0x0
+   4f71e:	cmp    rbp,0x7
+   4f722:	je     4f6dd <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x8f>
+   4f724:	movzx  eax,BYTE PTR [rdx]
+   4f727:	movzx  edi,BYTE PTR [rdx+0x1]
+   4f72b:	add    rax,rdi
+   4f72e:	movzx  edi,BYTE PTR [rdx+0x2]
+   4f732:	add    rax,rdi
+   4f735:	movzx  edi,BYTE PTR [rdx+0x3]
+   4f739:	add    rax,rdi
+   4f73c:	movzx  edi,BYTE PTR [rdx+0x4]
+   4f740:	add    rax,rdi
+   4f743:	movzx  edi,BYTE PTR [rdx+0x5]
+   4f747:	add    rax,rdi
+   4f74a:	movzx  edi,BYTE PTR [rdx+0x6]
+   4f74e:	add    rax,rdi
+   4f751:	movzx  edi,BYTE PTR [rdx+0x7]
+   4f755:	add    rax,rdi
+   4f758:	add    rsi,rax
+   4f75b:	add    rcx,0x8
+   4f75f:	add    rdx,0x8
+   4f763:	cmp    rcx,rbx
+   4f766:	jb     4f724 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xd6>
+   4f768:	cmp    rcx,rbp
+   4f76b:	jb     4f6dd <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x8f>
+   4f771:	jmp    4f6f4 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xa6>
+   4f773:	mov    rsi,r14
+   4f776:	lea    rdi,[rip+0x299e3]        # 79160 <gLabels[abi:cxx11]>
+   4f77d:	call   165cc <void std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_push_back_aux<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   4f782:	jmp    4f6b8 <void test_accumulate<unsigned char, accumulate7<unsigned char const*, unsigned long> >(unsigned char const*, unsigned long, accumulate7<unsigned char const*, unsigned long>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x6a>
+

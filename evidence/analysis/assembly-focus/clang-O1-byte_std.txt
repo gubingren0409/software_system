@@ -1,0 +1,120 @@
+0000000000011c90 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)>:
+   11c90:	push   rbp
+   11c91:	push   r15
+   11c93:	push   r14
+   11c95:	push   rbx
+   11c96:	push   rax
+   11c97:	mov    rbx,rdx
+   11c9a:	mov    r14,rsi
+   11c9d:	mov    r15,rdi
+   11ca0:	call   20c0 <clock@plt>
+   11ca5:	mov    QWORD PTR [rip+0x784a4],rax        # 8a150 <start_time>
+   11cac:	cmp    DWORD PTR [rip+0x78475],0x0        # 8a128 <iterations>
+   11cb3:	jle    11cee <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x5e>
+   11cb5:	xor    ebp,ebp
+   11cb7:	jmp    11cd7 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x47>
+   11cb9:	nop    DWORD PTR [rax+0x0]
+   11cc0:	xor    eax,eax
+   11cc2:	movsx  edi,al
+   11cc5:	mov    rsi,rbx
+   11cc8:	call   123f0 <void check_sum<signed char>(signed char, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   11ccd:	inc    ebp
+   11ccf:	cmp    ebp,DWORD PTR [rip+0x78453]        # 8a128 <iterations>
+   11cd5:	jge    11cee <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x5e>
+   11cd7:	test   r14,r14
+   11cda:	je     11cc0 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x30>
+   11cdc:	xor    ecx,ecx
+   11cde:	xor    eax,eax
+   11ce0:	add    al,BYTE PTR [r15+rcx*1]
+   11ce4:	inc    rcx
+   11ce7:	cmp    r14,rcx
+   11cea:	jne    11ce0 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x50>
+   11cec:	jmp    11cc2 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x32>
+   11cee:	mov    r14,QWORD PTR [rip+0x7849b]        # 8a190 <gLabels[abi:cxx11]+0x30>
+   11cf5:	mov    rax,QWORD PTR [rip+0x784a4]        # 8a1a0 <gLabels[abi:cxx11]+0x40>
+   11cfc:	add    rax,0xffffffffffffffe0
+   11d00:	cmp    r14,rax
+   11d03:	je     11d4b <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xbb>
+   11d05:	lea    rax,[r14+0x10]
+   11d09:	mov    QWORD PTR [r14],rax
+   11d0c:	mov    r15,QWORD PTR [rbx]
+   11d0f:	mov    rbx,QWORD PTR [rbx+0x8]
+   11d13:	mov    QWORD PTR [rsp],rbx
+   11d17:	cmp    rbx,0x10
+   11d1b:	jb     11d35 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xa5>
+   11d1d:	mov    rsi,rsp
+   11d20:	mov    rdi,r14
+   11d23:	xor    edx,edx
+   11d25:	call   2230 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_create(unsigned long&, unsigned long)@plt>
+   11d2a:	mov    QWORD PTR [r14],rax
+   11d2d:	mov    rax,QWORD PTR [rsp]
+   11d31:	mov    QWORD PTR [r14+0x10],rax
+   11d35:	test   rbx,rbx
+   11d38:	je     11d67 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xd7>
+   11d3a:	mov    rdi,QWORD PTR [r14]
+   11d3d:	cmp    rbx,0x1
+   11d41:	jne    11d5c <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xcc>
+   11d43:	movzx  eax,BYTE PTR [r15]
+   11d47:	mov    BYTE PTR [rdi],al
+   11d49:	jmp    11d67 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xd7>
+   11d4b:	lea    rdi,[rip+0x7840e]        # 8a160 <gLabels[abi:cxx11]>
+   11d52:	mov    rsi,rbx
+   11d55:	call   12500 <void std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_push_back_aux<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)>
+   11d5a:	jmp    11d7e <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0xee>
+   11d5c:	mov    rsi,r15
+   11d5f:	mov    rdx,rbx
+   11d62:	call   2100 <memcpy@plt>
+   11d67:	mov    rax,QWORD PTR [rsp]
+   11d6b:	mov    QWORD PTR [r14+0x8],rax
+   11d6f:	mov    rcx,QWORD PTR [r14]
+   11d72:	mov    BYTE PTR [rcx+rax*1],0x0
+   11d76:	add    QWORD PTR [rip+0x78412],0x20        # 8a190 <gLabels[abi:cxx11]+0x30>
+   11d7e:	call   20c0 <clock@plt>
+   11d83:	mov    rbx,rax
+   11d86:	mov    QWORD PTR [rip+0x783cb],rax        # 8a158 <end_time>
+   11d8d:	mov    rax,QWORD PTR [rip+0x783fc]        # 8a190 <gLabels[abi:cxx11]+0x30>
+   11d94:	cmp    rax,QWORD PTR [rip+0x783fd]        # 8a198 <gLabels[abi:cxx11]+0x38>
+   11d9b:	jne    11dad <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x11d>
+   11d9d:	mov    rcx,QWORD PTR [rip+0x78404]        # 8a1a8 <gLabels[abi:cxx11]+0x48>
+   11da4:	mov    eax,0x200
+   11da9:	add    rax,QWORD PTR [rcx-0x8]
+   11dad:	mov    r15,QWORD PTR [rip+0x7839c]        # 8a150 <start_time>
+   11db4:	mov    r14,QWORD PTR [rax-0x20]
+   11db8:	mov    rdi,QWORD PTR [rip+0x78381]        # 8a140 <results>
+   11dbf:	test   rdi,rdi
+   11dc2:	je     11dd2 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x142>
+   11dc4:	mov    eax,DWORD PTR [rip+0x7837e]        # 8a148 <current_test>
+   11dca:	cmp    eax,DWORD PTR [rip+0x7837c]        # 8a14c <allocated_results>
+   11dd0:	jl     11df8 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x168>
+   11dd2:	movsxd rsi,DWORD PTR [rip+0x78373]        # 8a14c <allocated_results>
+   11dd9:	add    rsi,0xa
+   11ddd:	mov    DWORD PTR [rip+0x78369],esi        # 8a14c <allocated_results>
+   11de3:	shl    rsi,0x4
+   11de7:	call   21e0 <realloc@plt>
+   11dec:	mov    QWORD PTR [rip+0x7834d],rax        # 8a140 <results>
+   11df3:	test   rax,rax
+   11df6:	je     11e38 <void test_accumulate<signed char, accumulate_std<signed char const*, signed char> >(signed char const*, unsigned long, accumulate_std<signed char const*, signed char>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)+0x1a8>
+   11df8:	sub    rbx,r15
+   11dfb:	cvtsi2sd xmm0,rbx
+   11e00:	divsd  xmm0,QWORD PTR [rip+0x65200]        # 77008 <_IO_stdin_used+0x8>
+   11e08:	mov    rax,QWORD PTR [rip+0x78331]        # 8a140 <results>
+   11e0f:	movsxd rcx,DWORD PTR [rip+0x78332]        # 8a148 <current_test>
+   11e16:	lea    edx,[rcx+0x1]
+   11e19:	shl    rcx,0x4
+   11e1d:	movsd  QWORD PTR [rax+rcx*1],xmm0
+   11e22:	mov    QWORD PTR [rax+rcx*1+0x8],r14
+   11e27:	mov    DWORD PTR [rip+0x7831b],edx        # 8a148 <current_test>
+   11e2d:	add    rsp,0x8
+   11e31:	pop    rbx
+   11e32:	pop    r14
+   11e34:	pop    r15
+   11e36:	pop    rbp
+   11e37:	ret
+   11e38:	mov    esi,DWORD PTR [rip+0x7830e]        # 8a14c <allocated_results>
+   11e3e:	lea    rdi,[rip+0x651f3]        # 77038 <_IO_stdin_used+0x38>
+   11e45:	xor    eax,eax
+   11e47:	call   2040 <printf@plt>
+   11e4c:	mov    edi,0xffffffff
+   11e51:	call   2170 <exit@plt>
+   11e56:	cs nop WORD PTR [rax+rax*1+0x0]
+

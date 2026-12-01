@@ -1,0 +1,566 @@
++ date --iso-8601=seconds
+2026-11-18T14:57:29+08:00
++ cat /etc/os-release
+PRETTY_NAME="Ubuntu 24.04 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
++ uname -a
+Linux localhost 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
++ uname -m
+x86_64
++ id
+uid=1002(gubingren) gid=1002(gubingren) groups=1002(gubingren),4(adm),20(dialout),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev),100(users),107(netdev),108(docker)
++ printf 'PATH=%s\n' '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/powershell:/mnt/c/Users/28489/.codex/tmp/arg0-windows/codex-arg0lxTN7e:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/powershell:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/libheif/libheif/bin:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/jxrlib/jxrlib/bin:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/poppler/Library/bin:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/bin/override:/mnt/d/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Bandizip/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Users/28489/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/28489/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/28489/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/28489/AppData/Local/Google/Chrome/Application/chrome.exe:/mnt/c/Program Files/Google/Chrome/Application/chrome.exe:/mnt/c/Users/28489/.dotnet/tools:/mnt/c/Users/28489/AppData/Roaming/npm:/mnt/c/Program Files/Vagrant/embedded/mingw64/bin:/mnt/c/Users/28489/AppData/Local/Programs/Python/Python312/Scripts:/mnt/c/Users/28489/AppData/Local/Google/Cloud SDK/google-cloud-sdk/bin:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/JohnMacFarlane.Pandoc_Microsoft.Winget.Source_8wekyb3d8bbwe/pandoc-3.9:/mnt/c/Program Files/PowerShell/7:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/28489/AppData/Local/nvm:/mnt/c/nvm4w/nodejs:/mnt/c/Program Files/Redis/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/WSL/:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Users/28489/.cargo/bin:/mnt/c/Users/28489/AppData/Local/nvm:/mnt/c/nvm4w/nodejs:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/GitHub.Copilot_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/Anthropic.ClaudeCode_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/Anthropic.ClaudeCode_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe/ripgrep-15.1.0-x86_64-pc-windows-msvc:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/sharkdp.fd_Microsoft.Winget.Source_8wekyb3d8bbwe/fd-v10.4.2-x86_64-pc-windows-msvc:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/jqlang.jq_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe/poppler-25.07.0/Library/bin:/mnt/c/Users/28489/.bun/bin:/mnt/e/tools/scrcpy:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/bin/fallback:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/node/bin:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/git/cmd:/mnt/c/Program Files/WindowsApps/OpenAI.Codex_26.1111.2228.0_x64__2p2nqsd0c76g0/app/resources'
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/powershell:/mnt/c/Users/28489/.codex/tmp/arg0-windows/codex-arg0lxTN7e:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/powershell:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/libheif/libheif/bin:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/jxrlib/jxrlib/bin:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/poppler/Library/bin:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/bin/override:/mnt/d/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/160/DTS/Binn/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Bandizip/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Users/28489/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/28489/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/28489/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/28489/AppData/Local/Google/Chrome/Application/chrome.exe:/mnt/c/Program Files/Google/Chrome/Application/chrome.exe:/mnt/c/Users/28489/.dotnet/tools:/mnt/c/Users/28489/AppData/Roaming/npm:/mnt/c/Program Files/Vagrant/embedded/mingw64/bin:/mnt/c/Users/28489/AppData/Local/Programs/Python/Python312/Scripts:/mnt/c/Users/28489/AppData/Local/Google/Cloud SDK/google-cloud-sdk/bin:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/JohnMacFarlane.Pandoc_Microsoft.Winget.Source_8wekyb3d8bbwe/pandoc-3.9:/mnt/c/Program Files/PowerShell/7:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/28489/AppData/Local/nvm:/mnt/c/nvm4w/nodejs:/mnt/c/Program Files/Redis/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/WSL/:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Users/28489/.cargo/bin:/mnt/c/Users/28489/AppData/Local/nvm:/mnt/c/nvm4w/nodejs:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/GitHub.Copilot_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/Anthropic.ClaudeCode_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/Anthropic.ClaudeCode_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe/ripgrep-15.1.0-x86_64-pc-windows-msvc:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/sharkdp.fd_Microsoft.Winget.Source_8wekyb3d8bbwe/fd-v10.4.2-x86_64-pc-windows-msvc:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/jqlang.jq_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/JernejSimoncic.Wget_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/28489/AppData/Local/Microsoft/WinGet/Packages/oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe/poppler-25.07.0/Library/bin:/mnt/c/Users/28489/.bun/bin:/mnt/e/tools/scrcpy:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/bin/fallback:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/node/bin:/mnt/c/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/native/git/cmd:/mnt/c/Program Files/WindowsApps/OpenAI.Codex_26.1111.2228.0_x64__2p2nqsd0c76g0/app/resources
++ lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  32
+On-line CPU(s) list:                     0-31
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 9 7940HX with Radeon Graphics
+CPU family:                              25
+Model:                                   97
+Thread(s) per core:                      2
+Core(s) per socket:                      16
+Socket(s):                               1
+Stepping:                                2
+BogoMIPS:                                4790.90
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm
+Hypervisor vendor:                       Microsoft
+Virtualization type:                     full
+L1d cache:                               512 KiB (16 instances)
+L1i cache:                               512 KiB (16 instances)
+L2 cache:                                16 MiB (16 instances)
+L3 cache:                                32 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-31
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Vulnerable: No microcode
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
++ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       1.6Gi       4.0Gi       4.9Mi       1.9Gi       5.8Gi
+Swap:          2.0Gi          0B       2.0Gi
++ df -h / /tmp /mnt/e
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd        251G   41G  198G  18% /
+/dev/sdd        251G   41G  198G  18% /
+E:\             101G   82G   20G  82% /mnt/e
++ df -i / /mnt/e
+Filesystem       Inodes   IUsed    IFree IUse% Mounted on
+/dev/sdd       16777216  718170 16059046    5% /
+E:\                 999 -999001  1000000     - /mnt/e
++ test -w .
++ touch .write-check
++ rm .write-check
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v bash
+/usr/bin/bash
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v make
+/usr/bin/make
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v git
+/usr/bin/git
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v file
+/usr/bin/file
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v readlink
+/usr/bin/readlink
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v which
+/usr/bin/which
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v namei
+/usr/bin/namei
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v stat
+/usr/bin/stat
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v size
+/usr/bin/size
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v sha256sum
+/usr/bin/sha256sum
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v python3
+/usr/bin/python3
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v tar
+/usr/bin/tar
++ for tool in bash make git file readlink which namei stat size sha256sum python3 tar curl
++ command -v curl
+/usr/bin/curl
++ make --version
+GNU Make 4.3
+Built for x86_64-pc-linux-gnu
+Copyright (C) 1988-2020 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
++ git --version
+git version 2.43.0
++ python3 --version
+Python 3.12.3
++ ld --version
+GNU ld (GNU Binutils for Ubuntu) 2.42
+Copyright (C) 2024 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) a later version.
+This program has absolutely no warranty.
++ env
++ sort
++ sed -n '/^\(CC\|CXX\|CFLAGS\|CXXFLAGS\|CPPFLAGS\|LDFLAGS\|LD_PRELOAD\|LD_LIBRARY_PATH\|GCC_EXEC_PREFIX\|COMPILER_PATH\|CPATH\|CPLUS_INCLUDE_PATH\)=/p'
++ mkdir -p smoke
++ cat
++ cat
++ for compiler in gcc g++ clang clang++
++ type -a gcc
+gcc is /usr/bin/gcc
+gcc is /bin/gcc
++ which -a gcc
+/usr/bin/gcc
+/bin/gcc
+++ command -v gcc
++ path=/usr/bin/gcc
+++ readlink -f /usr/bin/gcc
++ real=/usr/bin/x86_64-linux-gnu-gcc-13
++ ls -l /usr/bin/gcc /usr/bin/x86_64-linux-gnu-gcc-13
+lrwxrwxrwx 1 root root       6 Jan 31  2024 /usr/bin/gcc -> gcc-13
+-rwxr-xr-x 1 root root 1023032 Dec 19  2025 /usr/bin/x86_64-linux-gnu-gcc-13
++ namei -l /usr/bin/gcc
+f: /usr/bin/gcc
+drwxr-xr-x root root /
+drwxr-xr-x root root usr
+drwxr-xr-x root root bin
+lrwxrwxrwx root root gcc -> gcc-13
+lrwxrwxrwx root root   gcc-13 -> x86_64-linux-gnu-gcc-13
+-rwxr-xr-x root root     x86_64-linux-gnu-gcc-13
++ file /usr/bin/gcc
+/usr/bin/gcc: symbolic link to gcc-13
++ file /usr/bin/x86_64-linux-gnu-gcc-13
+/usr/bin/x86_64-linux-gnu-gcc-13: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=9ac130c81c026cf6204ff71a70b526667a09122f, for GNU/Linux 3.2.0, stripped
++ sha256sum /usr/bin/x86_64-linux-gnu-gcc-13
+1b99826121ae6682a634e5efe09bd3e3df58ce58e0b28f849114ab5b89139c26  /usr/bin/x86_64-linux-gnu-gcc-13
++ dpkg-query -S /usr/bin/gcc /usr/bin/x86_64-linux-gnu-gcc-13
+gcc: /usr/bin/gcc
+gcc-13-x86-64-linux-gnu: /usr/bin/x86_64-linux-gnu-gcc-13
++ /usr/bin/gcc --version
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ /usr/bin/x86_64-linux-gnu-gcc-13 --version
+x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ /usr/bin/gcc -dumpmachine
+x86_64-linux-gnu
++ [[ gcc == gcc ]]
+++ /usr/bin/gcc -dumpfullversion
++ version=13.3.0
++ [[ 13 -ge 11 ]]
++ /usr/bin/gcc -print-prog-name=cc1
+/usr/libexec/gcc/x86_64-linux-gnu/13/cc1
++ /usr/bin/gcc -print-prog-name=cc1plus
+/usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus
++ case "$compiler" in
++ source=smoke/check.c
++ standard=c11
++ /usr/bin/gcc -std=c11 -O0 -Wall -Wextra -Werror -v smoke/check.c -o smoke/gcc.bin
+Using built-in specs.
+COLLECT_GCC=/usr/bin/gcc
+COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+OFFLOAD_TARGET_DEFAULT=1
+Target: x86_64-linux-gnu
+Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+COLLECT_GCC_OPTIONS='-std=c11' '-O0' '-Wall' '-Wextra' '-Werror' '-v' '-o' 'smoke/gcc.bin' '-mtune=generic' '-march=x86-64' '-dumpdir' 'smoke/gcc.bin-'
+ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu smoke/check.c -quiet -dumpdir smoke/gcc.bin- -dumpbase check.c -dumpbase-ext .c -mtune=generic -march=x86-64 -O0 -Wall -Wextra -Werror -std=c11 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccMAB37W.s
+GNU C11 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
+	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/lib/gcc/x86_64-linux-gnu/13/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+Compiler executable checksum: b220a7f1a1f69970d969d254ad9ec166
+COLLECT_GCC_OPTIONS='-std=c11' '-O0' '-Wall' '-Wextra' '-Werror' '-v' '-o' 'smoke/gcc.bin' '-mtune=generic' '-march=x86-64' '-dumpdir' 'smoke/gcc.bin-'
+ as -v --64 -o /tmp/ccKVyN0i.o /tmp/ccMAB37W.s
+GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+COLLECT_GCC_OPTIONS='-std=c11' '-O0' '-Wall' '-Wextra' '-Werror' '-v' '-o' 'smoke/gcc.bin' '-mtune=generic' '-march=x86-64' '-dumpdir' 'smoke/gcc.bin.'
+ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9RLa1E.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o smoke/gcc.bin /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. /tmp/ccKVyN0i.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+COLLECT_GCC_OPTIONS='-std=c11' '-O0' '-Wall' '-Wextra' '-Werror' '-v' '-o' 'smoke/gcc.bin' '-mtune=generic' '-march=x86-64' '-dumpdir' 'smoke/gcc.bin.'
++ file smoke/gcc.bin
+smoke/gcc.bin: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=77019486c004d8c86d15b223dfea267960358287, for GNU/Linux 3.2.0, not stripped
++ smoke/gcc.bin
+C sum=5050
++ sha256sum smoke/gcc.bin
+8d373cdff60764471c5989d25c741193790e0bbea73972af16dc175ae6e49606  smoke/gcc.bin
++ for compiler in gcc g++ clang clang++
++ type -a g++
+g++ is /usr/bin/g++
+g++ is /bin/g++
++ which -a g++
+/usr/bin/g++
+/bin/g++
+++ command -v g++
++ path=/usr/bin/g++
+++ readlink -f /usr/bin/g++
++ real=/usr/bin/x86_64-linux-gnu-g++-13
++ ls -l /usr/bin/g++ /usr/bin/x86_64-linux-gnu-g++-13
+lrwxrwxrwx 1 root root       6 Jan 31  2024 /usr/bin/g++ -> g++-13
+-rwxr-xr-x 1 root root 1027128 Dec 19  2025 /usr/bin/x86_64-linux-gnu-g++-13
++ namei -l /usr/bin/g++
+f: /usr/bin/g++
+drwxr-xr-x root root /
+drwxr-xr-x root root usr
+drwxr-xr-x root root bin
+lrwxrwxrwx root root g++ -> g++-13
+lrwxrwxrwx root root   g++-13 -> x86_64-linux-gnu-g++-13
+-rwxr-xr-x root root     x86_64-linux-gnu-g++-13
++ file /usr/bin/g++
+/usr/bin/g++: symbolic link to g++-13
++ file /usr/bin/x86_64-linux-gnu-g++-13
+/usr/bin/x86_64-linux-gnu-g++-13: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=ae3d1a9c53eadc97c19b8228ccb8a2d37ff2e000, for GNU/Linux 3.2.0, stripped
++ sha256sum /usr/bin/x86_64-linux-gnu-g++-13
+1353e9bdd29a7295c7226bf6c63abccce056d8cac31f112e5cdbecc3f28c2769  /usr/bin/x86_64-linux-gnu-g++-13
++ dpkg-query -S /usr/bin/g++ /usr/bin/x86_64-linux-gnu-g++-13
+g++: /usr/bin/g++
+g++-13-x86-64-linux-gnu: /usr/bin/x86_64-linux-gnu-g++-13
++ /usr/bin/g++ --version
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ /usr/bin/x86_64-linux-gnu-g++-13 --version
+x86_64-linux-gnu-g++-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
++ /usr/bin/g++ -dumpmachine
+x86_64-linux-gnu
++ [[ g++ == gcc ]]
++ [[ g++ == g++ ]]
+++ /usr/bin/g++ -dumpfullversion
++ version=13.3.0
++ [[ 13 -ge 11 ]]
++ /usr/bin/g++ -print-prog-name=cc1
+/usr/libexec/gcc/x86_64-linux-gnu/13/cc1
++ /usr/bin/g++ -print-prog-name=cc1plus
+/usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus
++ case "$compiler" in
++ source=smoke/check.cpp
++ standard=c++17
++ /usr/bin/g++ -std=c++17 -O0 -Wall -Wextra -Werror -v smoke/check.cpp -o smoke/g++.bin
+Using built-in specs.
+COLLECT_GCC=/usr/bin/g++
+COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+OFFLOAD_TARGET_DEFAULT=1
+Target: x86_64-linux-gnu
+Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-EldibY/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+COLLECT_GCC_OPTIONS='-std=c++17' '-O0' '-Wall' '-Wextra' '-Werror' '-v' '-o' 'smoke/g++.bin' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'smoke/g++.bin-'
+ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE smoke/check.cpp -quiet -dumpdir smoke/g++.bin- -dumpbase check.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -O0 -Wall -Wextra -Werror -std=c++17 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccr10ir3.s
+GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (x86_64-linux-gnu)
+	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"
+ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/include/c++/13
+ /usr/include/x86_64-linux-gnu/c++/13
+ /usr/include/c++/13/backward
+ /usr/lib/gcc/x86_64-linux-gnu/13/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+Compiler executable checksum: 7896445e4990772fdae9dc0659a99266
+COLLECT_GCC_OPTIONS='-std=c++17' '-O0' '-Wall' '-Wextra' '-Werror' '-v' '-o' 'smoke/g++.bin' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'smoke/g++.bin-'
+ as -v --64 -o /tmp/cc7RzdMK.o /tmp/ccr10ir3.s
+GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+COLLECT_GCC_OPTIONS='-std=c++17' '-O0' '-Wall' '-Wextra' '-Werror' '-v' '-o' 'smoke/g++.bin' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'smoke/g++.bin.'
+ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccoNQWl0.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o smoke/g++.bin /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. /tmp/cc7RzdMK.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+COLLECT_GCC_OPTIONS='-std=c++17' '-O0' '-Wall' '-Wextra' '-Werror' '-v' '-o' 'smoke/g++.bin' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'smoke/g++.bin.'
++ file smoke/g++.bin
+smoke/g++.bin: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=e306ae5ea825665453df3664a3d7f9ac53d7f0fa, for GNU/Linux 3.2.0, not stripped
++ smoke/g++.bin
+C++ sum=15
++ sha256sum smoke/g++.bin
+b662c9cb33f3f2e3d1f7f440e8e73393b562afea2596ab492eedef5e230c04c7  smoke/g++.bin
++ for compiler in gcc g++ clang clang++
++ type -a clang
+clang is /usr/bin/clang
+clang is /bin/clang
++ which -a clang
+/usr/bin/clang
+/bin/clang
+++ command -v clang
++ path=/usr/bin/clang
+++ readlink -f /usr/bin/clang
++ real=/usr/lib/llvm-18/bin/clang
++ ls -l /usr/bin/clang /usr/lib/llvm-18/bin/clang
+lrwxrwxrwx 1 root root     24 Mar 30  2024 /usr/bin/clang -> ../lib/llvm-18/bin/clang
+-rwxr-xr-x 1 root root 140592 May 27  2024 /usr/lib/llvm-18/bin/clang
++ namei -l /usr/bin/clang
+f: /usr/bin/clang
+drwxr-xr-x root root /
+drwxr-xr-x root root usr
+drwxr-xr-x root root bin
+lrwxrwxrwx root root clang -> ../lib/llvm-18/bin/clang
+drwxr-xr-x root root   ..
+drwxr-xr-x root root   lib
+drwxr-xr-x root root   llvm-18
+drwxr-xr-x root root   bin
+-rwxr-xr-x root root   clang
++ file /usr/bin/clang
+/usr/bin/clang: symbolic link to ../lib/llvm-18/bin/clang
++ file /usr/lib/llvm-18/bin/clang
+/usr/lib/llvm-18/bin/clang: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=ee95d17c66c8efd6f7e8518518fbc76b988ce47c, stripped
++ sha256sum /usr/lib/llvm-18/bin/clang
+8ef402d453d1ba4902e4ee0f0f847f6cfa01400c95aa43c24e97818b9c0e3f45  /usr/lib/llvm-18/bin/clang
++ dpkg-query -S /usr/bin/clang /usr/lib/llvm-18/bin/clang
+clang: /usr/bin/clang
+clang-18: /usr/lib/llvm-18/bin/clang
++ /usr/bin/clang --version
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
++ /usr/lib/llvm-18/bin/clang --version
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/lib/llvm-18/bin
++ /usr/bin/clang -dumpmachine
+x86_64-pc-linux-gnu
++ [[ clang == gcc ]]
++ [[ clang == g++ ]]
+++ /usr/bin/clang --version
+++ sed -n 's/.*clang version \([0-9][0-9]*\).*/\1/p'
+++ head -1
++ version=18
++ [[ 18 -ge 14 ]]
++ /usr/bin/clang -print-resource-dir
+/usr/lib/llvm-18/lib/clang/18
++ case "$compiler" in
++ source=smoke/check.c
++ standard=c11
++ /usr/bin/clang -std=c11 -O0 -Wall -Wextra -Werror -v smoke/check.c -o smoke/clang.bin
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/13
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/13
+Candidate multilib: .;@m64
+Candidate multilib: 32;@m32
+Candidate multilib: x32;@mx32
+Selected multilib: .;@m64
+ "/usr/lib/llvm-18/bin/clang" -cc1 -triple x86_64-pc-linux-gnu -emit-obj -mrelax-all -dumpdir smoke/clang.bin- -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name check.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -debugger-tuning=gdb -fdebug-compilation-dir=/mnt/e/software_system/A4/evidence/stage1 -v -fcoverage-compilation-dir=/mnt/e/software_system/A4/evidence/stage1 -resource-dir /usr/lib/llvm-18/lib/clang/18 -internal-isystem /usr/lib/llvm-18/lib/clang/18/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -O0 -Wall -Wextra -Werror -std=c11 -ferror-limit 19 -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o /tmp/check-ed4e73.o -x c smoke/check.c
+clang -cc1 version 18.1.3 based upon LLVM 18.1.3 default target x86_64-pc-linux-gnu
+ignoring nonexistent directory "/usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+ignoring nonexistent directory "/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/lib/llvm-18/lib/clang/18/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+ "/usr/bin/ld" -z relro --hash-style=gnu --build-id --eh-frame-hdr -m elf_x86_64 -pie -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o smoke/clang.bin /lib/x86_64-linux-gnu/Scrt1.o /lib/x86_64-linux-gnu/crti.o /usr/bin/../lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/bin/../lib/gcc/x86_64-linux-gnu/13 -L/usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../lib64 -L/lib/x86_64-linux-gnu -L/lib/../lib64 -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib64 -L/lib -L/usr/lib /tmp/check-ed4e73.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /usr/bin/../lib/gcc/x86_64-linux-gnu/13/crtendS.o /lib/x86_64-linux-gnu/crtn.o
++ file smoke/clang.bin
+smoke/clang.bin: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=bf289a7416228961913976b87b3c775eea0d5152, for GNU/Linux 3.2.0, not stripped
++ smoke/clang.bin
+C sum=5050
++ sha256sum smoke/clang.bin
+9194c8417eedeadc99c563469823d312500cef8531e2824e0af39d65b9b9e87f  smoke/clang.bin
++ for compiler in gcc g++ clang clang++
++ type -a clang++
+clang++ is /usr/bin/clang++
+clang++ is /bin/clang++
++ which -a clang++
+/usr/bin/clang++
+/bin/clang++
+++ command -v clang++
++ path=/usr/bin/clang++
+++ readlink -f /usr/bin/clang++
++ real=/usr/lib/llvm-18/bin/clang
++ ls -l /usr/bin/clang++ /usr/lib/llvm-18/bin/clang
+lrwxrwxrwx 1 root root     26 Mar 30  2024 /usr/bin/clang++ -> ../lib/llvm-18/bin/clang++
+-rwxr-xr-x 1 root root 140592 May 27  2024 /usr/lib/llvm-18/bin/clang
++ namei -l /usr/bin/clang++
+f: /usr/bin/clang++
+drwxr-xr-x root root /
+drwxr-xr-x root root usr
+drwxr-xr-x root root bin
+lrwxrwxrwx root root clang++ -> ../lib/llvm-18/bin/clang++
+drwxr-xr-x root root   ..
+drwxr-xr-x root root   lib
+drwxr-xr-x root root   llvm-18
+drwxr-xr-x root root   bin
+lrwxrwxrwx root root   clang++ -> clang
+-rwxr-xr-x root root     clang
++ file /usr/bin/clang++
+/usr/bin/clang++: symbolic link to ../lib/llvm-18/bin/clang++
++ file /usr/lib/llvm-18/bin/clang
+/usr/lib/llvm-18/bin/clang: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=ee95d17c66c8efd6f7e8518518fbc76b988ce47c, stripped
++ sha256sum /usr/lib/llvm-18/bin/clang
+8ef402d453d1ba4902e4ee0f0f847f6cfa01400c95aa43c24e97818b9c0e3f45  /usr/lib/llvm-18/bin/clang
++ dpkg-query -S /usr/bin/clang++ /usr/lib/llvm-18/bin/clang
+clang: /usr/bin/clang++
+clang-18: /usr/lib/llvm-18/bin/clang
++ /usr/bin/clang++ --version
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
++ /usr/lib/llvm-18/bin/clang --version
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/lib/llvm-18/bin
++ /usr/bin/clang++ -dumpmachine
+x86_64-pc-linux-gnu
++ [[ clang++ == gcc ]]
++ [[ clang++ == g++ ]]
+++ /usr/bin/clang++ --version
+++ sed -n 's/.*clang version \([0-9][0-9]*\).*/\1/p'
+++ head -1
++ version=18
++ [[ 18 -ge 14 ]]
++ /usr/bin/clang++ -print-resource-dir
+/usr/lib/llvm-18/lib/clang/18
++ case "$compiler" in
++ source=smoke/check.cpp
++ standard=c++17
++ /usr/bin/clang++ -std=c++17 -O0 -Wall -Wextra -Werror -v smoke/check.cpp -o smoke/clang++.bin
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+Found candidate GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/13
+Selected GCC installation: /usr/bin/../lib/gcc/x86_64-linux-gnu/13
+Candidate multilib: .;@m64
+Candidate multilib: 32;@m32
+Candidate multilib: x32;@mx32
+Selected multilib: .;@m64
+ "/usr/lib/llvm-18/bin/clang" -cc1 -triple x86_64-pc-linux-gnu -emit-obj -mrelax-all -dumpdir smoke/clang++.bin- -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name check.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -debugger-tuning=gdb -fdebug-compilation-dir=/mnt/e/software_system/A4/evidence/stage1 -v -fcoverage-compilation-dir=/mnt/e/software_system/A4/evidence/stage1 -resource-dir /usr/lib/llvm-18/lib/clang/18 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/x86_64-linux-gnu/c++/13 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/backward -internal-isystem /usr/lib/llvm-18/lib/clang/18/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -O0 -Wall -Wextra -Werror -std=c++17 -fdeprecated-macro -ferror-limit 19 -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o /tmp/check-db2297.o -x c++ smoke/check.cpp
+clang -cc1 version 18.1.3 based upon LLVM 18.1.3 default target x86_64-pc-linux-gnu
+ignoring nonexistent directory "/usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+ignoring nonexistent directory "/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/x86_64-linux-gnu/c++/13
+ /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/backward
+ /usr/lib/llvm-18/lib/clang/18/include
+ /usr/local/include
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+End of search list.
+ "/usr/bin/ld" -z relro --hash-style=gnu --build-id --eh-frame-hdr -m elf_x86_64 -pie -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o smoke/clang++.bin /lib/x86_64-linux-gnu/Scrt1.o /lib/x86_64-linux-gnu/crti.o /usr/bin/../lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/bin/../lib/gcc/x86_64-linux-gnu/13 -L/usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../lib64 -L/lib/x86_64-linux-gnu -L/lib/../lib64 -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib64 -L/lib -L/usr/lib /tmp/check-db2297.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/bin/../lib/gcc/x86_64-linux-gnu/13/crtendS.o /lib/x86_64-linux-gnu/crtn.o
++ file smoke/clang++.bin
+smoke/clang++.bin: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=8846ea1a285e8e13022284134e941fbb4b2a050e, for GNU/Linux 3.2.0, not stripped
++ smoke/clang++.bin
+C++ sum=15
++ sha256sum smoke/clang++.bin
+dd78dcd8a3b42386ef698d024b55e17e3f450df85e85071cef1bbe1280f8189b  smoke/clang++.bin
++ grep -qx ID=ubuntu /etc/os-release
+++ uname -m
++ test x86_64 = x86_64
++ dpkg-query -W gcc g++ clang make binutils libc6-dev libstdc++-13-dev
+binutils	2.42-4ubuntu2.10
+clang	1:18.0-59~exp2
+g++	4:13.2.0-7ubuntu1
+gcc	4:13.2.0-7ubuntu1
+libc6-dev:amd64	2.39-0ubuntu8.9
+libstdc++-13-dev:amd64	13.3.0-6ubuntu2~24.04.1
+make	4.3-4.1build2
++ apt-cache policy gcc g++ clang
+gcc:
+  Installed: 4:13.2.0-7ubuntu1
+  Candidate: 4:13.2.0-7ubuntu1
+  Version table:
+ *** 4:13.2.0-7ubuntu1 500
+        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages
+        100 /var/lib/dpkg/status
+g++:
+  Installed: 4:13.2.0-7ubuntu1
+  Candidate: 4:13.2.0-7ubuntu1
+  Version table:
+ *** 4:13.2.0-7ubuntu1 500
+        500 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages
+        100 /var/lib/dpkg/status
+clang:
+  Installed: 1:18.0-59~exp2
+  Candidate: 1:18.0-59~exp2
+  Version table:
+ *** 1:18.0-59~exp2 500
+        500 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages
+        100 /var/lib/dpkg/status
++ command -v perf
+/usr/bin/perf
++ cat /proc/sys/kernel/perf_event_paranoid
+2
++ printf 'ENVIRONMENT_PASS\n'
+ENVIRONMENT_PASS

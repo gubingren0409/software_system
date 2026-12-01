@@ -1,0 +1,42 @@
++ date --iso-8601=seconds
+2026-11-23T12:55:58+08:00
++ uname -m
+x86_64
++ which gcc
+/usr/bin/gcc
++ gcc --version
++ head -n 1
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
++ ls -l /usr/bin/gcc
+lrwxrwxrwx 1 root root 6 Jan 31  2024 /usr/bin/gcc -> gcc-13
++ namei -l /usr/bin/gcc
+f: /usr/bin/gcc
+drwxr-xr-x root root /
+drwxr-xr-x root root usr
+drwxr-xr-x root root bin
+lrwxrwxrwx root root gcc -> gcc-13
+lrwxrwxrwx root root   gcc-13 -> x86_64-linux-gnu-gcc-13
+-rwxr-xr-x root root     x86_64-linux-gnu-gcc-13
++ readlink -f /usr/bin/gcc
+/usr/bin/x86_64-linux-gnu-gcc-13
++ file -L /usr/bin/gcc
+/usr/bin/gcc: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=9ac130c81c026cf6204ff71a70b526667a09122f, for GNU/Linux 3.2.0, stripped
++ which g++
+/usr/bin/g++
++ g++ --version
++ head -n 1
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
++ ls -l /usr/bin/g++
+lrwxrwxrwx 1 root root 6 Jan 31  2024 /usr/bin/g++ -> g++-13
++ namei -l /usr/bin/g++
+f: /usr/bin/g++
+drwxr-xr-x root root /
+drwxr-xr-x root root usr
+drwxr-xr-x root root bin
+lrwxrwxrwx root root g++ -> g++-13
+lrwxrwxrwx root root   g++-13 -> x86_64-linux-gnu-g++-13
+-rwxr-xr-x root root     x86_64-linux-gnu-g++-13
++ readlink -f /usr/bin/g++
+/usr/bin/x86_64-linux-gnu-g++-13
++ file -L /usr/bin/g++
+/usr/bin/g++: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=ae3d1a9c53eadc97c19b8228ccb8a2d37ff2e000, for GNU/Linux 3.2.0, stripped
